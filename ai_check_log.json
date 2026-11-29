@@ -10109,5 +10109,15 @@
     "link": "https://news.google.com/articles/CBMifEFVX3lxTE0xWTROUW5PYmJTV3Zab2Fkb3BKWEZEU2FDTWd3cENqRTFMak1HemhORHoyeGYwSWlVMi1jMEZuVjVHUUtUVUgwQktrTE4zeVZEdEpjOGoybUV5WmFUenVjWkczZUE0emY3ajZjbC14SWpMbG92U3BFMTN3QnM?oc=5",
     "similar_to": "",
     "ai_reason": "ルールベース: 掲載期限(3か月/6か月)を超えた記事のため対象外"
+  },
+  {
+    "run_ts": "20261129-1414",
+    "date": "2026-11-29",
+    "ai_decision": "auto_exclude",
+    "similarity": null,
+    "title": "【印西市】2026.11.28 竹袋の交差点、印西牧の原駅にて。",
+    "link": "https://news.google.com/articles/CBMiX0FVX3lxTE54d20wQjB5VmVXODVrN1pYRXJxYXhZcThiVGswbTMxaS1DbEF6XzlGS0pVbDVpY1Z6LWtRV1RFYXdTZUxENFF5bmp6M21hTm1oaXJqdnVrT1RhYzdmMElN?oc=5",
+    "similar_to": "",
+    "ai_reason": "ルールベース: publisher(選挙ドットコム)が収集除外対象のため"
   }
 ]
