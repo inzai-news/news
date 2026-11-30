@@ -3370,7 +3370,7 @@
     "pub_iso": "2026-10-06T16:00:00+09:00",
     "pub_str": "2026年10月6日",
     "publisher": "産経ニュース",
-    "source": "google-news-inzai-chiba",
+    "source": "google-news-inzai-shi",
     "category": "開発・暮らし",
     "collected_at": "2026-10-06T09:37:25.247771+09:00",
     "retention_type": "regular"
@@ -4299,7 +4299,7 @@
     "pub_iso": "2026-09-02T16:00:00+09:00",
     "pub_str": "2026年9月2日",
     "publisher": "estie",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "開発・暮らし",
     "collected_at": "2026-10-14T09:37:55.854310+09:00",
     "retention_type": "regular"
@@ -4689,7 +4689,7 @@
     "pub_iso": "2026-10-19T16:00:00+09:00",
     "pub_str": "2026年10月19日",
     "publisher": "物流ニュースのLNEWS",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "開発・暮らし",
     "collected_at": "2026-10-19T17:39:26.999549+09:00",
     "retention_type": "regular"
@@ -5412,7 +5412,7 @@
     "pub_iso": "2026-10-27T16:00:00+09:00",
     "pub_str": "2026年10月27日",
     "publisher": "日本経済新聞",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "開発・暮らし",
     "collected_at": "2026-10-27T18:27:01.916456+09:00",
     "retention_type": "regular"
@@ -7330,7 +7330,7 @@
     "pub_iso": "2026-11-19T17:00:00+09:00",
     "pub_str": "2026年11月19日",
     "publisher": "日本経済新聞",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "開発・暮らし",
     "collected_at": "2026-11-21T12:04:56.651337+09:00",
     "retention_type": "regular"
@@ -7932,7 +7932,7 @@
     "pub_iso": "2026-11-28T10:59:47+09:00",
     "pub_str": "2026年11月28日",
     "publisher": "千葉テレビ放送",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "開発・暮らし",
     "collected_at": "2026-11-28T16:56:39.852386+09:00",
     "retention_type": "regular"
@@ -7944,7 +7944,7 @@
     "pub_iso": "2026-11-25T17:00:00+09:00",
     "pub_str": "2026年11月25日",
     "publisher": "ジモはる",
-    "source": "google-news-inzai-oshirase",
+    "source": "google-news-inzai-shi",
     "category": "開発・暮らし",
     "collected_at": "2026-11-28T16:56:39.852386+09:00",
     "retention_type": "regular"
@@ -7993,5 +7993,17 @@
     "collected_at": "2026-11-29T20:37:24.732096+09:00",
     "retention_type": "store_event",
     "announce_str": "2026年11月29日"
+  },
+  {
+    "title": "成田・印西のおせち予約2027｜ANAは12/18まで宅配、印西の店は大晦日10〜12時に受取、日航は完売",
+    "link": "https://news.google.com/articles/CBMiY0FVX3lxTE5OLVROR3JBeWJxTVB3dlNCcU9QejVyTk9OSzl5YWNoc3c4NlMxaEtJNnJpd0RqblEyd0J3dng2V3dVam12OHpJNGt5X2ZoVG9YNnkwak1MYV85S0F1RzBJdnk4Yw?oc=5",
+    "desc": "成田・印西のおせち予約2027｜ANAは12/18まで宅配、印西の店は大晦日10〜12時に受取、日航は完売  ジモはる",
+    "pub_iso": "2026-11-26T17:00:00+09:00",
+    "pub_str": "2026年11月26日",
+    "publisher": "ジモはる",
+    "source": "google-news-inzai-shi",
+    "category": "話題・その他",
+    "collected_at": "2026-11-30T11:33:05.627017+09:00",
+    "retention_type": "regular"
   }
 ]
