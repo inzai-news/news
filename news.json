@@ -4299,7 +4299,7 @@
     "pub_iso": "2026-09-02T16:00:00+09:00",
     "pub_str": "2026年9月2日",
     "publisher": "estie",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "開発・暮らし",
     "collected_at": "2026-10-14T09:37:55.854310+09:00",
     "retention_type": "regular"
@@ -4562,8 +4562,8 @@
     "title": "ヘルスアップ教室募集のお知らせ",
     "link": "https://www.city.inzai.lg.jp/0000022500.html",
     "desc": "印西市ヘルスアップ教室募集のお知らせ",
-    "pub_iso": "2026-10-16T17:50:40+09:00",
-    "pub_str": "2026年10月16日",
+    "pub_iso": "2026-11-30T18:00:01+09:00",
+    "pub_str": "2026年11月30日",
     "publisher": "印西市",
     "source": "inzai-city-official",
     "category": "市政・行政",
@@ -4689,7 +4689,7 @@
     "pub_iso": "2026-10-19T16:00:00+09:00",
     "pub_str": "2026年10月19日",
     "publisher": "物流ニュースのLNEWS",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "開発・暮らし",
     "collected_at": "2026-10-19T17:39:26.999549+09:00",
     "retention_type": "regular"
@@ -5412,7 +5412,7 @@
     "pub_iso": "2026-10-27T16:00:00+09:00",
     "pub_str": "2026年10月27日",
     "publisher": "日本経済新聞",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "開発・暮らし",
     "collected_at": "2026-10-27T18:27:01.916456+09:00",
     "retention_type": "regular"
@@ -7330,7 +7330,7 @@
     "pub_iso": "2026-11-19T17:00:00+09:00",
     "pub_str": "2026年11月19日",
     "publisher": "日本経済新聞",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "開発・暮らし",
     "collected_at": "2026-11-21T12:04:56.651337+09:00",
     "retention_type": "regular"
@@ -7932,7 +7932,7 @@
     "pub_iso": "2026-11-28T10:59:47+09:00",
     "pub_str": "2026年11月28日",
     "publisher": "千葉テレビ放送",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "開発・暮らし",
     "collected_at": "2026-11-28T16:56:39.852386+09:00",
     "retention_type": "regular"
@@ -7944,7 +7944,7 @@
     "pub_iso": "2026-11-25T17:00:00+09:00",
     "pub_str": "2026年11月25日",
     "publisher": "ジモはる",
-    "source": "google-news-inzai-oshirase",
+    "source": "google-news-inzai-shi",
     "category": "開発・暮らし",
     "collected_at": "2026-11-28T16:56:39.852386+09:00",
     "retention_type": "regular"
@@ -8028,6 +8028,18 @@
     "source": "inzai-city-official",
     "category": "市政・行政",
     "collected_at": "2026-11-30T16:32:59.893451+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "印西のコスモスパレットのクリスマスマーケットは12/6(日)10〜16時｜工作は先着60名で12/1受付",
+    "link": "https://news.google.com/articles/CBMieEFVX3lxTE5oX0xGZGlISnJCZC1DeTE2ekZFZHB4T2h0ZmFMdl9VSUFlN25RRmQtMjU3U29xdUVPaWZBVVlNZTJqUWlrUU5aVDREbGYxT0RZUWZ6b1J2ZmJEWU5rNXQzUHJTc3E2Wmo2WXV1dG04Nzdvczh4NHlPdg?oc=5",
+    "desc": "印西のコスモスパレットのクリスマスマーケットは12/6(日)10〜16時｜工作は先着60名で12/1受付  ジモはる",
+    "pub_iso": "2026-11-30T18:30:00+09:00",
+    "pub_str": "2026年11月30日",
+    "publisher": "ジモはる",
+    "source": "google-news-inzai-shi",
+    "category": "イベント・文化",
+    "collected_at": "2026-11-30T18:37:20.716036+09:00",
     "retention_type": "regular"
   }
 ]
