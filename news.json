@@ -1,14 +1,5 @@
 [
   {
-    "title": "【10月18日開催】牧の原モア ダンスコンテスト2026 出演者募集！",
-    "link": "https://www.makinohara-more.com/event-topics/1018%e7%89%a7%e3%81%ae%e5%8e%9f%e3%83%a2%e3%82%a2-%e3%83%80%e3%83%b3%e3%82%b9%e3%82%b3%e3%83%b3%e3%83%86%e3%82%b9%e3%83%882026-%e5%87%ba%e6%bc%94%e8%80%85%e5%8b%9f%e9%9b%86/",
-    "pub_str": "2026年8月31日",
-    "publisher": "牧の原モア",
-    "source": "makinohara-more",
-    "category": "牧の原モア",
-    "retention_type": "regular"
-  },
-  {
     "title": "【2026年7月1日 開店】セントラルフィットネスクラブ24",
     "link": "https://chibanewtown.aeonmall.jp/news/renewal/c09280d6-8417-4b99-b99a-324785256579",
     "pub_str": "2026年7月1日",
@@ -265,17 +256,6 @@
     "desc": "",
     "pub_iso": "2026-09-02T15:02:15+09:00",
     "pub_str": "2026年9月2日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "retention_type": "regular"
-  },
-  {
-    "title": "【質問回答書】印西市全天候型こどもの遊び場の指定管理者を募集",
-    "link": "https://www.city.inzai.lg.jp/0000021817.html",
-    "desc": "",
-    "pub_iso": "2026-08-31T09:00:00+09:00",
-    "pub_str": "2026年8月31日",
     "publisher": "印西市",
     "source": "inzai-city-official",
     "category": "市政・行政",
@@ -564,18 +544,6 @@
     "retention_type": "regular"
   },
   {
-    "title": "マイナポータルアプリが「マイナアプリ」に刷新されました",
-    "link": "https://www.city.inzai.lg.jp/0000022429.html",
-    "desc": "",
-    "pub_iso": "2026-08-31T16:30:01+09:00",
-    "pub_str": "2026年8月31日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-08-25T20:18:09.118710+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "【受付期間を延長】「令和8年8月千葉豪雨災害義援金」の受付について",
     "link": "https://www.city.inzai.lg.jp/0000022397.html",
     "desc": "",
@@ -660,103 +628,11 @@
     "retention_type": "regular"
   },
   {
-    "title": "SDGsセンサリーアート",
-    "link": "https://chibanewtown.aeonmall.jp/event/b16adb5c-cf6c-4253-9009-ca468b7c0619",
-    "pub_str": "2026年8月30日",
-    "publisher": "イオンモール千葉ニュータウン",
-    "source": "aeonmall-chibanewtown-event",
-    "category": "イオンモール千葉ニュータウン",
-    "collected_at": "2026-08-30T12:18:47.248124+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "【印西市】「牧の原モア ダンスコンテスト2026」の出場応募締切は9月13日（日）まで延長。10月18日当日は「REAL AKIBA BOYZ」の龍さんがやってくる！",
-    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/08/30/makinoharamoredancecontest2026boshuencho/",
-    "pub_str": "2026年8月30日",
-    "publisher": "号外NET",
-    "source": "goguynet-kamagaya-shiroi-inzai",
-    "category": "牧の原モア",
-    "collected_at": "2026-08-31T00:33:29.011855+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "「世界アルツハイマーデーイベント2026inいんざい」を開催します",
-    "link": "https://www.city.inzai.lg.jp/0000020296.html",
-    "desc": "",
-    "pub_iso": "2026-08-31T10:40:28+09:00",
-    "pub_str": "2026年8月31日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-08-31T15:13:38.208525+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": " 印西市立印西中学校の井戸水におけるPFOS及びPFOA検出値の基準超過について",
-    "link": "https://www.city.inzai.lg.jp/0000022457.html",
-    "desc": "",
-    "pub_iso": "2026-08-31T16:00:00+09:00",
-    "pub_str": "2026年8月31日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-08-31T16:18:47.417412+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "都市計画の概要",
-    "link": "https://www.city.inzai.lg.jp/0000000522.html",
-    "desc": "",
-    "pub_iso": "2026-08-31T17:07:44+09:00",
-    "pub_str": "2026年8月31日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-08-31T18:18:48.509246+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "都市計画変更の手続き（印西牧の原東地区地区計画）",
-    "link": "https://www.city.inzai.lg.jp/0000022249.html",
-    "desc": "",
-    "pub_iso": "2026-08-31T17:05:24+09:00",
-    "pub_str": "2026年8月31日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-08-31T18:18:48.509246+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "地域猫不妊去勢手術助成金の交付について",
-    "link": "https://www.city.inzai.lg.jp/0000009102.html",
-    "desc": "",
-    "pub_iso": "2026-08-31T17:00:00+09:00",
-    "pub_str": "2026年8月31日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-08-31T18:18:48.509246+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "祖父母手帳",
     "link": "https://www.city.inzai.lg.jp/kosodatenavi/0000018705.html",
     "desc": "",
     "pub_iso": "2026-11-02T11:48:44+09:00",
     "pub_str": "2026年11月2日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-08-31T18:18:48.509246+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "父子健康手帳",
-    "link": "https://www.city.inzai.lg.jp/kosodatenavi/0000011594.html",
-    "desc": "",
-    "pub_iso": "2026-08-31T16:47:34+09:00",
-    "pub_str": "2026年8月31日",
     "publisher": "印西市",
     "source": "inzai-city-official",
     "category": "市政・行政",
@@ -794,16 +670,6 @@
     "retention_type": "store_event"
   },
   {
-    "title": "9月のイベント",
-    "link": "https://chibanewtown.aeonmall.jp/event/de717672-0a11-488e-93d4-279647dc264c",
-    "pub_str": "2026年8月31日",
-    "publisher": "イオンモール千葉ニュータウン",
-    "source": "aeonmall-chibanewtown-event",
-    "category": "イオンモール千葉ニュータウン",
-    "collected_at": "2026-09-01T08:11:11.945272+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "まちのおしごと体験",
     "link": "https://chibanewtown.aeonmall.jp/event/9d09c84d-5c55-4f3a-b2c0-832d8ec1f35d",
     "pub_str": "2026年9月1日",
@@ -834,16 +700,6 @@
     "announce_str": "2026年9月1日",
     "collected_at": "2026-09-01T08:11:11.945272+09:00",
     "retention_type": "store_event"
-  },
-  {
-    "title": "【鎌ケ谷市】貝柄山公園で9月26日（土）に開催される「KAMAGAYA MIRAI DAY」の、夜空へ浮かべるスカイランタンは事前申込制となっています",
-    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/08/31/kamagayamiraidayskylantern/",
-    "pub_str": "2026年8月31日",
-    "publisher": "号外NET",
-    "source": "goguynet-kamagaya-shiroi-inzai",
-    "category": "鎌ヶ谷・白井",
-    "collected_at": "2026-09-01T08:11:11.945272+09:00",
-    "retention_type": "regular"
   },
   {
     "title": "令和8年度小規模土地改良事業補助金について",
@@ -8052,6 +7908,78 @@
     "source": "inzai-city-official",
     "category": "市政・行政",
     "collected_at": "2026-11-30T20:37:19.495553+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "印西市立図書館会計年度任用職員募集のお知らせ",
+    "link": "https://www.city.inzai.lg.jp/0000022980.html",
+    "desc": "図書館の令和8年度会計年度任用職員募集のお知らせページです。",
+    "pub_iso": "2026-12-01T00:00:01+09:00",
+    "pub_str": "2026年12月1日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-01T00:37:22.237479+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "令和8年度イングリッシュアカデミージャンプ(印西市中学生海外派遣研修) 及び報告会　報告動画公開",
+    "link": "https://www.city.inzai.lg.jp/0000022926.html",
+    "desc": "",
+    "pub_iso": "2026-12-01T00:00:00+09:00",
+    "pub_str": "2026年12月1日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-01T00:37:22.237479+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "令和8年度　幼児期～思春期子育て連続講座「思春期と向き合う親の心構えを学ぶ」（全4回）",
+    "link": "https://www.city.inzai.lg.jp/kosodatenavi/0000022747.html",
+    "desc": "",
+    "pub_iso": "2026-12-01T00:00:00+09:00",
+    "pub_str": "2026年12月1日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-01T00:37:22.237479+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "【印西市教育委員会・学務課】 市内小・中学校会計年度任用職員（非常勤職員）の募集について～令和8年度採用～",
+    "link": "https://www.city.inzai.lg.jp/0000022967.html",
+    "desc": "",
+    "pub_iso": "2026-12-01T00:00:00+09:00",
+    "pub_str": "2026年12月1日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-01T00:37:22.237479+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "ウォームシェアいんざい2026",
+    "link": "https://www.city.inzai.lg.jp/0000017010.html",
+    "desc": "",
+    "pub_iso": "2026-12-01T00:00:00+09:00",
+    "pub_str": "2026年12月1日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-01T00:37:22.237479+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "令和8年　冬の交通安全運動",
+    "link": "https://www.city.inzai.lg.jp/0000022666.html",
+    "desc": "",
+    "pub_iso": "2026-12-01T00:00:00+09:00",
+    "pub_str": "2026年12月1日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-01T00:37:22.237479+09:00",
     "retention_type": "regular"
   }
 ]
