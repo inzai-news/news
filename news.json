@@ -6196,8 +6196,8 @@
     "title": "BIG HOP印西は再開発を計画｜商業施設を先に整備しデータセンター2棟を併設・稼働は2030年代半ばが目標、市は「事前協議や許認可はまだ」・今のお店の扱いは未定",
     "link": "https://news.google.com/articles/CBMiakFVX3lxTE1oVzk2dkl0MFpjb3A1WXZ4Ykpra0EwczlEVk1oSFpfUnJPaGpRNWVTXzN6bnRhOE83c3phS0tJRXVMWFBibElwc0J1YzJ1WmhDM1dQMzZVcnpaWUxRUmVpeVV5QzF0dkcza2c?oc=5",
     "desc": "BIG HOP印西は再開発を計画｜商業施設を先に整備しデータセンター2棟を併設・稼働は2030年代半ばが目標、市は「事前協議や許認可はまだ」・今のお店の扱いは未定  ジモはる",
-    "pub_iso": "2026-11-27T17:00:00+09:00",
-    "pub_str": "2026年11月27日",
+    "pub_iso": "2026-11-07T17:00:00+09:00",
+    "pub_str": "2026年11月7日",
     "publisher": "ジモはる",
     "source": "google-news-inzai-oshirase",
     "category": "開発・暮らし",
@@ -8025,7 +8025,7 @@
     "pub_iso": "2026-12-01T08:04:48+09:00",
     "pub_str": "2026年12月1日",
     "publisher": "テレ朝NEWS",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "話題・その他",
     "collected_at": "2026-12-01T09:21:02.851173+09:00",
     "retention_type": "regular"
@@ -8086,6 +8086,18 @@
     "source": "google-news-inzai-chiba",
     "category": "話題・その他",
     "collected_at": "2026-12-01T18:37:17.332086+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "印西の牧の原出張所は12/4が最後、1/4に移転予定｜閉所中にカード手続きできる出張所は中央駅前だけ",
+    "link": "https://news.google.com/articles/CBMidkFVX3lxTE9sMjRwWmd4cldualI1UXhBMDBndW12MXotODAwNDR2RTltUC05TzlETFRwUXZzR2h5cXVxZGQ1cG1oZmZfUC1wem5CaGRCbTVoTHdIa040dnNRWDBxRkZuaHlDZndtbkhBZlU3dHZnVmliZnBVdEE?oc=5",
+    "desc": "印西の牧の原出張所は12/4が最後、1/4に移転予定｜閉所中にカード手続きできる出張所は中央駅前だけ  ジモはる",
+    "pub_iso": "2026-12-01T19:00:00+09:00",
+    "pub_str": "2026年12月1日",
+    "publisher": "ジモはる",
+    "source": "google-news-inzai-shi",
+    "category": "市政・行政",
+    "collected_at": "2026-12-01T20:09:28.631298+09:00",
     "retention_type": "regular"
   }
 ]
