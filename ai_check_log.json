@@ -10259,5 +10259,15 @@
     "link": "https://news.google.com/articles/CBMiY0FVX3lxTFBWQU82aW1FQmdWaFhxbmNDNzBOYm5ndkM5Wm02X05xdGNWdm52OGxiZUlmenQ1VkJQa3FLYTV0UkNhc3h3ckJpT1c4UXFQdWZoLU5IYnhGVGZINzluR3VZWl9UZw?oc=5",
     "similar_to": null,
     "ai_reason": "11/30採用のPR TIMES印西市異文化交流記事と同一ニュース"
+  },
+  {
+    "run_ts": "2026-12-02T08:50:22.418258+09:00",
+    "date": "2026年12月1日",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "新規オープンのお知らせ「カーテンじゅうたん王国 牧の原モア店」",
+    "link": "https://www.makinohara-more.com/event-topics/%e6%96%b0%e8%a6%8f%e3%82%aa%e3%83%bc%e3%83%97%e3%83%b3%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%80%8c%e3%82%ab%e3%83%bc%e3%83%86%e3%83%b3%e3%81%98%e3%82%85%e3%81%86%e3%81%9f%e3%82%93%e7%8e%8b/",
+    "similar_to": "【2026年12月11日 開店】カーテンじゅうたん王国 牧の原モア店（移転）",
+    "ai_reason": "開店・閉店カテゴリのstore_event記事と同一店舗の重複(ユーザー指示で除外)"
   }
 ]

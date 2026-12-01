@@ -190,7 +190,7 @@ def is_expired(item: dict, today=None) -> bool:
 # 「都市計画変更の手続き（タウンセンター地区地区計画）」と「…（印旛日本医大駅前周辺地区地区計画）」
 # のように括弧内が本題の別ページが類似度1.0になり誤って自動除外された。
 _DEDUP_TRAILING_PAREN = re.compile(
-    r"\s*[\(（][^()（）]{0,30}(?:ニュース|NEWS|News|news|掲載|新聞|TIMES|通信|Yahoo|LINE|メニュー|ポータル)[^()（）]{0,30}[\)）]\s*$"
+    r"\s*[\(（][^()（）]{0,30}(?:ニュース|NEWS|News|news|掲載|新聞|TIMES|通信|Yahoo|LINE|メニュー|ポータル|日報|オンライン)[^()（）]{0,30}[\)）]\s*$"
 )
 _DEDUP_LEADING_PRTIMES = re.compile(r"^【PR TIMES[^】]*】")
 _DEDUP_TRAILING_PUBLISHER = re.compile(r"\s+[-‐－|｜]\s+[^-‐－|｜]{1,30}$")
