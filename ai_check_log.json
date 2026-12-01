@@ -10249,5 +10249,15 @@
     "link": "https://news.google.com/articles/CBMifEFVX3lxTE1GOExtYWF1N1FveTRzMC1mNERUV1l6LVlSYWtFR25LN041QmhpWmxfVkpDMTJDRTNhLUEzaHB2SzVRNVdSRXVzdDhQNmZjYnlhblo5ZE9ab2ttaVJ6c2JKcDUzY3kyakxPTFIwamZsbS1zVUpEdDlCeHh5bUw?oc=5",
     "similar_to": null,
     "ai_reason": "イオンモール千葉NT公式「ポケモンしんかラリー」(11/22)と同一イベント"
+  },
+  {
+    "run_ts": "20261202-0849",
+    "date": "2026-12-02",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "学校生活通じ異文化交流 千葉県印西市、イの中学生受け入れ",
+    "link": "https://news.google.com/articles/CBMiY0FVX3lxTFBWQU82aW1FQmdWaFhxbmNDNzBOYm5ndkM5Wm02X05xdGNWdm52OGxiZUlmenQ1VkJQa3FLYTV0UkNhc3h3ckJpT1c4UXFQdWZoLU5IYnhGVGZINzluR3VZWl9UZw?oc=5",
+    "similar_to": null,
+    "ai_reason": "11/30採用のPR TIMES印西市異文化交流記事と同一ニュース"
   }
 ]
