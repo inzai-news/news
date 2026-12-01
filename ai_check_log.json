@@ -10219,5 +10219,25 @@
     "link": "https://news.google.com/articles/CBMifEFVX3lxTE5vV2VVNE5vOUFTZFctYkVTNGlEMGppYmxkbThTT1BTTEl5bDA1V253MTR5Y2IzZ1RJSmViTnE4Wndlek1fbG9RVnlZNmJScHJFdGtKcC10SGY1YzVPNWtJSnFubkZiUUk0UG9SYlBDSUNtRi1ZZ3A3S3Jnby0?oc=5",
     "similar_to": null,
     "ai_reason": "印西署巡査部長の拳銃窃盗逮捕、採用済みテレ朝NEWS記事と同一ニュース"
+  },
+  {
+    "run_ts": "20261201-1837",
+    "date": "2026-12-01",
+    "ai_decision": "auto_exclude",
+    "similarity": 0.82,
+    "title": "指導課の会計年度任用職員(歯科衛生士)を募集します",
+    "link": "https://www.city.inzai.lg.jp/0000022968.html",
+    "similar_to": "指導課の会計年度任用職員（一般事務）を募集します",
+    "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
+  },
+  {
+    "run_ts": "20261201-1837",
+    "date": "2026-12-01",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "警察署から拳銃と銃弾盗んだか　千葉・印西署の巡査部長逮捕　「身に覚えない」",
+    "link": "https://news.google.com/articles/CBMi2AFBVV95cUxNY3hrTFBudXNkMUlCUllGek1GQnZTd2lsT0hVUElrRjJ3U3BHZERXQWU5RkNSRkhST3RXcnljMk9oYWVzQjFqbEZMaTJzOTdrUzhEaXJlbUs0cFVnUE01WUFhMnNHeVhDeW01cEVJYmYyNGpiMGNVMzhmX0YxS1VMelJKYjJxQkpmWXZBMkpycHh1WEd5Yy1GTkhXdnZhZDV1RHpQakVCN2VLaWdpYm0tZE9mUnRINVFRSHlER29FSV9ENGJqdTduMVJKOTlKTk16NTlMVXBjYkzSAYcBQVVfeXFMTTJJQnJyMllRbjVxdHE4VF9ndXRzWFNDNElzdUFoVTV3VkNpcG9hS2Z1Mmsya0JKMFJUSXBnRVQ4d1FySmNYMjB4SDNoRFF6azNSWUFXZllndVg5Ykw2bTB1clhObUtidHZqV0ZQTlFQdVY1WFZSU0FwbXBHMm8tUG9iQ2xaR3NJ?oc=5",
+    "similar_to": null,
+    "ai_reason": "印西署巡査部長の拳銃窃盗逮捕、採用済みテレ朝NEWS記事と同一ニュース"
   }
 ]
