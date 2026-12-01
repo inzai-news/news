@@ -4039,8 +4039,8 @@
     "title": "成田・印西・栄・酒々井・富里のイベント予定(10月〜12月)｜毎年の催しカレンダー、月ごとの祭り・マルシェ・文化祭の日程と会場・駐車場・雨天",
     "link": "https://news.google.com/articles/CBMie0FVX3lxTFB2dGl0Q19RdHBhMHQ0ekVxVlBROW40TVo0NEVOeGVoTXBrOWJLRURmLThuM3RzWjdlT3pUa1VyYmZoN2FMYk5ibEF0TGNuck5wMGx5SXJMelZ1dmtJV2tiSTNVeGR3d05Ub1hnQXp3bnVYUEhpN0VTMWpwOA?oc=5",
     "desc": "成田・印西・栄・酒々井・富里のイベント予定(10月〜12月)｜毎年の催しカレンダー、月ごとの祭り・マルシェ・文化祭の日程と会場・駐車場・雨天  ジモはる",
-    "pub_iso": "2026-11-27T17:00:00+09:00",
-    "pub_str": "2026年11月27日",
+    "pub_iso": "2026-10-13T16:00:00+09:00",
+    "pub_str": "2026年10月13日",
     "publisher": "ジモはる",
     "source": "google-news-inzai-event",
     "category": "イベント・文化",
@@ -4155,7 +4155,7 @@
     "pub_iso": "2026-09-02T16:00:00+09:00",
     "pub_str": "2026年9月2日",
     "publisher": "estie",
-    "source": "google-news-inzai-chiba",
+    "source": "google-news-inzai-shi",
     "category": "開発・暮らし",
     "collected_at": "2026-10-14T09:37:55.854310+09:00",
     "retention_type": "regular"
@@ -4545,7 +4545,7 @@
     "pub_iso": "2026-10-19T16:00:00+09:00",
     "pub_str": "2026年10月19日",
     "publisher": "物流ニュースのLNEWS",
-    "source": "google-news-inzai-chiba",
+    "source": "google-news-inzai-shi",
     "category": "開発・暮らし",
     "collected_at": "2026-10-19T17:39:26.999549+09:00",
     "retention_type": "regular"
@@ -5268,7 +5268,7 @@
     "pub_iso": "2026-10-27T16:00:00+09:00",
     "pub_str": "2026年10月27日",
     "publisher": "日本経済新聞",
-    "source": "google-news-inzai-chiba",
+    "source": "google-news-inzai-shi",
     "category": "開発・暮らし",
     "collected_at": "2026-10-27T18:27:01.916456+09:00",
     "retention_type": "regular"
@@ -7186,7 +7186,7 @@
     "pub_iso": "2026-11-19T17:00:00+09:00",
     "pub_str": "2026年11月19日",
     "publisher": "日本経済新聞",
-    "source": "google-news-inzai-chiba",
+    "source": "google-news-inzai-shi",
     "category": "開発・暮らし",
     "collected_at": "2026-11-21T12:04:56.651337+09:00",
     "retention_type": "regular"
@@ -7788,7 +7788,7 @@
     "pub_iso": "2026-11-28T10:59:47+09:00",
     "pub_str": "2026年11月28日",
     "publisher": "千葉テレビ放送",
-    "source": "google-news-inzai-chiba",
+    "source": "google-news-inzai-shi",
     "category": "開発・暮らし",
     "collected_at": "2026-11-28T16:56:39.852386+09:00",
     "retention_type": "regular"
@@ -7893,7 +7893,7 @@
     "pub_iso": "2026-11-30T18:30:00+09:00",
     "pub_str": "2026年11月30日",
     "publisher": "ジモはる",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-oshirase",
     "category": "イベント・文化",
     "collected_at": "2026-11-30T18:37:20.716036+09:00",
     "retention_type": "regular"
@@ -8025,7 +8025,7 @@
     "pub_iso": "2026-12-01T08:04:48+09:00",
     "pub_str": "2026年12月1日",
     "publisher": "テレ朝NEWS",
-    "source": "google-news-inzai-chiba",
+    "source": "google-news-inzai-shi",
     "category": "話題・その他",
     "collected_at": "2026-12-01T09:21:02.851173+09:00",
     "retention_type": "regular"
@@ -8095,7 +8095,7 @@
     "pub_iso": "2026-12-01T19:00:00+09:00",
     "pub_str": "2026年12月1日",
     "publisher": "ジモはる",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-oshirase",
     "category": "市政・行政",
     "collected_at": "2026-12-01T20:09:28.631298+09:00",
     "retention_type": "regular"
