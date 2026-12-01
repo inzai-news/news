@@ -10159,5 +10159,25 @@
     "link": "https://news.google.com/articles/CBMickFVX3lxTFA4R1NfVW5uS3lsemY0NmR2SnZSV1JPcVVtU2pCYWptVHU1V2hqOVZBeFFWeWU1ZXhDVUEzNUtzemVSVmlaMTBfRVRwcVJtR3FXYUJGYUtheWFsUk5tUzl6TnREbGtjWGoxcjFkUVpPWkpoZw?oc=5",
     "similar_to": "【千葉県 印西市】ソーラン節からホームステイまで！ありのままの日常を共有し、こどもたちの国際的な視野を育む異文化交流",
     "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
+  },
+  {
+    "run_ts": "20261201-0921",
+    "date": "2026-12-01",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "警察署の拳銃と銃弾を盗んだ疑い 千葉県警印西署巡査部長の男を逮捕 発射の形跡はなし",
+    "link": "https://news.google.com/articles/CBMidkFVX3lxTE1LVEJ5bk5Nemc0MWVGU2JVbk9jTWgtZDdTNC1BYmd0LTRsVGlCZkZlMHNva1RKNWlCSE5mcElsSmhxRno3VnJPY3dZQ0VaWTlFbVRnWDBPbUFnQThscl9UVnIzazBxZzhtY2xPdEN5dTRFbkhyUFE?oc=5",
+    "similar_to": null,
+    "ai_reason": "印西署巡査部長の拳銃窃盗逮捕、テレ朝NEWS記事と同一ニュース"
+  },
+  {
+    "run_ts": "20261201-0921",
+    "date": "2026-12-01",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "【速報】拳銃と弾を盗んだ疑い印西署の巡査部長逮捕 使用形跡なし、「身に覚えはない」と否認 千葉県警",
+    "link": "https://news.google.com/articles/CBMiS0FVX3lxTFB5dnZ3Q184VEZOZ3RCYU5FYTVGT3RxaGFXQkhlTVZqSEpBek1nWWpoQjVibGtuZVVfX0FLcy1IRjVFLVFyY0ZfWjFoVQ?oc=5",
+    "similar_to": null,
+    "ai_reason": "印西署巡査部長の拳銃窃盗逮捕、テレ朝NEWS記事と同一ニュース"
   }
 ]

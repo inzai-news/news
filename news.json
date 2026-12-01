@@ -3226,7 +3226,7 @@
     "pub_iso": "2026-10-06T16:00:00+09:00",
     "pub_str": "2026年10月6日",
     "publisher": "産経ニュース",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "開発・暮らし",
     "collected_at": "2026-10-06T09:37:25.247771+09:00",
     "retention_type": "regular"
@@ -5268,7 +5268,7 @@
     "pub_iso": "2026-10-27T16:00:00+09:00",
     "pub_str": "2026年10月27日",
     "publisher": "日本経済新聞",
-    "source": "google-news-inzai-chiba",
+    "source": "google-news-inzai-shi",
     "category": "開発・暮らし",
     "collected_at": "2026-10-27T18:27:01.916456+09:00",
     "retention_type": "regular"
@@ -7075,8 +7075,8 @@
     "title": "制限付き一般競争入札（事後審査型）の公告（令和8年11月20日公告）",
     "link": "https://www.city.inzai.lg.jp/0000022938.html",
     "desc": "",
-    "pub_iso": "2026-11-20T08:44:24+09:00",
-    "pub_str": "2026年11月20日",
+    "pub_iso": "2026-12-01T08:29:20+09:00",
+    "pub_str": "2026年12月1日",
     "publisher": "印西市",
     "source": "inzai-city-official",
     "category": "市政・行政",
@@ -7784,10 +7784,10 @@
   {
     "title": "【国道464号】北千葉道路 印西市内で衝突事故 一部通行止め解除（28日10:45現在）",
     "link": "https://news.google.com/articles/CBMiX0FVX3lxTE5ZN2lHMXE0UUF2NFN4bzM4Wi1NWlFRVmEybTFqamJxZmpBRTk3TmhZclNxR2xqcHRteFNIVVl3TGZkaGFsMFl5X0ltLXFqSUxnOTV0bnJqQ1V3WjBySEt3?oc=5",
-    "desc": "【国道464号】北千葉道路 印西市内で衝突事故 一部通行止め解除（28日10:45現在）  千葉テレビ放送",
+    "desc": "【国道464号】北千葉道路 印西市内で衝突事故 一部通行止め解除（28日10:45現在）  千葉テレビ放送株式会社",
     "pub_iso": "2026-11-28T10:59:47+09:00",
     "pub_str": "2026年11月28日",
-    "publisher": "千葉テレビ放送",
+    "publisher": "千葉テレビ放送株式会社",
     "source": "google-news-inzai-shi",
     "category": "開発・暮らし",
     "collected_at": "2026-11-28T16:56:39.852386+09:00",
@@ -7800,7 +7800,7 @@
     "pub_iso": "2026-11-25T17:00:00+09:00",
     "pub_str": "2026年11月25日",
     "publisher": "ジモはる",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-oshirase",
     "category": "開発・暮らし",
     "collected_at": "2026-11-28T16:56:39.852386+09:00",
     "retention_type": "regular"
@@ -7893,7 +7893,7 @@
     "pub_iso": "2026-11-30T18:30:00+09:00",
     "pub_str": "2026年11月30日",
     "publisher": "ジモはる",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-oshirase",
     "category": "イベント・文化",
     "collected_at": "2026-11-30T18:37:20.716036+09:00",
     "retention_type": "regular"
@@ -7980,6 +7980,54 @@
     "source": "inzai-city-official",
     "category": "市政・行政",
     "collected_at": "2026-12-01T00:37:22.237479+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "市内小学校で働く「英語教育コーディネーター」会計年度任用職員（非常勤職員）を募集します（令和9年度採用）",
+    "link": "https://www.city.inzai.lg.jp/0000022903.html",
+    "desc": "",
+    "pub_iso": "2026-12-01T09:00:00+09:00",
+    "pub_str": "2026年12月1日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-01T09:21:02.851173+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "【施設を追加しました（特別養護老人ホームサクラビア印西）】災害発生時における福祉避難所の設置運営に関する協定",
+    "link": "https://www.city.inzai.lg.jp/0000005973.html",
+    "desc": "",
+    "pub_iso": "2026-12-01T09:00:00+09:00",
+    "pub_str": "2026年12月1日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-01T09:21:02.851173+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "「学習指導員（言語通級指導）」会計年度任用職員（非常勤職員）を募集します（令和9年度採用）",
+    "link": "https://www.city.inzai.lg.jp/0000022940.html",
+    "desc": "",
+    "pub_iso": "2026-12-01T09:00:00+09:00",
+    "pub_str": "2026年12月1日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-01T09:21:02.851173+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "千葉・印西署から紛失した拳銃と実弾が自宅から見つかる 巡査部長を窃盗容疑で逮捕",
+    "link": "https://news.google.com/articles/CBMickFVX3lxTE1zb0lZRmpsSlJ0d01NMks3aEYySFhGTVlaRV9HZ1FZdWNmbHlfZkhqUmE1YWRvTGJOUGVJNHNXUGZfSHh0YVN3b1VkNVUwVjZTMjJrYzF4NDMwTGwyLXluYWpUMnBGcDlvcFE0LTBFWTJXdw?oc=5",
+    "desc": "千葉・印西署から紛失した拳銃と実弾が自宅から見つかる 巡査部長を窃盗容疑で逮捕  テレ朝NEWS",
+    "pub_iso": "2026-12-01T08:04:48+09:00",
+    "pub_str": "2026年12月1日",
+    "publisher": "テレ朝NEWS",
+    "source": "google-news-inzai-chiba",
+    "category": "話題・その他",
+    "collected_at": "2026-12-01T09:21:02.851173+09:00",
     "retention_type": "regular"
   }
 ]
