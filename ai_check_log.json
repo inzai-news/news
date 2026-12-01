@@ -10179,5 +10179,45 @@
     "link": "https://news.google.com/articles/CBMiS0FVX3lxTFB5dnZ3Q184VEZOZ3RCYU5FYTVGT3RxaGFXQkhlTVZqSEpBek1nWWpoQjVibGtuZVVfX0FLcy1IRjVFLVFyY0ZfWjFoVQ?oc=5",
     "similar_to": null,
     "ai_reason": "印西署巡査部長の拳銃窃盗逮捕、テレ朝NEWS記事と同一ニュース"
+  },
+  {
+    "run_ts": "20261201-1225",
+    "date": "2026-12-01",
+    "ai_decision": "auto_exclude",
+    "similarity": 0.85,
+    "title": "拳銃と弾を盗んだ疑い印西署の巡査部長逮捕 使用形跡なし、「身に覚えはない」と否認 千葉県警",
+    "link": "https://news.google.com/articles/CBMigAFBVV95cUxOU25mMjZyNEw5TjlGSUxRN0pBalEzQ3Z2VHJqdWZYd1VBMnlQWFZuMzZZNnJZVVdFc2h6eF9rWXA4RnNud01hS2hsQUlPbWZRZkxjRzFGbjE5TGxKZ1E2S09OaG9vbjEtcFBkV2tzRmtQV0FQRG1zT3J6dlRoekNhNA?oc=5",
+    "similar_to": "【速報】拳銃と弾を盗んだ疑い印西署の巡査部長逮捕 使用形跡なし、「身に覚えはない」と否認 千葉県警（千葉日報オンライン）",
+    "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
+  },
+  {
+    "run_ts": "20261201-1226",
+    "date": "2026-12-01",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "【速報】拳銃と弾を盗んだ疑い印西署の巡査部長逮捕 使用形跡なし、「身に覚えはない」と否認 千葉県警（千葉日報オンライン）",
+    "link": "https://news.google.com/articles/CBMif0FVX3lxTE5kZEFHbmpmeml2UTVxaGthbzY3SHRqeFJNOFZIU094Qm9tYzJtQjAzMTFQU202djRSWXV3NDhwd1QzRnV0d0lkaUpqWTVtZjdlSHVQTHh6MlA2RmFad2FQZ3hXaVpjR3psWHM4Y3VHLUFPQW1ZSzFIUk83S1NMVWM?oc=5",
+    "similar_to": null,
+    "ai_reason": "印西署巡査部長の拳銃窃盗逮捕、採用済みテレ朝NEWS記事と同一ニュース"
+  },
+  {
+    "run_ts": "20261201-1226",
+    "date": "2026-12-01",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "警察署から拳銃1丁と実弾5発を盗んだ疑い 巡査部長の47歳男逮捕 自宅で発見も使用形跡なし 容疑を否認 千葉・印西市",
+    "link": "https://news.google.com/articles/CBMibkFVX3lxTE92TzZQNHViYjk3bmM2YnBsYUdZTXlZbFZCUThGRzBkVE9rRndJRlZwdTVxcDIxT2JibGJvTG9PZHplOTduWGRMSTRmYmVDc0VvNGc0ZUdKSlpkaVN5c2N2X19SV3QyaEpSNm41X1Bn?oc=5",
+    "similar_to": null,
+    "ai_reason": "印西署巡査部長の拳銃窃盗逮捕、採用済みテレ朝NEWS記事と同一ニュース"
+  },
+  {
+    "run_ts": "20261201-1226",
+    "date": "2026-12-01",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "署内の保管庫から拳銃など盗んだか 千葉県警印西署の警察官の男を逮捕（2026年11月30日掲載）",
+    "link": "https://news.google.com/articles/CBMifEFVX3lxTE5vV2VVNE5vOUFTZFctYkVTNGlEMGppYmxkbThTT1BTTEl5bDA1V253MTR5Y2IzZ1RJSmViTnE4Wndlek1fbG9RVnlZNmJScHJFdGtKcC10SGY1YzVPNWtJSnFubkZiUUk0UG9SYlBDSUNtRi1ZZ3A3S3Jnby0?oc=5",
+    "similar_to": null,
+    "ai_reason": "印西署巡査部長の拳銃窃盗逮捕、採用済みテレ朝NEWS記事と同一ニュース"
   }
 ]
