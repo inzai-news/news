@@ -8025,7 +8025,7 @@
     "pub_iso": "2026-12-01T08:04:48+09:00",
     "pub_str": "2026年12月1日",
     "publisher": "テレ朝NEWS",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "話題・その他",
     "collected_at": "2026-12-01T09:21:02.851173+09:00",
     "retention_type": "regular"
@@ -8040,6 +8040,18 @@
     "source": "inzai-city-official",
     "category": "市政・行政",
     "collected_at": "2026-12-01T12:25:58.381365+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "若年性認知症のつどい",
+    "link": "https://www.city.inzai.lg.jp/0000020451.html",
+    "desc": "",
+    "pub_iso": "2026-12-01T14:00:51+09:00",
+    "pub_str": "2026年12月1日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-01T14:37:19.131711+09:00",
     "retention_type": "regular"
   }
 ]
