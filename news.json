@@ -4146,8 +4146,8 @@
     "title": "市民団体によるイルミネーション",
     "link": "https://www.city.inzai.lg.jp/0000013527.html",
     "desc": "",
-    "pub_iso": "2026-10-16T09:00:00+09:00",
-    "pub_str": "2026年10月16日",
+    "pub_iso": "2026-12-02T09:56:37+09:00",
+    "pub_str": "2026年12月2日",
     "publisher": "印西市",
     "source": "inzai-city-official",
     "category": "市政・行政",
@@ -7883,6 +7883,48 @@
     "source": "google-news-inzai-shi",
     "category": "市政・行政",
     "collected_at": "2026-12-02T00:37:57.686007+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "【12/20(日)】モアマルシェ開催！",
+    "link": "https://www.makinohara-more.com/event-topics/1220moremarche/",
+    "pub_str": "2026年12月2日",
+    "publisher": "牧の原モア",
+    "source": "makinohara-more",
+    "category": "牧の原モア",
+    "collected_at": "2026-12-02T12:34:28.190244+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "イオンペイ決済限定 お買物チャレンジ抽選会開催中♪",
+    "link": "https://chibanewtown.aeonmall.jp/event/490d8433-208c-481f-98ed-ead5f29fc3da",
+    "pub_str": "2026年12月2日",
+    "publisher": "イオンモール千葉ニュータウン",
+    "source": "aeonmall-chibanewtown-event",
+    "category": "イオンモール千葉ニュータウン",
+    "collected_at": "2026-12-02T12:34:28.190244+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "絵付けワークショップ 「羊の絵付け体験」2027年干支【羊】ver. 真っ白な羊の人形に好きな絵や模様を描こう",
+    "link": "https://chibanewtown.aeonmall.jp/event/a48f670d-5c5a-42b5-958d-4ff9fb5df75b",
+    "pub_str": "2026年12月2日",
+    "publisher": "イオンモール千葉ニュータウン",
+    "source": "aeonmall-chibanewtown-event",
+    "category": "イオンモール千葉ニュータウン",
+    "collected_at": "2026-12-02T12:34:28.190244+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "INBA9（成田市・佐倉市・四街道市・八街市・印西市・白井市・富里市・酒々井町・栄町）関連イベント",
+    "link": "https://www.city.inzai.lg.jp/0000022866.html",
+    "desc": "",
+    "pub_iso": "2026-12-02T09:58:01+09:00",
+    "pub_str": "2026年12月2日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-02T12:34:28.190244+09:00",
     "retention_type": "regular"
   }
 ]
