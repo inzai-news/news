@@ -10289,5 +10289,15 @@
     "link": "https://news.google.com/articles/CBMif0FVX3lxTE8zQzR4TEx3VzNkdm5DUEdMSERJOFdnX0dvN2gweTNkR201WVBnYzVtdV9KWmtOQjBEd2ZEM191ZFVUTTB3OFN1YS01MkFZYV9Ta281OS1NZE1KV3ozVkpiOUJ0eW9ocDZDT3hNZE9UN3BNUk1fVEYwNm05SEQ1RGM?oc=5",
     "similar_to": null,
     "ai_reason": "印西署巡査部長の拳銃窃盗逮捕、採用済みテレ朝NEWS記事と同一ニュース"
+  },
+  {
+    "run_ts": "20261203-1214",
+    "date": "2026-12-03",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "印西市のデータセンター2物件の持分を約1,700億円で取得 Keppel DC REIT",
+    "link": "https://news.google.com/articles/CBMifEFVX3lxTE5kbGw4OTlTTXMyd0NXRzIzWURIRTBxOEZjX0otTXFMaEtmQ28wTEhXaU9vaElYbFZyODdxaF9SNUEwQVpYTDlzV2RLMmE4d0FEb1k3UGIxMlY3bG5SZ0xrX0xxbHdFNVdGcTZDaE5CUWRIS0t0WXYzeW83QWQ?oc=5",
+    "similar_to": "",
+    "ai_reason": "ルールベース: 掲載期限(3か月/6か月)を超えた記事のため対象外"
   }
 ]

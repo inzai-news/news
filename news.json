@@ -7814,5 +7814,41 @@
     "collected_at": "2026-12-03T09:38:30.632314+09:00",
     "retention_type": "store_event",
     "announce_str": "2026年12月3日"
+  },
+  {
+    "title": "住宅敷地内のがけ崩れについて",
+    "link": "https://www.city.inzai.lg.jp/0000022998.html",
+    "desc": "住宅敷地内のがけ崩れについてご案内するページです。",
+    "pub_iso": "2026-12-03T11:51:43+09:00",
+    "pub_str": "2026年12月3日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-03T12:14:34.882395+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "【注意喚起：マイナンバーカード】デジタル庁を装った詐欺メールにご注意ください",
+    "link": "https://www.city.inzai.lg.jp/0000023010.html",
+    "desc": "",
+    "pub_iso": "2026-12-03T11:24:38+09:00",
+    "pub_str": "2026年12月3日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-03T12:14:34.882395+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "がけ地整備補助金制度のご案内",
+    "link": "https://www.city.inzai.lg.jp/0000022986.html",
+    "desc": "",
+    "pub_iso": "2026-12-03T11:11:23+09:00",
+    "pub_str": "2026年12月3日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-03T12:14:34.882395+09:00",
+    "retention_type": "regular"
   }
 ]
