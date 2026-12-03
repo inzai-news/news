@@ -10299,5 +10299,15 @@
     "link": "https://news.google.com/articles/CBMifEFVX3lxTE5kbGw4OTlTTXMyd0NXRzIzWURIRTBxOEZjX0otTXFMaEtmQ28wTEhXaU9vaElYbFZyODdxaF9SNUEwQVpYTDlzV2RLMmE4d0FEb1k3UGIxMlY3bG5SZ0xrX0xxbHdFNVdGcTZDaE5CUWRIS0t0WXYzeW83QWQ?oc=5",
     "similar_to": "",
     "ai_reason": "ルールベース: 掲載期限(3か月/6か月)を超えた記事のため対象外"
+  },
+  {
+    "run_ts": "20261203-1437",
+    "date": "2026-12-03",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "一番くじ公式ショップ 千葉ニュータウン店をオープンへ",
+    "link": "https://news.google.com/articles/CBMiR0FVX3lxTE0xNGNFZG1RZzItUGI0aTJES2Nlbno3SXNpWDAtRzBONF9DdTU5ZkV1T0hiYkNhd2h1Z3IzT0pGeGdkd2t5VmlZ?oc=5",
+    "similar_to": null,
+    "ai_reason": "Dtimes記事と同一ニュースの重複"
   }
 ]

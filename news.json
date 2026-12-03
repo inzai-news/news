@@ -7850,5 +7850,30 @@
     "category": "市政・行政",
     "collected_at": "2026-12-03T12:14:34.882395+09:00",
     "retention_type": "regular"
+  },
+  {
+    "title": "令和9年4月入園（2次）の保育園入園申込み",
+    "link": "https://www.city.inzai.lg.jp/kosodatenavi/0000020864.html",
+    "desc": "",
+    "pub_iso": "2026-12-03T12:12:10+09:00",
+    "pub_str": "2026年12月3日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-03T14:37:35.693494+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "【2026年12月10日 開店】一番くじ公式ショップ 千葉ニュータウン店",
+    "link": "https://news.google.com/articles/CBMiRkFVX3lxTFBSYk1DbC1PNjN0LXVLcXN5SEFuZWY5VFNScnhPVFBTSVRmSjRfUmRZQVVEWXlFVXlrekpDNXkxb3FzSGkxVnc?oc=5",
+    "desc": "千葉ニュータウンに「一番くじ」専門店が開店！一番くじ公式ショップ 千葉ニュータウン店  Dtimes",
+    "pub_iso": "2026-12-03T13:34:26+09:00",
+    "pub_str": "2026年12月10日",
+    "publisher": "Dtimes",
+    "source": "google-news-inzai-newshop",
+    "category": "開店・閉店",
+    "collected_at": "2026-12-03T14:37:35.693494+09:00",
+    "retention_type": "store_event",
+    "announce_str": "2026年12月3日"
   }
 ]
