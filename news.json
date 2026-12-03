@@ -427,18 +427,6 @@
     "retention_type": "regular"
   },
   {
-    "title": "北総線・成田スカイアクセス",
-    "link": "https://www.city.inzai.lg.jp/0000008909.html",
-    "desc": "",
-    "pub_iso": "2026-09-03T11:21:12+09:00",
-    "pub_str": "2026年9月3日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-08-20T16:22:00.378770+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "災害援護資金貸付のご案内",
     "link": "https://www.city.inzai.lg.jp/0000022382.html",
     "desc": "",
@@ -685,60 +673,6 @@
     "retention_type": "store_event"
   },
   {
-    "title": "イオンモール特別企画 イベントキャラバン イオンモール よしもと全国お笑いツアー ～生のお笑いイベントを全国へ！～",
-    "link": "https://chibanewtown.aeonmall.jp/event/1ab7559a-bd53-441e-aec8-1c7a928fb83c",
-    "pub_str": "2026年9月3日",
-    "publisher": "イオンモール千葉ニュータウン",
-    "source": "aeonmall-chibanewtown-event",
-    "category": "イオンモール千葉ニュータウン",
-    "collected_at": "2026-09-03T09:12:11.193460+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "田島燃　木のアート「浮遊する魂」（前期 9月19日(土)～26日(土) 後期10月24日(土)～31日(土)）",
-    "link": "https://inzainet.com/event/garellywarane_260903/",
-    "pub_str": "2026年9月3日",
-    "publisher": "いんざいネット.com",
-    "source": "inzainet-event",
-    "category": "イベント・文化",
-    "collected_at": "2026-09-03T12:10:40.724496+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "学童クラブ指定管理者の募集について（3）",
-    "link": "https://www.city.inzai.lg.jp/0000022439.html",
-    "desc": "",
-    "pub_iso": "2026-09-03T15:00:00+09:00",
-    "pub_str": "2026年9月3日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-03T16:10:39.884213+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "「こども性暴力防止法」について",
-    "link": "https://www.city.inzai.lg.jp/0000022486.html",
-    "desc": "",
-    "pub_iso": "2026-09-03T14:11:39+09:00",
-    "pub_str": "2026年9月3日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-03T16:10:39.884213+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "【鎌ケ谷市・白井市・印西市】7日ごろまで大雨が続く可能性。あなたの家の浸水リスク、知っていますか？",
-    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/09/03/mamorioh-heavyrain/",
-    "pub_str": "2026年9月3日",
-    "publisher": "号外NET",
-    "source": "goguynet-kamagaya-shiroi-inzai",
-    "category": "鎌ヶ谷・白井",
-    "collected_at": "2026-09-03T18:10:52.237991+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "【印西市】9月13日（日）北総花の丘公園で「オータムフェア」が開催されます！ コントステージやマジックショー、フリーマーケット、野菜や梨の販売もあり！",
     "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/09/04/hananookakoenautumfair2026/",
     "pub_str": "2026年9月4日",
@@ -770,18 +704,6 @@
     "source": "inzai-city-official",
     "category": "市政・行政",
     "collected_at": "2026-09-04T12:10:40.110576+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "農産物の移動販売",
-    "link": "https://www.city.inzai.lg.jp/0000012593.html",
-    "desc": "",
-    "pub_iso": "2026-09-03T00:00:01+09:00",
-    "pub_str": "2026年9月3日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-04T14:11:19.616013+09:00",
     "retention_type": "regular"
   },
   {
@@ -7412,10 +7334,10 @@
   {
     "title": "【国道464号】北千葉道路 印西市内で衝突事故 一部通行止め解除（28日10:45現在）",
     "link": "https://news.google.com/articles/CBMiX0FVX3lxTE5ZN2lHMXE0UUF2NFN4bzM4Wi1NWlFRVmEybTFqamJxZmpBRTk3TmhZclNxR2xqcHRteFNIVVl3TGZkaGFsMFl5X0ltLXFqSUxnOTV0bnJqQ1V3WjBySEt3?oc=5",
-    "desc": "【国道464号】北千葉道路 印西市内で衝突事故 一部通行止め解除（28日10:45現在）  千葉テレビ放送株式会社",
+    "desc": "【国道464号】北千葉道路 印西市内で衝突事故 一部通行止め解除（28日10:45現在）  千葉テレビ放送",
     "pub_iso": "2026-11-28T10:59:47+09:00",
     "pub_str": "2026年11月28日",
-    "publisher": "千葉テレビ放送株式会社",
+    "publisher": "千葉テレビ放送",
     "source": "google-news-inzai-shi",
     "category": "開発・暮らし",
     "collected_at": "2026-11-28T16:56:39.852386+09:00",
@@ -7701,7 +7623,7 @@
     "pub_iso": "2026-12-01T16:40:51+09:00",
     "pub_str": "2026年12月1日",
     "publisher": "ジモはる",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "話題・その他",
     "collected_at": "2026-12-01T18:37:17.332086+09:00",
     "retention_type": "regular"

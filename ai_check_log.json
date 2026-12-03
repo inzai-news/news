@@ -10329,5 +10329,15 @@
     "link": "https://news.google.com/articles/CBMijgFBVV95cUxNbFBlWlo5WmRYTEl0ajRqM29WTFRCcXctTVd4dWl3YkxoZmctb3JLNFhJQ3Y2eWFEaFAyMEpCVG1UX2VSLVAybk1ZQzRNTGJyQ3FCNUZmODhsbldfRVlqVFVfekMtdzlnWlRSYjg4d0NIei13LTRuRWxVVTJ2NjVUR3A1RGdDMVZLLWhWbU9n?oc=5",
     "similar_to": "貴重な白鳥の飛来シーンも！ 印西市・本埜白鳥の郷 小学生が白鳥守る活動を体験",
     "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
+  },
+  {
+    "run_ts": "20261204-0037",
+    "date": "2026-12-04",
+    "ai_decision": "auto_exclude",
+    "similarity": null,
+    "title": "育った街で、育てたいと思える印西へ。― キャッチフレーズに込めた思い",
+    "link": "https://news.google.com/articles/CBMiX0FVX3lxTE5ncE5XbEMwRUZNcnFsalNBeEMxOHlqTUVjU1R2NnVUNlh0bzgxTFhZZEtOcjd0OU9Xa3VESktMZlgxNzFNYUhOVWVwcmRhUWQ3Mmo2enBodGZwWjh4X2dF?oc=5",
+    "similar_to": "",
+    "ai_reason": "ルールベース: publisher(選挙ドットコム)が収集除外対象のため"
   }
 ]
