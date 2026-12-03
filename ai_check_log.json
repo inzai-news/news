@@ -10319,5 +10319,15 @@
     "link": "https://news.google.com/articles/CBMiZ0FVX3lxTE1NTXNWVHlrRE1jbTZmLUljUzZnNVJMeGZvbEZwaTBPdEN1TDFGckRHakpwR3BSODM1SkJ1cUsteEo1amNfdGtHdFZUNHlfa1Z3WVdXekVaYXAtTWVaZ0hBTUh6b2MtdWs?oc=5",
     "similar_to": null,
     "ai_reason": "既存store_event【2026年12月10日 開店】一番くじ公式ショップ 千葉ニュータウン店と同一ニュース"
+  },
+  {
+    "run_ts": "20261203-2211",
+    "date": "2026-12-03",
+    "ai_decision": "auto_exclude",
+    "similarity": 0.92,
+    "title": "貴重な白鳥の飛来シーンも！ 印西市・本埜白鳥の郷 小学生が白鳥守る活動を体験（チバテレ）",
+    "link": "https://news.google.com/articles/CBMijgFBVV95cUxNbFBlWlo5WmRYTEl0ajRqM29WTFRCcXctTVd4dWl3YkxoZmctb3JLNFhJQ3Y2eWFEaFAyMEpCVG1UX2VSLVAybk1ZQzRNTGJyQ3FCNUZmODhsbldfRVlqVFVfekMtdzlnWlRSYjg4d0NIei13LTRuRWxVVTJ2NjVUR3A1RGdDMVZLLWhWbU9n?oc=5",
+    "similar_to": "貴重な白鳥の飛来シーンも！ 印西市・本埜白鳥の郷 小学生が白鳥守る活動を体験",
+    "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
   }
 ]
