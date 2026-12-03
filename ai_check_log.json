@@ -10309,5 +10309,15 @@
     "link": "https://news.google.com/articles/CBMiR0FVX3lxTE0xNGNFZG1RZzItUGI0aTJES2Nlbno3SXNpWDAtRzBONF9DdTU5ZkV1T0hiYkNhd2h1Z3IzT0pGeGdkd2t5VmlZ?oc=5",
     "similar_to": null,
     "ai_reason": "Dtimes記事と同一ニュースの重複"
+  },
+  {
+    "run_ts": "20261203-2037",
+    "date": "2026-12-03",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "千葉県印西市に「一番くじ公式ショップ」が登場 「千葉ニュータウン店」12月10日オープン",
+    "link": "https://news.google.com/articles/CBMiZ0FVX3lxTE1NTXNWVHlrRE1jbTZmLUljUzZnNVJMeGZvbEZwaTBPdEN1TDFGckRHakpwR3BSODM1SkJ1cUsteEo1amNfdGtHdFZUNHlfa1Z3WVdXekVaYXAtTWVaZ0hBTUh6b2MtdWs?oc=5",
+    "similar_to": null,
+    "ai_reason": "既存store_event【2026年12月10日 開店】一番くじ公式ショップ 千葉ニュータウン店と同一ニュース"
   }
 ]
