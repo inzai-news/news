@@ -10269,5 +10269,25 @@
     "link": "https://www.makinohara-more.com/event-topics/%e6%96%b0%e8%a6%8f%e3%82%aa%e3%83%bc%e3%83%97%e3%83%b3%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%80%8c%e3%82%ab%e3%83%bc%e3%83%86%e3%83%b3%e3%81%98%e3%82%85%e3%81%86%e3%81%9f%e3%82%93%e7%8e%8b/",
     "similar_to": "【2026年12月11日 開店】カーテンじゅうたん王国 牧の原モア店（移転）",
     "ai_reason": "開店・閉店カテゴリのstore_event記事と同一店舗の重複(ユーザー指示で除外)"
+  },
+  {
+    "run_ts": "20261203-0938",
+    "date": "2026-12-03",
+    "ai_decision": "auto_exclude",
+    "similarity": 1.0,
+    "title": "千葉・印西署から紛失した拳銃と実弾が自宅から見つかる　巡査部長を窃盗容疑で逮捕",
+    "link": "https://news.google.com/articles/CBMihwFBVV95cUxPNkhQUXlPSEVnYjBxSFdlTlo0QjhhaWNtd2JIbkJaeWllSTVhSHJIaHNYV0NVVm1tdUljZWU3V01wMGxaYm1zeF9qQ1ZZM3ZQQ2hhSnpGQ1drdjJEdHlxMW1xSFpoOXJsZ1pKNUxiS1RLUXRkbUVoRlotM2kwTGlKc3dwWGFlekHSAYwBQVVfeXFMUGZfQjJwOHNoMnUtZE9EOFBIb0pOT3paYWVoVWNkNTQtY1ExTzBmcURHVE9jMHh4X2xjQ25GbmlJRVkyYmEtU1NwVmRURVViUkRvMGx0a0xuUjJSVzNrcUFuRFZWSkRRWENRYk1lSWZjd0hzdUNadjNqanlsWnMwaTlsTkgxOFJJQkt1X0c?oc=5",
+    "similar_to": "千葉・印西署から紛失した拳銃と実弾が自宅から見つかる 巡査部長を窃盗容疑で逮捕",
+    "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
+  },
+  {
+    "run_ts": "20261203-0938",
+    "date": "2026-12-03",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "警察署から拳銃と銃弾盗んだか 千葉・印西署の巡査部長逮捕 「身に覚えない」（チバテレ）",
+    "link": "https://news.google.com/articles/CBMif0FVX3lxTE8zQzR4TEx3VzNkdm5DUEdMSERJOFdnX0dvN2gweTNkR201WVBnYzVtdV9KWmtOQjBEd2ZEM191ZFVUTTB3OFN1YS01MkFZYV9Ta281OS1NZE1KV3ozVkpiOUJ0eW9ocDZDT3hNZE9UN3BNUk1fVEYwNm05SEQ1RGM?oc=5",
+    "similar_to": null,
+    "ai_reason": "印西署巡査部長の拳銃窃盗逮捕、採用済みテレ朝NEWS記事と同一ニュース"
   }
 ]

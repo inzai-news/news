@@ -241,17 +241,6 @@
     "retention_type": "store_event"
   },
   {
-    "title": "令和8年度第1回防災講座「身近に迫る自然災害」",
-    "link": "https://www.city.inzai.lg.jp/bousaiportal/0000022199.html",
-    "desc": "",
-    "pub_iso": "2026-09-02T15:02:15+09:00",
-    "pub_str": "2026年9月2日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "retention_type": "regular"
-  },
-  {
     "title": "印西市全天候型こどもの遊び場整備プロジェクト",
     "link": "https://www.city.inzai.lg.jp/0000021927.html",
     "desc": "",
@@ -684,60 +673,6 @@
     "retention_type": "regular"
   },
   {
-    "title": "【印西市】「いんざい防災DAYS-家族・地域で考える日常防災と救急-」が9月5日（土）・6日（日）にジョイフル本田千葉ニュータウン店で開催されます！",
-    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/09/02/inzaibousaidays2026/",
-    "pub_str": "2026年9月2日",
-    "publisher": "号外NET",
-    "source": "goguynet-kamagaya-shiroi-inzai",
-    "category": "開発・暮らし",
-    "collected_at": "2026-09-02T08:44:34.456794+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "※開催内容変更のお知らせ　【9/19（土）・20（日）】夏の終わりの盆踊り大会2026開催！",
-    "link": "https://www.makinohara-more.com/event-topics/bonbdori202609/",
-    "pub_str": "2026年9月2日",
-    "publisher": "牧の原モア",
-    "source": "makinohara-more",
-    "category": "牧の原モア",
-    "collected_at": "2026-09-02T09:37:21.892551+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "9月21日は世界アルツハイマーデー・9月は認知症啓発月間",
-    "link": "https://www.city.inzai.lg.jp/0000016438.html",
-    "desc": "",
-    "pub_iso": "2026-09-02T10:31:51+09:00",
-    "pub_str": "2026年9月2日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-02T12:37:24.392184+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "認知症サポーターになりませんか？",
-    "link": "https://www.city.inzai.lg.jp/0000012610.html",
-    "desc": "",
-    "pub_iso": "2026-09-02T09:37:00+09:00",
-    "pub_str": "2026年9月2日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-02T12:37:24.392184+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "【9/19（土）・20（日）・21（月祝）】あそべぇる発掘恐竜ランドがやってくる！",
-    "link": "https://www.makinohara-more.com/event-topics/dinosaurland/",
-    "pub_str": "2026年9月2日",
-    "publisher": "牧の原モア",
-    "source": "makinohara-more",
-    "category": "牧の原モア",
-    "collected_at": "2026-09-02T14:37:24.690833+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "【2026年10月15日 開店】セブン-イレブン牧の原モア店",
     "link": "https://www.makinohara-more.com/event-topics/%e3%82%bb%e3%83%96%e3%83%b3-%e3%82%a4%e3%83%ac%e3%83%96%e3%83%b3%e7%89%a7%e3%81%ae%e5%8e%9f%e3%83%a2%e3%82%a2%e5%ba%97%e3%81%8c10%e6%9c%88%e4%b8%ad%e6%97%ac%e3%82%aa%e3%83%bc%e3%83%97%e3%83%b3/",
     "pub_str": "2026年10月15日",
@@ -748,18 +683,6 @@
     "announce_str": "2026年8月31日",
     "collected_at": "2026-08-31T18:18:48.509246+09:00",
     "retention_type": "store_event"
-  },
-  {
-    "title": "都市計画審議会開催結果（令和8年8月10日）",
-    "link": "https://www.city.inzai.lg.jp/0000022401.html",
-    "desc": "",
-    "pub_iso": "2026-09-02T14:43:20+09:00",
-    "pub_str": "2026年9月2日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-02T16:37:23.401606+09:00",
-    "retention_type": "regular"
   },
   {
     "title": "イオンモール特別企画 イベントキャラバン イオンモール よしもと全国お笑いツアー ～生のお笑いイベントを全国へ！～",
@@ -892,18 +815,6 @@
     "publisher": "号外NET",
     "source": "goguynet-kamagaya-shiroi-inzai",
     "category": "鎌ヶ谷・白井",
-    "collected_at": "2026-09-05T18:36:01.416691+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "シンガポールのケッペル、千葉・印西市のデータセンター2棟を取得 1900億円投資",
-    "link": "https://news.google.com/articles/CBMiUkFVX3lxTE9MYm9zQWZrNElSNWQxNk5MUm4zaFdiMzFPYzlrWXNoRVMteVAyZ3hia3ZDVERBUGRuZXY3bVROLWFnU3FJV1lGVHpQUTdZbHBmRnc?oc=5",
-    "desc": "シンガポールのケッペル、千葉・印西市のデータセンター2棟を取得 1900億円投資  電波新聞デジタル",
-    "pub_iso": "2026-09-02T16:00:00+09:00",
-    "pub_str": "2026年9月2日",
-    "publisher": "電波新聞デジタル",
-    "source": "google-news-inzai-shi",
-    "category": "開発・暮らし",
     "collected_at": "2026-09-05T18:36:01.416691+09:00",
     "retention_type": "regular"
   },
@@ -1170,8 +1081,8 @@
     "title": "福祉タクシー（重度心身障害者等）について",
     "link": "https://www.city.inzai.lg.jp/0000002705.html",
     "desc": "",
-    "pub_iso": "2026-10-01T09:00:00+09:00",
-    "pub_str": "2026年10月1日",
+    "pub_iso": "2026-12-02T12:00:00+09:00",
+    "pub_str": "2026年12月2日",
     "publisher": "印西市",
     "source": "inzai-city-official",
     "category": "市政・行政",
@@ -3010,7 +2921,7 @@
     "pub_iso": "2026-10-06T16:00:00+09:00",
     "pub_str": "2026年10月6日",
     "publisher": "産経ニュース",
-    "source": "google-news-inzai-chiba",
+    "source": "google-news-inzai-shi",
     "category": "開発・暮らし",
     "collected_at": "2026-10-06T09:37:25.247771+09:00",
     "retention_type": "regular"
@@ -3933,18 +3844,6 @@
     "retention_type": "regular"
   },
   {
-    "title": "印西市のデータセンター2物件の持分を約1,700億円で取得 Keppel DC REIT",
-    "link": "https://news.google.com/articles/CBMifEFVX3lxTE5kbGw4OTlTTXMyd0NXRzIzWURIRTBxOEZjX0otTXFMaEtmQ28wTEhXaU9vaElYbFZyODdxaF9SNUEwQVpYTDlzV2RLMmE4d0FEb1k3UGIxMlY3bG5SZ0xrX0xxbHdFNVdGcTZDaE5CUWRIS0t0WXYzeW83QWQ?oc=5",
-    "desc": "印西市のデータセンター2物件の持分を約1,700億円で取得 Keppel DC REIT  estie",
-    "pub_iso": "2026-09-02T16:00:00+09:00",
-    "pub_str": "2026年9月2日",
-    "publisher": "estie",
-    "source": "google-news-inzai-chiba",
-    "category": "開発・暮らし",
-    "collected_at": "2026-10-14T09:37:55.854310+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "成田市・印西市の体育館・トレーニング室の個人利用｜中台は240円で予約なし・印西の松山下は2時間410円で初回は講習会・市外は成田1.5倍・印西2倍",
     "link": "https://news.google.com/articles/CBMickFVX3lxTFBrdWFnQmNUMl9OSHdIemtOTU9XZVpOQ3EtelJUb0lwb01BdTJ3UFZBa0lCWk1nYmNPQ1c2TkdDMTU1ZEh4VnJtR3FHSDhKaFZCMlR6YXNuSHg0VDlNQmRRRmZVT0JJZTVFdnNuamhjR1QxZw?oc=5",
     "desc": "成田市・印西市の体育館・トレーニング室の個人利用｜中台は240円で予約なし・印西の松山下は2時間410円で初回は講習会・市外は成田1.5倍・印西2倍  ジモはる",
@@ -4739,7 +4638,7 @@
     "pub_iso": "2026-10-23T16:00:00+09:00",
     "pub_str": "2026年10月23日",
     "publisher": "郵便局",
-    "source": "google-news-inzai-chiba",
+    "source": "google-news-inzai-shi",
     "category": "市政・行政",
     "collected_at": "2026-10-23T23:09:40.862328+09:00",
     "retention_type": "regular"
@@ -5268,17 +5167,6 @@
     "retention_type": "regular"
   },
   {
-    "title": "澤田しおり先生による大人の為のレジン時間　トレーとアクセサリー作り（2026年11月29日(日)）",
-    "link": "https://event.joyfulhonda.com/single-exp.php?id=45748&store=chibant",
-    "pub_str": "2026年10月30日",
-    "event_end_date": "2026-11-29",
-    "publisher": "ジョイフル本田",
-    "source": "joyfulhonda-chibant",
-    "category": "ジョイフル本田千葉ニュータウン店",
-    "collected_at": "2026-10-30T09:53:11.081344+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "令和8年度第3回印西市スポーツ推進審議会(11月12日開催）",
     "link": "https://www.city.inzai.lg.jp/0000022790.html",
     "desc": "",
@@ -5299,17 +5187,6 @@
     "publisher": "印西市",
     "source": "inzai-city-official",
     "category": "市政・行政",
-    "collected_at": "2026-10-30T09:53:11.081344+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "はじめてのミニ四駆作り！（2026年11月29日(日)）",
-    "link": "https://event.joyfulhonda.com/single-exp.php?id=45750&store=chibant",
-    "pub_str": "2026年10月30日",
-    "event_end_date": "2026-11-29",
-    "publisher": "ジョイフル本田",
-    "source": "joyfulhonda-chibant",
-    "category": "ジョイフル本田千葉ニュータウン店",
     "collected_at": "2026-10-30T09:53:11.081344+09:00",
     "retention_type": "regular"
   },
@@ -5960,7 +5837,7 @@
     "pub_iso": "2026-11-06T17:00:00+09:00",
     "pub_str": "2026年11月6日",
     "publisher": "Yahoo!ニュース",
-    "source": "google-news-inzai-chiba",
+    "source": "google-news-inzai-shi",
     "category": "イベント・文化",
     "collected_at": "2026-11-07T21:48:26.731465+09:00",
     "retention_type": "regular"
@@ -6456,17 +6333,6 @@
     "announce_str": "2026年11月13日"
   },
   {
-    "title": "Minori原画展（2026年11月14日(土)～2026年11月29日(日)）",
-    "link": "https://event.joyfulhonda.com/single-exp.php?id=46690&store=chibant",
-    "pub_str": "2026年11月13日",
-    "event_end_date": "2026-11-29",
-    "publisher": "ジョイフル本田",
-    "source": "joyfulhonda-chibant",
-    "category": "ジョイフル本田千葉ニュータウン店",
-    "collected_at": "2026-11-13T22:25:24.560883+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "ケルヒャー製品体験会（2026年12月12日(土)～2026年12月13日(日)）",
     "link": "https://event.joyfulhonda.com/single-exp.php?id=46752&store=chibant",
     "pub_str": "2026年11月13日",
@@ -6653,17 +6519,6 @@
     "publisher": "牧の原モア",
     "source": "makinohara-more",
     "category": "牧の原モア",
-    "collected_at": "2026-11-17T12:32:49.391096+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "ジョイフル本田健康DAYS-健康がテーマの期間限定イベント-（2026年11月28日(土)～2026年11月29日(日)）",
-    "link": "https://event.joyfulhonda.com/single-exp.php?id=46827&store=chibant",
-    "pub_str": "2026年11月17日",
-    "event_end_date": "2026-11-29",
-    "publisher": "ジョイフル本田",
-    "source": "joyfulhonda-chibant",
-    "category": "ジョイフル本田千葉ニュータウン店",
     "collected_at": "2026-11-17T12:32:49.391096+09:00",
     "retention_type": "regular"
   },
@@ -6959,7 +6814,7 @@
     "pub_iso": "2026-11-19T17:00:00+09:00",
     "pub_str": "2026年11月19日",
     "publisher": "日本経済新聞",
-    "source": "google-news-inzai-chiba",
+    "source": "google-news-inzai-shi",
     "category": "開発・暮らし",
     "collected_at": "2026-11-21T12:04:56.651337+09:00",
     "retention_type": "regular"
@@ -7666,7 +7521,7 @@
     "pub_iso": "2026-11-30T18:30:00+09:00",
     "pub_str": "2026年11月30日",
     "publisher": "ジモはる",
-    "source": "google-news-inzai-oshirase",
+    "source": "google-news-inzai-shi",
     "category": "イベント・文化",
     "collected_at": "2026-11-30T18:37:20.716036+09:00",
     "retention_type": "regular"
@@ -7846,7 +7701,7 @@
     "pub_iso": "2026-12-01T16:40:51+09:00",
     "pub_str": "2026年12月1日",
     "publisher": "ジモはる",
-    "source": "google-news-inzai-chiba",
+    "source": "google-news-inzai-shi",
     "category": "話題・その他",
     "collected_at": "2026-12-01T18:37:17.332086+09:00",
     "retention_type": "regular"
@@ -7858,7 +7713,7 @@
     "pub_iso": "2026-12-01T19:00:00+09:00",
     "pub_str": "2026年12月1日",
     "publisher": "ジモはる",
-    "source": "google-news-inzai-oshirase",
+    "source": "google-news-inzai-shi",
     "category": "市政・行政",
     "collected_at": "2026-12-01T20:09:28.631298+09:00",
     "retention_type": "regular"
@@ -7926,5 +7781,38 @@
     "category": "市政・行政",
     "collected_at": "2026-12-02T12:34:28.190244+09:00",
     "retention_type": "regular"
+  },
+  {
+    "title": "いんざいアートフェス×福祉販売・相談会2026",
+    "link": "https://chibanewtown.aeonmall.jp/event/40ef4df3-c87d-4cdc-ad7f-68910ad54978",
+    "pub_str": "2026年12月3日",
+    "publisher": "イオンモール千葉ニュータウン",
+    "source": "aeonmall-chibanewtown-event",
+    "category": "イオンモール千葉ニュータウン",
+    "collected_at": "2026-12-03T09:38:30.632314+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "令和8年度下期創業スクール（千葉県信用保証協会）",
+    "link": "https://www.city.inzai.lg.jp/0000022876.html",
+    "desc": "",
+    "pub_iso": "2026-12-03T09:12:21+09:00",
+    "pub_str": "2026年12月3日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-03T09:38:30.632314+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "【2027年1月下旬 開店】松屋・松のや 複合店（白井市・ベルクフォルテ白井店前）",
+    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/12/03/matsuyamatsunoyashiroiopen/",
+    "pub_str": "2027年1月25日",
+    "publisher": "号外NET",
+    "source": "goguynet-kamagaya-shiroi-inzai",
+    "category": "開店・閉店",
+    "collected_at": "2026-12-03T09:38:30.632314+09:00",
+    "retention_type": "store_event",
+    "announce_str": "2026年12月3日"
   }
 ]
