@@ -10339,5 +10339,25 @@
     "link": "https://news.google.com/articles/CBMiX0FVX3lxTE5ncE5XbEMwRUZNcnFsalNBeEMxOHlqTUVjU1R2NnVUNlh0bzgxTFhZZEtOcjd0OU9Xa3VESktMZlgxNzFNYUhOVWVwcmRhUWQ3Mmo2enBodGZwWjh4X2dF?oc=5",
     "similar_to": "",
     "ai_reason": "ルールベース: publisher(選挙ドットコム)が収集除外対象のため"
+  },
+  {
+    "run_ts": "20261204-0856",
+    "date": "2026-12-04",
+    "ai_decision": "auto_exclude",
+    "similarity": 1.0,
+    "title": "貴重な白鳥の飛来シーンも！　印西市・本埜白鳥の郷 小学生が白鳥守る活動を体験",
+    "link": "https://news.google.com/articles/CBMilAFBVV95cUxPTmsybTVRZ0tHSndXSkFpdlVQU2l4cU8zVU9OQzlqcDlrb3FOR3RJVHVkdHJoY1NnWm1pMG5tbWR3VE01dFRCVHRxMUsyeG1PX3lnb0J0NGVvWGlkbWdpR3JJaEFQZlp5NF9iSEpXYW5hQUtWUkEzcTh3SVVXcFh3QVI2UERwb3hSdmh2SXp4UVQ1dUhB0gGHAUFVX3lxTE4wckpXa2w3OGhhaDhJd201T2R2MlB6dElSV1psaDFFMzQzMVJQUGFZYUhtVFJWdG9oLXNjZ2IzMGNBdmdzYmpvVFZwR3R2eE44OTRQb1FNTjFycEhidkNZVVJKM0F3MVJzYUpFbWVncWpiUlY5OFNMSGVuYldqemdhLXI1UVNoNA?oc=5",
+    "similar_to": "貴重な白鳥の飛来シーンも！ 印西市・本埜白鳥の郷 小学生が白鳥守る活動を体験",
+    "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
+  },
+  {
+    "run_ts": "20261204-0856",
+    "date": "2026-12-04",
+    "ai_decision": "auto_exclude",
+    "similarity": null,
+    "title": "2026年12月4日（金）6:00〜7:40印西牧の原駅今朝は印西牧の原駅で朝のご挨拶をしました。",
+    "link": "https://news.google.com/articles/CBMiX0FVX3lxTFAwa2llV1JXcWRGQjllaFVFTUlXYVhIU2xUTEp3RzRVZnA2a1FyQVFmaWFIS0dMWHp0Wm4xNDEtYVp3VTRDTUdSdHlDWkRmRzM0OVlUNzhuVExSWmVsYVJN?oc=5",
+    "similar_to": "",
+    "ai_reason": "ルールベース: publisher(選挙ドットコム)が収集除外対象のため"
   }
 ]
