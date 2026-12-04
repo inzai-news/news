@@ -10359,5 +10359,15 @@
     "link": "https://news.google.com/articles/CBMiX0FVX3lxTFAwa2llV1JXcWRGQjllaFVFTUlXYVhIU2xUTEp3RzRVZnA2a1FyQVFmaWFIS0dMWHp0Wm4xNDEtYVp3VTRDTUdSdHlDWkRmRzM0OVlUNzhuVExSWmVsYVJN?oc=5",
     "similar_to": "",
     "ai_reason": "ルールベース: publisher(選挙ドットコム)が収集除外対象のため"
+  },
+  {
+    "run_ts": "20261204-1624",
+    "date": "2026-12-04",
+    "ai_decision": "keep",
+    "similarity": 0.73,
+    "title": "令和8年度第4回印西市総合教育会議開催のお知らせ",
+    "link": "https://www.city.inzai.lg.jp/0000022934.html",
+    "similar_to": "令和8年度第3回印西市総合教育会議を開催しました。",
+    "ai_reason": "第3回開催報告とは別の第4回開催告知"
   }
 ]

@@ -2843,7 +2843,7 @@
     "pub_iso": "2026-10-06T16:00:00+09:00",
     "pub_str": "2026年10月6日",
     "publisher": "産経ニュース",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "開発・暮らし",
     "collected_at": "2026-10-06T09:37:25.247771+09:00",
     "retention_type": "regular"
@@ -4873,7 +4873,7 @@
     "pub_iso": "2026-10-27T16:00:00+09:00",
     "pub_str": "2026年10月27日",
     "publisher": "日本経済新聞",
-    "source": "google-news-inzai-chiba",
+    "source": "google-news-inzai-shi",
     "category": "開発・暮らし",
     "collected_at": "2026-10-27T18:27:01.916456+09:00",
     "retention_type": "regular"
@@ -6870,7 +6870,7 @@
     "title": "地域における多文化共生の学び合い ～茨城県内の市町村と鈴鹿・印西をつなぐワークショップを開催～",
     "link": "https://news.google.com/articles/CBMiZ0FVX3lxTE01aTVVeXpMZHV4eHphZ3BlczE3c294SjYzcnplZ29Fb0FBUjM3ZGlqTk9RNnk5THR5bF9FWXlYb0NwWlc5RkxyLUtyWlN2TGh0clFGYWxCODJtcUQ2aTlxeGtYVHVCQmM?oc=5",
     "desc": "地域における多文化共生の学び合い ～茨城県内の市町村と鈴鹿・印西をつなぐワークショップを開催～  笹川平和財団",
-    "pub_iso": "2026-11-16T12:02:29+09:00",
+    "pub_iso": "2026-11-16T17:00:00+09:00",
     "pub_str": "2026年11月16日",
     "publisher": "笹川平和財団",
     "source": "google-news-inzai-shi",
@@ -7635,7 +7635,7 @@
     "pub_iso": "2026-12-01T19:00:00+09:00",
     "pub_str": "2026年12月1日",
     "publisher": "ジモはる",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-oshirase",
     "category": "市政・行政",
     "collected_at": "2026-12-01T20:09:28.631298+09:00",
     "retention_type": "regular"
@@ -7886,6 +7886,18 @@
     "source": "inzai-city-official",
     "category": "市政・行政",
     "collected_at": "2026-12-04T14:20:03.227054+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "令和8年度第4回印西市総合教育会議開催のお知らせ",
+    "link": "https://www.city.inzai.lg.jp/0000022934.html",
+    "desc": "",
+    "pub_iso": "2026-12-04T09:00:00+09:00",
+    "pub_str": "2026年12月4日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-04T16:24:41.178221+09:00",
     "retention_type": "regular"
   }
 ]
