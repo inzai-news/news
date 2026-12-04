@@ -7623,7 +7623,7 @@
     "pub_iso": "2026-12-01T16:40:51+09:00",
     "pub_str": "2026年12月1日",
     "publisher": "ジモはる",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "話題・その他",
     "collected_at": "2026-12-01T18:37:17.332086+09:00",
     "retention_type": "regular"
@@ -7777,8 +7777,8 @@
     "title": "令和9年4月入園（2次）の保育園入園申込み",
     "link": "https://www.city.inzai.lg.jp/kosodatenavi/0000020864.html",
     "desc": "",
-    "pub_iso": "2026-12-03T12:12:10+09:00",
-    "pub_str": "2026年12月3日",
+    "pub_iso": "2026-12-04T17:29:50+09:00",
+    "pub_str": "2026年12月4日",
     "publisher": "印西市",
     "source": "inzai-city-official",
     "category": "市政・行政",
@@ -7898,6 +7898,16 @@
     "source": "inzai-city-official",
     "category": "市政・行政",
     "collected_at": "2026-12-04T16:24:41.178221+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "GAP　ホリデーオーナメント作り",
+    "link": "https://chibanewtown.aeonmall.jp/event/b4c7653e-4400-4532-ae7c-bc6e0293042e",
+    "pub_str": "2026年12月4日",
+    "publisher": "イオンモール千葉ニュータウン",
+    "source": "aeonmall-chibanewtown-event",
+    "category": "イオンモール千葉ニュータウン",
+    "collected_at": "2026-12-04T18:37:19.158314+09:00",
     "retention_type": "regular"
   }
 ]

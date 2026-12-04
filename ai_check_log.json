@@ -10369,5 +10369,15 @@
     "link": "https://www.city.inzai.lg.jp/0000022934.html",
     "similar_to": "令和8年度第3回印西市総合教育会議を開催しました。",
     "ai_reason": "第3回開催報告とは別の第4回開催告知"
+  },
+  {
+    "run_ts": "20261204-1837",
+    "date": "2026-12-04",
+    "ai_decision": "auto_exclude",
+    "similarity": 0.94,
+    "title": "農業委員と農地利用最適化推進委員の推薦及び応募状況（最終公表）",
+    "link": "https://www.city.inzai.lg.jp/0000022061.html",
+    "similar_to": "農業委員と農地利用最適化推進委員の推薦及び応募状況（中間公表）",
+    "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
   }
 ]
