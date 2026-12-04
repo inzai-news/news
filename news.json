@@ -36,17 +36,6 @@
     "retention_type": "regular"
   },
   {
-    "title": "市民安全情報(令和8年度)",
-    "link": "https://www.city.inzai.lg.jp/0000021632.html",
-    "desc": "",
-    "pub_iso": "2026-09-04T15:28:24+09:00",
-    "pub_str": "2026年9月4日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "retention_type": "regular"
-  },
-  {
     "title": "地域包括支援センター通信",
     "link": "https://www.city.inzai.lg.jp/0000020313.html",
     "desc": "市内の地域包括支援センターそれぞれで通信を発行しています。ぜひ、ご覧ください。",
@@ -85,17 +74,6 @@
     "desc": "",
     "pub_iso": "2026-09-29T18:00:00+09:00",
     "pub_str": "2026年9月29日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "retention_type": "regular"
-  },
-  {
-    "title": "外国人の皆さんへ　～For Foreign Residents～",
-    "link": "https://www.city.inzai.lg.jp/0000017479.html",
-    "desc": "",
-    "pub_iso": "2026-09-04T17:08:03+09:00",
-    "pub_str": "2026年9月4日",
     "publisher": "印西市",
     "source": "inzai-city-official",
     "category": "市政・行政",
@@ -185,17 +163,6 @@
     "desc": "",
     "retention_type": "store_event",
     "pub_iso": "2026-07-22T19:37:37+09:00"
-  },
-  {
-    "title": "令和8年度会計年度任用職員の募集について（市立保育園）",
-    "link": "https://www.city.inzai.lg.jp/0000020922.html",
-    "desc": "",
-    "pub_iso": "2026-09-04T09:50:49+09:00",
-    "pub_str": "2026年9月4日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "retention_type": "regular"
   },
   {
     "title": "年金相談所を開設",
@@ -673,40 +640,6 @@
     "retention_type": "store_event"
   },
   {
-    "title": "【印西市】9月13日（日）北総花の丘公園で「オータムフェア」が開催されます！ コントステージやマジックショー、フリーマーケット、野菜や梨の販売もあり！",
-    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/09/04/hananookakoenautumfair2026/",
-    "pub_str": "2026年9月4日",
-    "publisher": "号外NET",
-    "source": "goguynet-kamagaya-shiroi-inzai",
-    "category": "イベント・文化",
-    "collected_at": "2026-09-04T08:47:38.288070+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "声の広報　令和8年9月号",
-    "link": "https://www.city.inzai.lg.jp/0000022483.html",
-    "desc": "",
-    "pub_iso": "2026-09-04T09:00:00+09:00",
-    "pub_str": "2026年9月4日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-04T09:12:09.402018+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "若者求職者就職相談会in印西市",
-    "link": "https://www.city.inzai.lg.jp/0000022497.html",
-    "desc": "",
-    "pub_iso": "2026-09-04T11:33:48+09:00",
-    "pub_str": "2026年9月4日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-04T12:10:40.110576+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "【概要版】令和9年4月保育園入園申込み",
     "link": "https://www.city.inzai.lg.jp/kosodatenavi/0000022449.html",
     "desc": "",
@@ -728,16 +661,6 @@
     "source": "inzai-city-official",
     "category": "市政・行政",
     "collected_at": "2026-09-04T18:10:45.272279+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "【鎌ケ谷市】9月5日（土）「くろさわ珈琲店」でバウムクーヘン工房直売会開催！ 定期開催は今回が最後みたい",
-    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/09/04/kurosawacoffeechokubaikai2026sep/",
-    "pub_str": "2026年9月4日",
-    "publisher": "号外NET",
-    "source": "goguynet-kamagaya-shiroi-inzai",
-    "category": "鎌ヶ谷・白井",
-    "collected_at": "2026-09-05T18:36:01.416691+09:00",
     "retention_type": "regular"
   },
   {
@@ -6870,7 +6793,7 @@
     "title": "地域における多文化共生の学び合い ～茨城県内の市町村と鈴鹿・印西をつなぐワークショップを開催～",
     "link": "https://news.google.com/articles/CBMiZ0FVX3lxTE01aTVVeXpMZHV4eHphZ3BlczE3c294SjYzcnplZ29Fb0FBUjM3ZGlqTk9RNnk5THR5bF9FWXlYb0NwWlc5RkxyLUtyWlN2TGh0clFGYWxCODJtcUQ2aTlxeGtYVHVCQmM?oc=5",
     "desc": "地域における多文化共生の学び合い ～茨城県内の市町村と鈴鹿・印西をつなぐワークショップを開催～  笹川平和財団",
-    "pub_iso": "2026-11-16T12:02:29+09:00",
+    "pub_iso": "2026-11-16T17:00:00+09:00",
     "pub_str": "2026年11月16日",
     "publisher": "笹川平和財団",
     "source": "google-news-inzai-shi",

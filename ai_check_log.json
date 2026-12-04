@@ -10379,5 +10379,15 @@
     "link": "https://www.city.inzai.lg.jp/0000022061.html",
     "similar_to": "農業委員と農地利用最適化推進委員の推薦及び応募状況（中間公表）",
     "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
+  },
+  {
+    "run_ts": "20261205-0037",
+    "date": "2026-12-05",
+    "ai_decision": "auto_exclude",
+    "similarity": null,
+    "title": "【印西市】2026.12.04 人の流れは街の個性。一直線に動けたら、どこへ行きたいですか。",
+    "link": "https://news.google.com/articles/CBMiX0FVX3lxTFB1d1REMVdCRmFvdndkWnU0WHNlWUpEYjI0UDNsTW53WjNaM0tWM0o5TGZLSXVWQlF3Y1VhV0w1Q2plZzg5WUJOby1vUkN1bGNLandJRkNUWUxmazBDc3JZ?oc=5",
+    "similar_to": "",
+    "ai_reason": "ルールベース: publisher(選挙ドットコム)が収集除外対象のため"
   }
 ]
