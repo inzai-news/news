@@ -10389,5 +10389,25 @@
     "link": "https://news.google.com/articles/CBMiX0FVX3lxTFB1d1REMVdCRmFvdndkWnU0WHNlWUpEYjI0UDNsTW53WjNaM0tWM0o5TGZLSXVWQlF3Y1VhV0w1Q2plZzg5WUJOby1vUkN1bGNLandJRkNUWUxmazBDc3JZ?oc=5",
     "similar_to": "",
     "ai_reason": "ルールベース: publisher(選挙ドットコム)が収集除外対象のため"
+  },
+  {
+    "run_ts": "20261205-0843",
+    "date": "2026-12-05",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "シンガポールのケッペル、千葉・印西市のデータセンター2棟を取得 1900億円投資",
+    "link": "https://news.google.com/articles/CBMiUkFVX3lxTE9MYm9zQWZrNElSNWQxNk5MUm4zaFdiMzFPYzlrWXNoRVMteVAyZ3hia3ZDVERBUGRuZXY3bVROLWFnU3FJV1lGVHpQUTdZbHBmRnc?oc=5",
+    "similar_to": "",
+    "ai_reason": "ルールベース: 掲載期限(3か月/6か月)を超えた記事のため対象外"
+  },
+  {
+    "run_ts": "20261205-0843",
+    "date": "2026-12-05",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "【参加無料】３市（柏市・我孫子市・印西市）周遊デジタルスタンプラリーに参加して、豪華景品をゲットしよう！",
+    "link": "https://news.google.com/articles/CBMiakFVX3lxTFBlMDN3eC16ZmZHeDZzVVFvRVBrdHZUMkdFWEFrZE5takpVSlZHbHFEM0ZLQ2dtLTBQYWxRY2p6b0YtSERhSHJjSFBkRjBVLUM3NTdqWlRXRE9jS0JCTkM4UFBMZE05YjN4WVE?oc=5",
+    "similar_to": "",
+    "ai_reason": "ルールベース: 掲載期限(3か月/6か月)を超えた記事のため対象外"
   }
 ]

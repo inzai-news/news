@@ -1577,7 +1577,7 @@
     "pub_iso": "2026-09-21T16:00:00+09:00",
     "pub_str": "2026年9月21日",
     "publisher": "TBS NEWS DIG",
-    "source": "google-news-inzai-chiba",
+    "source": "google-news-inzai-shi",
     "category": "開発・暮らし",
     "collected_at": "2026-09-21T09:08:38.442872+09:00",
     "retention_type": "regular"
@@ -4289,9 +4289,9 @@
     "retention_type": "regular"
   },
   {
-    "title": "印西市のいま｜通行止め・休館・催し・開店閉店のまとめ(毎日更新)、台風25号のあとの手続き",
+    "title": "印西市のいま｜駅前イルミ4か所の点灯時間・保育園の2次申込み・年末年始・台風25号の支援",
     "link": "https://news.google.com/articles/CBMiS0FVX3lxTE1oTXVmZTVMYWRCZFFWVjVCbnNfcnFsa0pnUGFpMC01T3lHVUVGUlIydGctRFRuZUtINHpmdkVOemNpbEJIQjlyb2czOA?oc=5",
-    "desc": "印西市のいま｜通行止め・休館・催し・開店閉店のまとめ(毎日更新)、台風25号のあとの手続き  ジモはる",
+    "desc": "印西市のいま｜駅前イルミ4か所の点灯時間・保育園の2次申込み・年末年始・台風25号の支援  ジモはる",
     "pub_iso": "2026-10-21T16:00:00+09:00",
     "pub_str": "2026年10月21日",
     "publisher": "ジモはる",
@@ -4547,7 +4547,7 @@
     "pub_iso": "2026-10-24T16:00:00+09:00",
     "pub_str": "2026年10月24日",
     "publisher": "日刊ゲンダイDIGITAL",
-    "source": "google-news-inzai-chiba",
+    "source": "google-news-inzai-shi",
     "category": "開発・暮らし",
     "collected_at": "2026-10-24T11:10:46.645635+09:00",
     "retention_type": "regular"
