@@ -678,18 +678,6 @@
     "retention_type": "regular"
   },
   {
-    "title": "【解説】千葉県が誇るデジタルの二大拠点！印西市と柏市のデータセンター徹底比較",
-    "link": "https://news.google.com/articles/CBMiXEFVX3lxTE5pamZ4NXotZUFsRmRLUk9uREFuUVBWU09uTVRxMjc2VW82WmlUMUZaR1BiTElFVE9MLWFCZDQzXzdPRElwNGZkaHJEZnRCTFNpc0RIS1hkZTVJeXBG?oc=5",
-    "desc": "【解説】千葉県が誇るデジタルの二大拠点！印西市と柏市のデータセンター徹底比較  YouTube",
-    "pub_iso": "2026-09-06T16:00:00+09:00",
-    "pub_str": "2026年9月6日",
-    "publisher": "YouTube",
-    "source": "google-news-inzai-shi",
-    "category": "開発・暮らし",
-    "collected_at": "2026-09-06T22:10:41.342889+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "イオンモールの秋休み シルバーウィーク5DAYS",
     "link": "https://chibanewtown.aeonmall.jp/event/8f4a271a-7231-4829-a358-ec17d33a4b5a",
     "pub_str": "2026年9月7日",
@@ -6349,17 +6337,6 @@
     "retention_type": "regular"
   },
   {
-    "title": "武田美保先生ワークショップ「クリスマスのカードをカリグラフィーで書いてみよう！」（2026年12月03日(木)）",
-    "link": "https://event.joyfulhonda.com/single-exp.php?id=46781&store=chibant",
-    "pub_str": "2026年11月17日",
-    "event_end_date": "2026-12-03",
-    "publisher": "ジョイフル本田",
-    "source": "joyfulhonda-chibant",
-    "category": "ジョイフル本田千葉ニュータウン店",
-    "collected_at": "2026-11-17T12:32:49.391096+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "レザークラフト　A4サイズから作るチャームポーチ（2026年12月12日(土)）",
     "link": "https://event.joyfulhonda.com/single-exp.php?id=46831&store=chibant",
     "pub_str": "2026年11月17日",
@@ -6454,17 +6431,6 @@
     "publisher": "号外NET",
     "source": "goguynet-kamagaya-shiroi-inzai",
     "category": "鎌ヶ谷・白井",
-    "collected_at": "2026-11-21T12:04:56.651337+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "MINAKO先生「マクラメツリーキーホルダーづくり」（2026年12月03日(木)）",
-    "link": "https://event.joyfulhonda.com/single-exp.php?id=46832&store=chibant",
-    "pub_str": "2026年11月21日",
-    "event_end_date": "2026-12-03",
-    "publisher": "ジョイフル本田",
-    "source": "joyfulhonda-chibant",
-    "category": "ジョイフル本田千葉ニュータウン店",
     "collected_at": "2026-11-21T12:04:56.651337+09:00",
     "retention_type": "regular"
   },
@@ -7822,6 +7788,29 @@
     "source": "goguynet-kamagaya-shiroi-inzai",
     "category": "開店・閉店",
     "collected_at": "2026-12-06T12:53:24.923055+09:00",
+    "retention_type": "store_event",
+    "announce_str": "2026年12月6日"
+  },
+  {
+    "title": "印西市地域公共交通会議　令和8年度第1回地域公共交通対策分科会の開催について(令和8年12月21日開催）",
+    "link": "https://www.city.inzai.lg.jp/0000022981.html",
+    "desc": "",
+    "pub_iso": "2026-12-07T00:00:01+09:00",
+    "pub_str": "2026年12月7日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-07T00:12:12.733542+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "【2026年10月下旬 閉店】デザート王国 カインズホーム 千葉ニュータウン",
+    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/12/06/dessertokokucainzchibantheiten/",
+    "pub_str": "2026年10月31日",
+    "publisher": "号外NET",
+    "source": "goguynet-kamagaya-shiroi-inzai",
+    "category": "開店・閉店",
+    "collected_at": "2026-12-07T00:12:12.733542+09:00",
     "retention_type": "store_event",
     "announce_str": "2026年12月6日"
   }
