@@ -10429,5 +10429,15 @@
     "link": "https://news.google.com/articles/CBMiakFVX3lxTE9XaVI0RFlxY1F4LURzbTFZNW1LaGozMHp3SG9YRk5PSktydE9MQTY0SnE5LWFNd2FiNjRZNUk4blJDMzhCdHZ4VUxqWG9GWDh5MGdqVVRyMmdwTTVua3hNd2Z0ekt6Z3dDeXc?oc=5",
     "similar_to": null,
     "ai_reason": "既存store_event【2026年12月17日 開店】銀座の惣菜店と同一ニュース"
+  },
+  {
+    "run_ts": "20261206-1809",
+    "date": "2026-12-06",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "【千葉県印西市】来場者15,000人の...｜Release No.2988379｜eltha（エルザ）",
+    "link": "https://news.google.com/articles/CBMiXkFVX3lxTE9LMEdzdHUxYTktQzczZHNZREFaQlN1ZGU5S0tVSEhReGJXMXc0ZEZYZFAyMlJ5aXVubVpFem0tQXkxNkRUdF9LQjVRMTlWSUZndXlSLXRFV2FVSm9fZ3c?oc=5",
+    "similar_to": null,
+    "ai_reason": "9月発表のプレスリリース転載(eltha)、タイトル途切れで内容不明・既に古い"
   }
 ]
