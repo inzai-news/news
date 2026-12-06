@@ -18,15 +18,6 @@
     "retention_type": "store_event"
   },
   {
-    "title": "【2026年6月5日 リニューアル】MOCO MOCO",
-    "link": "https://chibanewtown.aeonmall.jp/news/renewal/aea439cd-eaf9-447b-8f8f-4057874c11e4",
-    "pub_str": "2026年6月5日",
-    "publisher": "イオンモール千葉ニュータウン",
-    "source": "aeonmall-chibanewtown-renewal",
-    "category": "イオンモール千葉ニュータウン",
-    "retention_type": "store_event"
-  },
-  {
     "title": "イオンモールの秋休み シルバーウィーク5DAYS",
     "link": "https://chibanewtown.aeonmall.jp/event/2a22f404-085e-45b5-8f34-7413663a385a",
     "pub_str": "2026年9月11日",
@@ -661,16 +652,6 @@
     "source": "inzai-city-official",
     "category": "市政・行政",
     "collected_at": "2026-09-04T18:10:45.272279+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "【印西市】小倉台図書館が改修工事のため、2026年9月1日～2027年8月31日の1年間休館となっています",
-    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/09/05/oguradaitoshokankyuukan/",
-    "pub_str": "2026年9月5日",
-    "publisher": "号外NET",
-    "source": "goguynet-kamagaya-shiroi-inzai",
-    "category": "市政・行政",
-    "collected_at": "2026-09-05T18:36:01.416691+09:00",
     "retention_type": "regular"
   },
   {
@@ -7832,5 +7813,16 @@
     "category": "イオンモール千葉ニュータウン",
     "collected_at": "2026-12-04T18:37:19.158314+09:00",
     "retention_type": "regular"
+  },
+  {
+    "title": "【2027年1月中旬 開店】ことぶき亭 印西木下店（マグロ・海鮮丼・海鮮食堂）",
+    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/12/06/kotobukiteiinzaikioroshiopen/",
+    "pub_str": "2027年1月15日",
+    "publisher": "号外NET",
+    "source": "goguynet-kamagaya-shiroi-inzai",
+    "category": "開店・閉店",
+    "collected_at": "2026-12-06T12:53:24.923055+09:00",
+    "retention_type": "store_event",
+    "announce_str": "2026年12月6日"
   }
 ]

@@ -10409,5 +10409,25 @@
     "link": "https://news.google.com/articles/CBMiakFVX3lxTFBlMDN3eC16ZmZHeDZzVVFvRVBrdHZUMkdFWEFrZE5takpVSlZHbHFEM0ZLQ2dtLTBQYWxRY2p6b0YtSERhSHJjSFBkRjBVLUM3NTdqWlRXRE9jS0JCTkM4UFBMZE05YjN4WVE?oc=5",
     "similar_to": "",
     "ai_reason": "ルールベース: 掲載期限(3か月/6か月)を超えた記事のため対象外"
+  },
+  {
+    "run_ts": "20261206-1253",
+    "date": "2026-12-06",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "（千葉）印西市大森で銃器所持　１１月２２日から２９日［解決］",
+    "link": "https://news.google.com/articles/CBMinAFBVV95cUxOTTZneUpqWXpNT2VBcGhReUpPemtQWUdWdFR1LVhmS25LcTN1TkVpY2NFVExhamJ4NmdtaG1pM2M5RlpWZ1plNEZyTUdnY3lWaHI3dENQYmpRTTJuX2FCVHVPZ2tNQ2plWmpaZG9UMVdjRkZWNXNTSFVnX241YUhHbjJ0XzY0aExHV0lXdmM0R1oyRGJIWnVONEdJNlTSAaIBQVVfeXFMT3FsZUh3TmpJUTc4ZU5qMVlOeTJHYTJ2bHJHc25wX0NqMFdoMkRuSWozTUp4WlFOM2ZFclh3cWJNd2ozX0wxdFVscEc1N2I1OFJXdzluOVVfWFV6NFFOVUFDbEg4V0UtSHl5eW9rbjFKdG01NEtYRjdBdmFXcXVUU2Z3MF9oUWtIQUlDbWhqOGhNaDFvYzNuNWJJWWdodHgtZ3VB?oc=5",
+    "similar_to": null,
+    "ai_reason": "印西署拳銃窃盗事件の続報(解決)・既存テレ朝NEWS記事と同一事件"
+  },
+  {
+    "run_ts": "20261206-1253",
+    "date": "2026-12-06",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "炭火焼鳥「銀座惣菜店」フランチャイズ1号店、イオンモール千葉ニュータウンに2026年12月17日オープン",
+    "link": "https://news.google.com/articles/CBMiakFVX3lxTE9XaVI0RFlxY1F4LURzbTFZNW1LaGozMHp3SG9YRk5PSktydE9MQTY0SnE5LWFNd2FiNjRZNUk4blJDMzhCdHZ4VUxqWG9GWDh5MGdqVVRyMmdwTTVua3hNd2Z0ekt6Z3dDeXc?oc=5",
+    "similar_to": null,
+    "ai_reason": "既存store_event【2026年12月17日 開店】銀座の惣菜店と同一ニュース"
   }
 ]
