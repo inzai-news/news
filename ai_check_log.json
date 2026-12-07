@@ -10449,5 +10449,15 @@
     "link": "https://www.city.inzai.lg.jp/0000022992.html",
     "similar_to": "令和8年度第2回印西市公民館運営審議会開催のお知らせ（令和8年11月19日）",
     "ai_reason": "公民館運営審議会とは別の環境審議会開催告知"
+  },
+  {
+    "run_ts": "20261207-2204",
+    "date": "2026-12-07",
+    "ai_decision": "auto_exclude",
+    "similarity": null,
+    "title": "印西市の税収は375億円へ！ 近隣市との比較から見える印西市の財政力",
+    "link": "https://news.google.com/articles/CBMiX0FVX3lxTFAzRUdYREdZRnQzLXA3d1JGSHBmQkZpTEtZM0t1TGtsUlBwVjNpeHNoQ2M3bUpCX1FDTDhYMnlTV2swSjdWMElVdGhPMFVlT0RQX2o1TzhIZ3dqU2dKOEpJ?oc=5",
+    "similar_to": "",
+    "ai_reason": "ルールベース: publisher(選挙ドットコム)が収集除外対象のため"
   }
 ]
