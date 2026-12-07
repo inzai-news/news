@@ -10439,5 +10439,15 @@
     "link": "https://news.google.com/articles/CBMiXkFVX3lxTE9LMEdzdHUxYTktQzczZHNZREFaQlN1ZGU5S0tVSEhReGJXMXc0ZEZYZFAyMlJ5aXVubVpFem0tQXkxNkRUdF9LQjVRMTlWSUZndXlSLXRFV2FVSm9fZ3c?oc=5",
     "similar_to": null,
     "ai_reason": "9月発表のプレスリリース転載(eltha)、タイトル途切れで内容不明・既に古い"
+  },
+  {
+    "run_ts": "20261207-1237",
+    "date": "2026-12-07",
+    "ai_decision": "keep",
+    "similarity": 0.76,
+    "title": "令和8年度第1回印西市環境審議会開催のお知らせについて（令和8年12月15日開催）",
+    "link": "https://www.city.inzai.lg.jp/0000022992.html",
+    "similar_to": "令和8年度第2回印西市公民館運営審議会開催のお知らせ（令和8年11月19日）",
+    "ai_reason": "公民館運営審議会とは別の環境審議会開催告知"
   }
 ]
