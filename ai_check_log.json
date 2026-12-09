@@ -10479,5 +10479,15 @@
     "link": "https://news.google.com/articles/CBMiR0FVX3lxTE5GWENZelZwX205dF9EbzZqM1FFVEQzVDhxT0lQS3kwRU44eDhKOWFyX05KRm42OG8waERxZmphS1pVUVZSUFZr?oc=5",
     "similar_to": null,
     "ai_reason": "既存store_event【2026年12月11日 開店】カーテンじゅうたん王国 牧の原モア店と同一"
+  },
+  {
+    "run_ts": "20261209-1237",
+    "date": "2026-12-09",
+    "ai_decision": "auto_exclude",
+    "similarity": 0.88,
+    "title": "【売買】821億円で印西の新築データセンターを取得、ケッペルと傘下REIT",
+    "link": "https://news.google.com/articles/CBMiYkFVX3lxTE8tWnF4Wk1mTG1wM0xsT0pjVDJ0TWZneVRqbDhUR0VxNW1HaVZYRlE2OEE3aGNtUmQzTVlNREFOQkl1NGVqdEowN09ETFgtUHJLX1dCNmhXLWNnaDlzd3FQQVhn?oc=5",
+    "similar_to": "【売買】1710億円で印西のデータセンター2棟を取得、ケッペルと傘下REIT",
+    "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
   }
 ]
