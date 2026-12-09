@@ -199,17 +199,6 @@
     "retention_type": "regular"
   },
   {
-    "title": "令和8年度印西市起業家個別相談会",
-    "link": "https://www.city.inzai.lg.jp/0000021755.html",
-    "desc": "",
-    "pub_iso": "2026-09-09T18:09:37+09:00",
-    "pub_str": "2026年9月9日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "retention_type": "regular"
-  },
-  {
     "title": "【2026年8月16日 閉店】ヒマラヤスポーツ＆ゴルフ イオンモール千葉ニュータウン店",
     "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/08/10/himarayaheiten/",
     "pub_str": "2026年8月10日",
@@ -632,18 +621,6 @@
     "retention_type": "regular"
   },
   {
-    "title": "印西市農業振興地域整備計画を変更しました",
-    "link": "https://www.city.inzai.lg.jp/0000022487.html",
-    "desc": "",
-    "pub_iso": "2026-09-09T09:14:24+09:00",
-    "pub_str": "2026年9月9日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-07T17:19:48.879215+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "【2026年9月10日 開店】KEISEI×BIZcomfort新鎌ケ谷（コワーキングスペース）",
     "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/09/08/bizcomfortshinkamagaya/",
     "pub_str": "2026年9月10日",
@@ -676,60 +653,6 @@
     "category": "開店・閉店",
     "collected_at": "2026-09-09T00:45:01.743576+09:00",
     "retention_type": "store_event"
-  },
-  {
-    "title": "竹袋稲荷神社の例大祭（10月10日(土)・11日(日)）",
-    "link": "https://inzainet.com/event/festival-takefukuro/",
-    "pub_str": "2026年9月9日",
-    "publisher": "いんざいネット.com",
-    "source": "inzainet-event",
-    "category": "イベント・文化",
-    "collected_at": "2026-09-09T09:56:09.207858+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "スポーツ健康フェス2026（10月12日（月・祝））",
-    "link": "https://inzainet.com/event/sports-health-festival/",
-    "pub_str": "2026年9月9日",
-    "publisher": "いんざいネット.com",
-    "source": "inzainet-event",
-    "category": "イベント・文化",
-    "collected_at": "2026-09-09T09:56:09.207858+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "資料館講座　江戸時代の印西地域の村々と村人の記録",
-    "link": "https://www.city.inzai.lg.jp/0000022499.html",
-    "desc": "印西地域に残る古文書や記念碑などを読み解きながら記録の大切さについて学ぶ",
-    "pub_iso": "2026-09-09T09:00:00+09:00",
-    "pub_str": "2026年9月9日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-09T09:56:09.207858+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "「ととのう日～Health＆Relax」  心もからだもリフレッシュ！健やかな毎日をはじめよう",
-    "link": "https://chibanewtown.aeonmall.jp/event/2f248f14-90f8-45de-b4a9-4f43a8460b98",
-    "pub_str": "2026年9月9日",
-    "publisher": "イオンモール千葉ニュータウン",
-    "source": "aeonmall-chibanewtown-event",
-    "category": "イオンモール千葉ニュータウン",
-    "collected_at": "2026-09-09T11:22:32.195109+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "「ゆるカフェ」開催",
-    "link": "https://www.city.inzai.lg.jp/0000022507.html",
-    "desc": "",
-    "pub_iso": "2026-09-09T11:36:40+09:00",
-    "pub_str": "2026年9月9日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-09T12:09:28.267241+09:00",
-    "retention_type": "regular"
   },
   {
     "title": "福祉タクシー（重度心身障害者等）について",
@@ -1693,16 +1616,6 @@
     "source": "goguynet-kamagaya-shiroi-inzai",
     "category": "鎌ヶ谷・白井",
     "collected_at": "2026-09-25T01:22:18.650925+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "チバニュウひろばのご案内",
-    "link": "https://chibanewtown.aeonmall.jp/event/9ee3e41b-b85e-4f9c-9cb7-539d037f9402",
-    "pub_str": "2026年9月9日",
-    "publisher": "イオンモール千葉ニュータウン",
-    "source": "aeonmall-chibanewtown-event",
-    "category": "イオンモール千葉ニュータウン",
-    "collected_at": "2026-09-25T09:04:59.983589+09:00",
     "retention_type": "regular"
   },
   {
@@ -2811,10 +2724,10 @@
   {
     "title": "AirTrunk、印西市のデータセンターキャンパスに追加で10億ドルを投資へ",
     "link": "https://news.google.com/articles/CBMikwFBVV95cUxPTEYzNlJsVzk1TlNnSHhhVEYtM29zdldJZm5fLXJuNm5Fd2hFLWI1OVF3SDMybjgydi1RcDFXZTlpTDg4Qk1RbW03bV9KMkFDdVdVN0tYWEl5SlVTYy1HclBybUhJTnVUN1h4RG9ReFhabkZjN195aXBCNG11Tk1hNzdLVkJnT2FxSXhBU0ZJT1J3aUE?oc=5",
-    "desc": "AirTrunk、印西市のデータセンターキャンパスに追加で10億ドルを投資へ  Data Center Cafe",
+    "desc": "AirTrunk、印西市のデータセンターキャンパスに追加で10億ドルを投資へ  データセンターカフェ",
     "pub_iso": "2026-10-08T16:00:00+09:00",
     "pub_str": "2026年10月8日",
-    "publisher": "Data Center Cafe",
+    "publisher": "データセンターカフェ",
     "source": "google-news-inzai-shi",
     "category": "開発・暮らし",
     "collected_at": "2026-10-08T18:37:28.930828+09:00",
