@@ -10459,5 +10459,25 @@
     "link": "https://news.google.com/articles/CBMiX0FVX3lxTFAzRUdYREdZRnQzLXA3d1JGSHBmQkZpTEtZM0t1TGtsUlBwVjNpeHNoQ2M3bUpCX1FDTDhYMnlTV2swSjdWMElVdGhPMFVlT0RQX2o1TzhIZ3dqU2dKOEpJ?oc=5",
     "similar_to": "",
     "ai_reason": "ルールベース: publisher(選挙ドットコム)が収集除外対象のため"
+  },
+  {
+    "run_ts": "20261209-0921",
+    "date": "2026-12-09",
+    "ai_decision": "exclude",
+    "similarity": 0.29,
+    "title": "印西市船尾の古民家カフェ「茶房 宮﨑邸」は12/19(土)が最終営業｜16年で閉店、営業は木・金・土",
+    "link": "https://news.google.com/articles/CBMib0FVX3lxTE1oRkQ0RU9Sa0RibUlXRHd3SW5JNHhIVE5fcVN0OHFoX2pwWFVrZ3BhTkljcDBvMDA4YzFsbXpNbHBna2NxVDdRSHViX28xY1F1WFFBZm16VjRSeXVXZWxPblR0WXVDc1VSLS0wUmhuMA?oc=5",
+    "similar_to": "【2026年12月19日 閉店】茶房 宮﨑邸",
+    "ai_reason": "既存store_event【2026年12月19日 閉店】茶房 宮﨑邸と同一"
+  },
+  {
+    "run_ts": "20261209-0921",
+    "date": "2026-12-09",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "カーテンじゅうたん王国、牧の原モア店を12月に開店へ",
+    "link": "https://news.google.com/articles/CBMiR0FVX3lxTE5GWENZelZwX205dF9EbzZqM1FFVEQzVDhxT0lQS3kwRU44eDhKOWFyX05KRm42OG8waERxZmphS1pVUVZSUFZr?oc=5",
+    "similar_to": null,
+    "ai_reason": "既存store_event【2026年12月11日 開店】カーテンじゅうたん王国 牧の原モア店と同一"
   }
 ]

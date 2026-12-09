@@ -101,17 +101,6 @@
     "retention_type": "store_event"
   },
   {
-    "title": "印西市の公共交通のご案内",
-    "link": "https://www.city.inzai.lg.jp/0000021865.html",
-    "desc": "",
-    "pub_iso": "2026-09-07T14:26:32+09:00",
-    "pub_str": "2026年9月7日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "retention_type": "regular"
-  },
-  {
     "title": "【開催中止】INZAIまちフェス",
     "link": "https://www.city.inzai.lg.jp/0000019909.html",
     "desc": "",
@@ -154,17 +143,6 @@
     "desc": "",
     "retention_type": "store_event",
     "pub_iso": "2026-07-22T19:37:37+09:00"
-  },
-  {
-    "title": "年金相談所を開設",
-    "link": "https://www.city.inzai.lg.jp/0000022194.html",
-    "desc": "社会保険労務士による年金相談所（予約制）を市役所で開催します。",
-    "pub_iso": "2026-09-07T13:46:41+09:00",
-    "pub_str": "2026年9月7日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "retention_type": "regular"
   },
   {
     "title": "市制施行30周年記念　第31回印西市民文化祭　参加者募集",
@@ -243,18 +221,6 @@
     "announce_str": "2026年8月10日"
   },
   {
-    "title": "笑顔のひろば～認知症の方と家族の集い～を開催します",
-    "link": "https://www.city.inzai.lg.jp/0000021911.html",
-    "desc": "",
-    "pub_iso": "2026-09-07T17:57:59+09:00",
-    "pub_str": "2026年9月7日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-08-10T17:21:31.023965+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "災害情報の提供をお願いします",
     "link": "https://www.city.inzai.lg.jp/bousaiportal/0000014937.html",
     "desc": "",
@@ -322,18 +288,6 @@
     "source": "inzai-city-official",
     "category": "市政・行政",
     "collected_at": "2026-08-18T18:27:23.436174+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "後期高齢者医療「資格確認書」および「資格情報のお知らせ」の取扱い",
-    "link": "https://www.city.inzai.lg.jp/0000018858.html",
-    "desc": "",
-    "pub_iso": "2026-09-07T13:47:13+09:00",
-    "pub_str": "2026年9月7日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-08-19T14:27:23.056866+09:00",
     "retention_type": "regular"
   },
   {
@@ -678,43 +632,11 @@
     "retention_type": "regular"
   },
   {
-    "title": "イオンモールの秋休み シルバーウィーク5DAYS",
-    "link": "https://chibanewtown.aeonmall.jp/event/8f4a271a-7231-4829-a358-ec17d33a4b5a",
-    "pub_str": "2026年9月7日",
-    "publisher": "イオンモール千葉ニュータウン",
-    "source": "aeonmall-chibanewtown-event",
-    "category": "イオンモール千葉ニュータウン",
-    "collected_at": "2026-09-07T17:19:48.879215+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "『映画名探偵プリキュア！不思議な庭と2人の秘密』公開記念イベント ダンボール迷路に挑戦だ！",
-    "link": "https://chibanewtown.aeonmall.jp/event/a4e4c2ee-e246-4aa3-87d7-7d54deb902b7",
-    "pub_str": "2026年9月7日",
-    "publisher": "イオンモール千葉ニュータウン",
-    "source": "aeonmall-chibanewtown-event",
-    "category": "イオンモール千葉ニュータウン",
-    "collected_at": "2026-09-07T17:19:48.879215+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "印西市農業振興地域整備計画を変更しました",
     "link": "https://www.city.inzai.lg.jp/0000022487.html",
     "desc": "",
     "pub_iso": "2026-09-09T09:14:24+09:00",
     "pub_str": "2026年9月9日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-07T17:19:48.879215+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "後期高齢者医療制度の被保険者が亡くなられた場合の手続き",
-    "link": "https://www.city.inzai.lg.jp/0000014305.html",
-    "desc": "",
-    "pub_iso": "2026-09-07T13:45:56+09:00",
-    "pub_str": "2026年9月7日",
     "publisher": "印西市",
     "source": "inzai-city-official",
     "category": "市政・行政",
@@ -734,30 +656,6 @@
     "retention_type": "store_event"
   },
   {
-    "title": "社会保険労務士による年金相談所の開設",
-    "link": "https://www.city.inzai.lg.jp/0000022511.html",
-    "desc": "社会保険労務士による年金相談所（予約制）を市役所で開催します。",
-    "pub_iso": "2026-09-08T08:03:33+09:00",
-    "pub_str": "2026年9月8日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-08T08:47:11.379929+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "令和8年度　集団健（検）診の予約について",
-    "link": "https://www.city.inzai.lg.jp/0000014662.html",
-    "desc": "",
-    "pub_iso": "2026-09-08T00:00:01+09:00",
-    "pub_str": "2026年9月8日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-08T08:47:11.379929+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "【売買】1710億円で印西のデータセンター2棟を取得、ケッペルと傘下REIT",
     "link": "https://news.google.com/articles/CBMiYkFVX3lxTE1FaXVJQnNMM2M4a1doZnlCeVd5QWJhSUViWGYxMnB4bERhY2VLWVlvYldZSjdYcVlYb2FuUmo0TjJvVFpZMmhSSWpRT2NSdnRuWm9XUzlfUWZxWFNhcURSZVpn?oc=5",
     "desc": "【売買】1710億円で印西のデータセンター2棟を取得、ケッペルと傘下REIT  日経不動産マーケット情報",
@@ -770,16 +668,6 @@
     "retention_type": "regular"
   },
   {
-    "title": "GAP　ハイハイレース",
-    "link": "https://chibanewtown.aeonmall.jp/event/2115b6df-d2f8-4f62-a134-2974baa91048",
-    "pub_str": "2026年9月8日",
-    "publisher": "イオンモール千葉ニュータウン",
-    "source": "aeonmall-chibanewtown-event",
-    "category": "イオンモール千葉ニュータウン",
-    "collected_at": "2026-09-09T00:45:01.743576+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "【閉店日不明 閉店】菓子工房 ハートランド",
     "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/09/08/heartlandheiten/",
     "pub_str": "2026年9月8日",
@@ -788,42 +676,6 @@
     "category": "開店・閉店",
     "collected_at": "2026-09-09T00:45:01.743576+09:00",
     "retention_type": "store_event"
-  },
-  {
-    "title": "印西市立学童クラブ指定管理者の募集に関する質問及び回答",
-    "link": "https://www.city.inzai.lg.jp/0000022515.html",
-    "desc": "",
-    "pub_iso": "2026-09-08T19:10:46+09:00",
-    "pub_str": "2026年9月8日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-09T00:45:01.743576+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "印西市国土強靱化地域計画（アクションプラン編）を更新しました",
-    "link": "https://www.city.inzai.lg.jp/bousaiportal/0000013881.html",
-    "desc": "",
-    "pub_iso": "2026-09-08T10:06:52+09:00",
-    "pub_str": "2026年9月8日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-09T00:45:01.743576+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "「異臭のようなものが…」 商業施設付近の地下で火災か 印西、３時間後鎮火",
-    "link": "https://news.google.com/articles/CBMiS0FVX3lxTFBYTzVFd1VXWm90cGhVcEpLZm51RzVkaHVobDY1aGNDRkkySkY3Ri1sTE52Y2pNTTFreUVCUGk4Y0pnQU5HZ0syY1pENA?oc=5",
-    "desc": "「異臭のようなものが…」 商業施設付近の地下で火災か 印西、３時間後鎮火  47NEWS",
-    "pub_iso": "2026-09-08T16:00:00+09:00",
-    "pub_str": "2026年9月8日",
-    "publisher": "47NEWS",
-    "source": "google-news-inzai-chiba",
-    "category": "話題・その他",
-    "collected_at": "2026-09-09T00:45:01.743576+09:00",
-    "retention_type": "regular"
   },
   {
     "title": "竹袋稲荷神社の例大祭（10月10日(土)・11日(日)）",
@@ -864,18 +716,6 @@
     "publisher": "イオンモール千葉ニュータウン",
     "source": "aeonmall-chibanewtown-event",
     "category": "イオンモール千葉ニュータウン",
-    "collected_at": "2026-09-09T11:22:32.195109+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "9月28日から、印西クリーンセンターで「燃やすごみ」の直接持込みを再開",
-    "link": "https://www.city.inzai.lg.jp/0000022307.html",
-    "desc": "",
-    "pub_iso": "2026-09-08T15:00:00+09:00",
-    "pub_str": "2026年9月8日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
     "collected_at": "2026-09-09T11:22:32.195109+09:00",
     "retention_type": "regular"
   },
@@ -1613,8 +1453,8 @@
     "title": "令和8年台風25号に対する支援・手続き",
     "link": "https://www.city.inzai.lg.jp/bousaiportal/0000022580.html",
     "desc": "",
-    "pub_iso": "2026-11-12T18:42:04+09:00",
-    "pub_str": "2026年11月12日",
+    "pub_iso": "2026-12-08T16:02:32+09:00",
+    "pub_str": "2026年12月8日",
     "publisher": "印西市",
     "source": "inzai-city-official",
     "category": "市政・行政",
@@ -6851,8 +6691,8 @@
     "title": "地元のパパと学んで話してつながろう！印西市パパ講座",
     "link": "https://www.city.inzai.lg.jp/kosodatenavi/0000022441.html",
     "desc": "",
-    "pub_iso": "2026-11-24T15:45:55+09:00",
-    "pub_str": "2026年11月24日",
+    "pub_iso": "2026-12-08T09:58:00+09:00",
+    "pub_str": "2026年12月8日",
     "publisher": "印西市",
     "source": "inzai-city-official",
     "category": "市政・行政",
@@ -7204,10 +7044,10 @@
   {
     "title": "【国道464号】北千葉道路 印西市内で衝突事故 一部通行止め解除（28日10:45現在）",
     "link": "https://news.google.com/articles/CBMiX0FVX3lxTE5ZN2lHMXE0UUF2NFN4bzM4Wi1NWlFRVmEybTFqamJxZmpBRTk3TmhZclNxR2xqcHRteFNIVVl3TGZkaGFsMFl5X0ltLXFqSUxnOTV0bnJqQ1V3WjBySEt3?oc=5",
-    "desc": "【国道464号】北千葉道路 印西市内で衝突事故 一部通行止め解除（28日10:45現在）  千葉テレビ放送",
-    "pub_iso": "2026-11-28T10:59:47+09:00",
+    "desc": "【国道464号】北千葉道路 印西市内で衝突事故 一部通行止め解除（28日10:45現在）  千葉テレビ放送株式会社",
+    "pub_iso": "2026-11-28T17:00:00+09:00",
     "pub_str": "2026年11月28日",
-    "publisher": "千葉テレビ放送",
+    "publisher": "千葉テレビ放送株式会社",
     "source": "google-news-inzai-shi",
     "category": "開発・暮らし",
     "collected_at": "2026-11-28T16:56:39.852386+09:00",
@@ -7705,10 +7545,10 @@
   {
     "title": "貴重な白鳥の飛来シーンも！ 印西市・本埜白鳥の郷 小学生が白鳥守る活動を体験",
     "link": "https://news.google.com/articles/CBMiX0FVX3lxTE5TR1JMOXZpa0MzbkE0dWdYTHBmX0ZZSnRBV2dZdTVaNTlqWGRKVTdyWW52WjU3UURHYklfMGtTWEpJdmJ0b0xwUWVva1VZbEI4VU9hS1ZyRGlNclV2WUJ3?oc=5",
-    "desc": "貴重な白鳥の飛来シーンも！ 印西市・本埜白鳥の郷 小学生が白鳥守る活動を体験  千葉テレビ放送",
+    "desc": "貴重な白鳥の飛来シーンも！ 印西市・本埜白鳥の郷 小学生が白鳥守る活動を体験  千葉テレビ放送株式会社",
     "pub_iso": "2026-12-03T15:32:00+09:00",
     "pub_str": "2026年12月3日",
-    "publisher": "千葉テレビ放送",
+    "publisher": "千葉テレビ放送株式会社",
     "source": "google-news-inzai-shi",
     "category": "話題・その他",
     "collected_at": "2026-12-03T18:37:21.269397+09:00",
@@ -7818,8 +7658,8 @@
     "title": "グリーンカーテンコンテスト2026 ～受賞作品決定～",
     "link": "https://www.city.inzai.lg.jp/0000022761.html",
     "desc": "",
-    "pub_iso": "2026-12-07T09:46:33+09:00",
-    "pub_str": "2026年12月7日",
+    "pub_iso": "2026-12-08T08:32:09+09:00",
+    "pub_str": "2026年12月8日",
     "publisher": "印西市",
     "source": "inzai-city-official",
     "category": "市政・行政",
@@ -7848,6 +7688,58 @@
     "source": "google-news-inzai-shi",
     "category": "話題・その他",
     "collected_at": "2026-12-07T12:37:24.546182+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "みの焼みの吉　和食器販売催事",
+    "link": "https://chibanewtown.aeonmall.jp/event/64bda439-85a0-4195-be5f-8b02345f8464",
+    "pub_str": "2026年12月8日",
+    "publisher": "イオンモール千葉ニュータウン",
+    "source": "aeonmall-chibanewtown-event",
+    "category": "イオンモール千葉ニュータウン",
+    "collected_at": "2026-12-09T09:21:38.318256+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "楽しく作ろう♪手作りスノードーム",
+    "link": "https://chibanewtown.aeonmall.jp/event/2acf6657-54cc-4faa-b923-019bc97906e6",
+    "pub_str": "2026年12月8日",
+    "publisher": "イオンモール千葉ニュータウン",
+    "source": "aeonmall-chibanewtown-event",
+    "category": "イオンモール千葉ニュータウン",
+    "collected_at": "2026-12-09T09:21:38.318256+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "千葉・印西の巨大データセンターが「特殊建築物」ではない理由",
+    "link": "https://news.google.com/articles/CBMiT0FVX3lxTE9kUFZ1Z2dvRVpiZGVoM3EtV1g0d3RsTnR0a2cwQWtBbEZ3ZXZaYXVHSkMxWDI5OF8zNjVUXzVMM2RjSjJpU1AzcW1BaHhUUlk?oc=5",
+    "desc": "千葉・印西の巨大データセンターが「特殊建築物」ではない理由  現代ビジネス",
+    "pub_iso": "2026-12-09T06:10:28+09:00",
+    "pub_str": "2026年12月9日",
+    "publisher": "現代ビジネス",
+    "source": "google-news-inzai-shi",
+    "category": "開発・暮らし",
+    "collected_at": "2026-12-09T09:21:38.318256+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "【印西市】プロ選手に教えている理論をそのまま小学生に。栄町出身の元プロ・大友慧コーチが指導するサッカースクール「レオマール印西校」が毎週水曜日Big Forest印西で開講！",
+    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/12/08/leomarinzai/",
+    "pub_str": "2026年12月8日",
+    "publisher": "号外NET",
+    "source": "goguynet-kamagaya-shiroi-inzai",
+    "category": "話題・その他",
+    "collected_at": "2026-12-09T09:21:38.318256+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "【印西市】12月13日（日）「theGreen クリスマスマーケット」開催！ 大切な人に手渡したいギフトもきっと見つかるお買い物市場",
+    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/12/07/thegreenchristmasmasmarket2026/",
+    "pub_str": "2026年12月7日",
+    "publisher": "号外NET",
+    "source": "goguynet-kamagaya-shiroi-inzai",
+    "category": "イベント・文化",
+    "collected_at": "2026-12-09T09:21:38.318256+09:00",
     "retention_type": "regular"
   }
 ]
