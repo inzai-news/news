@@ -10539,5 +10539,15 @@
     "link": "https://news.google.com/articles/CBMibkFVX3lxTE9od05oTXdDbS04YXZDM0JjcGRUTXNWejZuVXZ4a0REcFlqUGVTRERNUzNQWGZXR3RrUXZHQ0pyQXhwOXBhSWhQUWxuS0VQSjhBZXI1RFo2bjNSX2NVd2ZEV3VmR2IyS2lDeGtoSS1B?oc=5",
     "similar_to": "",
     "ai_reason": "ルールベース: 掲載期限(3か月/6か月)を超えた記事のため対象外"
+  },
+  {
+    "run_ts": "20261210-1837",
+    "date": "2026-12-10",
+    "ai_decision": "auto_exclude",
+    "similarity": null,
+    "title": "【第1回】印西市の駅前データセンター問題 ～千葉ニュータウン中央駅前の建設計画、そして住民訴訟へ～",
+    "link": "https://news.google.com/articles/CBMiX0FVX3lxTE5iNzB1MHQyYUpCa3RocVAwWE1nVW9hU3BXRVJYSXdUR2Q2d2JsWnA1RkMydE5jYmFTNm5IbVZLRGYwOHNzd3VSOWh1ejZZR2NxVlhEVF9wckxIcDVmTEtV?oc=5",
+    "similar_to": "",
+    "ai_reason": "ルールベース: publisher(選挙ドットコム)が収集除外対象のため"
   }
 ]
