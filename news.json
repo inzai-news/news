@@ -7624,9 +7624,9 @@
     "retention_type": "regular"
   },
   {
-    "title": "千葉・印西の巨大データセンターが「特殊建築物」ではない理由",
+    "title": "千葉・印西の「巨大データセンター」はなぜ「特殊建築物」ではないのか…？千葉県建築指導課の「驚きの回答」",
     "link": "https://news.google.com/articles/CBMiT0FVX3lxTE9kUFZ1Z2dvRVpiZGVoM3EtV1g0d3RsTnR0a2cwQWtBbEZ3ZXZaYXVHSkMxWDI5OF8zNjVUXzVMM2RjSjJpU1AzcW1BaHhUUlk?oc=5",
-    "desc": "千葉・印西の巨大データセンターが「特殊建築物」ではない理由  現代ビジネス",
+    "desc": "千葉・印西の「巨大データセンター」はなぜ「特殊建築物」ではないのか…？千葉県建築指導課の「驚きの回答」  現代ビジネス",
     "pub_iso": "2026-12-09T06:10:28+09:00",
     "pub_str": "2026年12月9日",
     "publisher": "現代ビジネス",
@@ -7711,6 +7711,40 @@
     "source": "inzai-city-official",
     "category": "市政・行政",
     "collected_at": "2026-12-09T18:49:18.686423+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "各委員会等の開催日程について",
+    "link": "https://www.city.inzai.lg.jp/0000021783.html",
+    "desc": "",
+    "pub_iso": "2026-12-09T00:00:01+09:00",
+    "pub_str": "2026年12月9日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-10T10:01:51.502088+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "【印西市】12月12日（土）・26日（土）・27日（日）日光さる軍団がBIG HOPにやってくる！ 伝統芸能 猿まわしが開催されます",
+    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/12/10/nikkosarugundanbighop2026dec/",
+    "pub_str": "2026年12月10日",
+    "publisher": "号外NET",
+    "source": "goguynet-kamagaya-shiroi-inzai",
+    "category": "イベント・文化",
+    "collected_at": "2026-12-10T10:01:51.502088+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "令和8年度第3回印西市スポーツ推進審議会開催結果（令和8年11月12日開催）",
+    "link": "https://www.city.inzai.lg.jp/0000023005.html",
+    "desc": "",
+    "pub_iso": "2026-12-10T09:00:00+09:00",
+    "pub_str": "2026年12月10日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-10T10:01:51.502088+09:00",
     "retention_type": "regular"
   }
 ]

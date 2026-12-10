@@ -10489,5 +10489,45 @@
     "link": "https://news.google.com/articles/CBMiYkFVX3lxTE8tWnF4Wk1mTG1wM0xsT0pjVDJ0TWZneVRqbDhUR0VxNW1HaVZYRlE2OEE3aGNtUmQzTVlNREFOQkl1NGVqdEowN09ETFgtUHJLX1dCNmhXLWNnaDlzd3FQQVhn?oc=5",
     "similar_to": "【売買】1710億円で印西のデータセンター2棟を取得、ケッペルと傘下REIT",
     "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
+  },
+  {
+    "run_ts": "20261210-1001",
+    "date": "2026-12-10",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "チバニュウひろばのご案内",
+    "link": "https://chibanewtown.aeonmall.jp/event/9ee3e41b-b85e-4f9c-9cb7-539d037f9402",
+    "similar_to": "",
+    "ai_reason": "ルールベース: 掲載期限(3か月/6か月)を超えた記事のため対象外"
+  },
+  {
+    "run_ts": "20261210-1001",
+    "date": "2026-12-10",
+    "ai_decision": "auto_exclude",
+    "similarity": 0.94,
+    "title": "あそびの学校 1月",
+    "link": "https://chibanewtown.aeonmall.jp/event/73542d46-1c7a-4993-ab30-ee63076b46d7",
+    "similar_to": "あそびの学校 12月",
+    "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
+  },
+  {
+    "run_ts": "20261210-1001",
+    "date": "2026-12-10",
+    "ai_decision": "auto_exclude",
+    "similarity": 1.0,
+    "title": "千葉・印西の巨大データセンターが「特殊建築物」ではない理由",
+    "link": "https://news.google.com/articles/CBMiWEFVX3lxTE1uSFBqMFV4QUprbW9kVkFKZHAwTFdnWThVVGhSQm5WMzdFb01sRVlJRHR4U3BqM1dGdTNya3E3bXo1c1pFUE1VNy1sU0xZUzI3dGc5Qmt3NE8?oc=5",
+    "similar_to": "千葉・印西の巨大データセンターが「特殊建築物」ではない理由",
+    "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
+  },
+  {
+    "run_ts": "20261210-1002",
+    "date": "2026-12-10",
+    "ai_decision": "keep",
+    "similarity": 0.74,
+    "title": "令和8年度第3回印西市スポーツ推進審議会開催結果（令和8年11月12日開催）",
+    "link": "https://www.city.inzai.lg.jp/0000023005.html",
+    "similar_to": "令和8年度第4回印西市地域公共交通会議の開催結果（令和8年11月11日開催）",
+    "ai_reason": "地域公共交通会議とは別のスポーツ推進審議会の開催結果"
   }
 ]
