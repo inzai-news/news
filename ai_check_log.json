@@ -10529,5 +10529,15 @@
     "link": "https://www.city.inzai.lg.jp/0000023005.html",
     "similar_to": "令和8年度第4回印西市地域公共交通会議の開催結果（令和8年11月11日開催）",
     "ai_reason": "地域公共交通会議とは別のスポーツ推進審議会の開催結果"
+  },
+  {
+    "run_ts": "20261210-1625",
+    "date": "2026-12-10",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "＜画像2 / 3＞アウトドアの魅力満載！千葉県印西市で「ユニオンアウトドアフェスティバル」開催",
+    "link": "https://news.google.com/articles/CBMibkFVX3lxTE9od05oTXdDbS04YXZDM0JjcGRUTXNWejZuVXZ4a0REcFlqUGVTRERNUzNQWGZXR3RrUXZHQ0pyQXhwOXBhSWhQUWxuS0VQSjhBZXI1RFo2bjNSX2NVd2ZEV3VmR2IyS2lDeGtoSS1B?oc=5",
+    "similar_to": "",
+    "ai_reason": "ルールベース: 掲載期限(3か月/6か月)を超えた記事のため対象外"
   }
 ]
