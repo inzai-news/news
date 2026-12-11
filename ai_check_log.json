@@ -10569,5 +10569,15 @@
     "link": "https://chiba-lunch.com/inzai-ikatashokudo/?utm_source=rss&utm_medium=rss&utm_campaign=inzai-ikatashokudo",
     "similar_to": "",
     "ai_reason": "ルールベース: 掲載期限(3か月/6か月)を超えた記事のため対象外"
+  },
+  {
+    "run_ts": "20261211-0925",
+    "date": "2026-12-11",
+    "ai_decision": "exclude",
+    "similarity": 1.0,
+    "title": "千葉・印西の「巨大データセンター」はなぜ「特殊建築物」ではないのか…？千葉県建築指導課の「驚きの回答」",
+    "link": "https://news.google.com/articles/CBMiVkFVX3lxTFBzQUQybW5QaFhJd2JoeXpfcTNqTU1lQUNudUhhUm5XTE1IaTRQYmd4dFY0WmR6SEhkb2pkTzFLVUdKNVBoOGJhbHJNX0NsZURjSWFCalV3?oc=5",
+    "similar_to": "千葉・印西の「巨大データセンター」はなぜ「特殊建築物」ではないのか…？千葉県建築指導課の「驚きの回答」",
+    "ai_reason": "ユーザー指示: 同一記事の配信違いのため除外"
   }
 ]

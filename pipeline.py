@@ -1220,6 +1220,9 @@ def _local_tag(tag):
     return tag.split("}")[-1] if "}" in tag else tag
 
 
+RSS_RETRY_WAIT_SECONDS = 5
+
+
 def fetch_rss(cfg, blocked_publishers):
     url = cfg["url"]
     fixed_publisher = cfg.get("publisher")
@@ -1229,6 +1232,11 @@ def fetch_rss(cfg, blocked_publishers):
     filtered_out = 0
     try:
         res = requests.get(url, headers=HEADERS, timeout=TIMEOUT)
+        if res.status_code == 429:
+            # Google Newsのアクセス過多拒否。数秒待って1回だけ再試行する
+            print(f"  (429エラーのため{RSS_RETRY_WAIT_SECONDS}秒後に再試行: {cfg['name']})")
+            time.sleep(RSS_RETRY_WAIT_SECONDS)
+            res = requests.get(url, headers=HEADERS, timeout=TIMEOUT)
         res.raise_for_status()
         root = ET.fromstring(res.content)
         item_elements = [el for el in root.iter() if _local_tag(el.tag) == "item"]
