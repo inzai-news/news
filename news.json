@@ -3948,8 +3948,8 @@
     "title": "印西市のいま｜駅前イルミ4か所の点灯時間・保育園の2次申込み・年末年始・台風25号の支援",
     "link": "https://news.google.com/articles/CBMiS0FVX3lxTE1oTXVmZTVMYWRCZFFWVjVCbnNfcnFsa0pnUGFpMC01T3lHVUVGUlIydGctRFRuZUtINHpmdkVOemNpbEJIQjlyb2czOA?oc=5",
     "desc": "印西市のいま｜駅前イルミ4か所の点灯時間・保育園の2次申込み・年末年始・台風25号の支援  ジモはる",
-    "pub_iso": "2026-12-04T17:00:00+09:00",
-    "pub_str": "2026年12月4日",
+    "pub_iso": "2026-10-21T16:00:00+09:00",
+    "pub_str": "2026年10月21日",
     "publisher": "ジモはる",
     "source": "google-news-inzai-oshirase",
     "category": "開発・暮らし",
@@ -7129,7 +7129,7 @@
     "title": "千葉・印西署から紛失した拳銃と実弾が自宅から見つかる 巡査部長を窃盗容疑で逮捕",
     "link": "https://news.google.com/articles/CBMickFVX3lxTE1zb0lZRmpsSlJ0d01NMks3aEYySFhGTVlaRV9HZ1FZdWNmbHlfZkhqUmE1YWRvTGJOUGVJNHNXUGZfSHh0YVN3b1VkNVUwVjZTMjJrYzF4NDMwTGwyLXluYWpUMnBGcDlvcFE0LTBFWTJXdw?oc=5",
     "desc": "千葉・印西署から紛失した拳銃と実弾が自宅から見つかる 巡査部長を窃盗容疑で逮捕  テレ朝NEWS",
-    "pub_iso": "2026-12-01T08:04:48+09:00",
+    "pub_iso": "2026-12-01T17:00:00+09:00",
     "pub_str": "2026年12月1日",
     "publisher": "テレ朝NEWS",
     "source": "google-news-inzai-chiba",
@@ -7679,6 +7679,18 @@
     "source": "inzai-city-official",
     "category": "市政・行政",
     "collected_at": "2026-12-10T10:01:51.502088+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "戸籍証明書の交付が停止します（年末年始）",
+    "link": "https://www.city.inzai.lg.jp/0000017389.html",
+    "desc": "",
+    "pub_iso": "2026-12-11T08:35:47+09:00",
+    "pub_str": "2026年12月11日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-11T09:23:15.248059+09:00",
     "retention_type": "regular"
   }
 ]

@@ -10549,5 +10549,25 @@
     "link": "https://news.google.com/articles/CBMiX0FVX3lxTE5iNzB1MHQyYUpCa3RocVAwWE1nVW9hU3BXRVJYSXdUR2Q2d2JsWnA1RkMydE5jYmFTNm5IbVZLRGYwOHNzd3VSOWh1ejZZR2NxVlhEVF9wckxIcDVmTEtV?oc=5",
     "similar_to": "",
     "ai_reason": "ルールベース: publisher(選挙ドットコム)が収集除外対象のため"
+  },
+  {
+    "run_ts": "20261211-0923",
+    "date": "2026-12-11",
+    "ai_decision": "auto_exclude",
+    "similarity": null,
+    "title": "【印西市】2026.12.10 ご縁とはきっと「どう生きるか」で決まってくる",
+    "link": "https://news.google.com/articles/CBMiX0FVX3lxTE0xc1VCRG5KZGJOOG0wNVMxUzJfdWI5c2NnMzBDZ21EUUJuUFljZHhFSG1LV0k2UlliYWVsMGl6X1huaFlmZHJBUFcxT0U0MmFJNjFQcWstWUMwYUdnS1VR?oc=5",
+    "similar_to": "",
+    "ai_reason": "ルールベース: publisher(選挙ドットコム)が収集除外対象のため"
+  },
+  {
+    "run_ts": "20261211-0923",
+    "date": "2026-12-11",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "印西▷平日でも並ぶほど人気、レトロな古民家風食堂で満腹ランチ｜メニュー【居方食堂】",
+    "link": "https://chiba-lunch.com/inzai-ikatashokudo/?utm_source=rss&utm_medium=rss&utm_campaign=inzai-ikatashokudo",
+    "similar_to": "",
+    "ai_reason": "ルールベース: 掲載期限(3か月/6か月)を超えた記事のため対象外"
   }
 ]
