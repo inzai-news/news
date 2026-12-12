@@ -18,15 +18,6 @@
     "retention_type": "store_event"
   },
   {
-    "title": "イオンモールの秋休み シルバーウィーク5DAYS",
-    "link": "https://chibanewtown.aeonmall.jp/event/2a22f404-085e-45b5-8f34-7413663a385a",
-    "pub_str": "2026年9月11日",
-    "publisher": "イオンモール千葉ニュータウン",
-    "source": "aeonmall-chibanewtown-event",
-    "category": "イオンモール千葉ニュータウン",
-    "retention_type": "regular"
-  },
-  {
     "title": "地域包括支援センター通信",
     "link": "https://www.city.inzai.lg.jp/0000020313.html",
     "desc": "市内の地域包括支援センターそれぞれで通信を発行しています。ぜひ、ご覧ください。",
@@ -115,8 +106,8 @@
     "title": "木下駅南骨董市",
     "link": "https://www.city.inzai.lg.jp/0000001565.html",
     "desc": "",
-    "pub_iso": "2026-11-20T11:12:47+09:00",
-    "pub_str": "2026年11月20日",
+    "pub_iso": "2026-12-11T09:31:21+09:00",
+    "pub_str": "2026年12月11日",
     "publisher": "印西市",
     "source": "inzai-city-official",
     "category": "市政・行政",
@@ -677,16 +668,6 @@
     "retention_type": "store_event"
   },
   {
-    "title": "地域でつながる日　～みんなで体験 SDGs～　あいおいニッセイ同和損保",
-    "link": "https://chibanewtown.aeonmall.jp/event/9b31861e-2a18-47e0-923a-7f0fd8143914",
-    "pub_str": "2026年9月11日",
-    "publisher": "イオンモール千葉ニュータウン",
-    "source": "aeonmall-chibanewtown-event",
-    "category": "イオンモール千葉ニュータウン",
-    "collected_at": "2026-09-11T08:42:38.270794+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "【2026年9月10日 開店】ekubo京成 新鎌ケ谷（新鎌ケ谷駅直結商業施設）",
     "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/09/11/ekubokeiseishinkamagayaopen/",
     "pub_str": "2026年9月10日",
@@ -696,104 +677,6 @@
     "collected_at": "2026-09-11T08:42:38.270794+09:00",
     "retention_type": "store_event",
     "announce_str": "2026年9月11日"
-  },
-  {
-    "title": "GAPリサイクルデニムでチャーム·ワッペン作り",
-    "link": "https://chibanewtown.aeonmall.jp/event/a5c8c801-a082-4620-822a-567e7028d4cd",
-    "pub_str": "2026年9月11日",
-    "publisher": "イオンモール千葉ニュータウン",
-    "source": "aeonmall-chibanewtown-event",
-    "category": "イオンモール千葉ニュータウン",
-    "collected_at": "2026-09-11T12:40:06.892996+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "期間限定！！陶器市",
-    "link": "https://chibanewtown.aeonmall.jp/event/e12e38af-10af-4b1a-b971-fb02072576bb",
-    "pub_str": "2026年9月11日",
-    "publisher": "イオンモール千葉ニュータウン",
-    "source": "aeonmall-chibanewtown-event",
-    "category": "イオンモール千葉ニュータウン",
-    "collected_at": "2026-09-11T12:40:06.892996+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "ディズニー英語システム サンプリングイベント",
-    "link": "https://chibanewtown.aeonmall.jp/event/095a2b36-666e-4352-a6cb-0d2275dee702",
-    "pub_str": "2026年9月11日",
-    "publisher": "イオンモール千葉ニュータウン",
-    "source": "aeonmall-chibanewtown-event",
-    "category": "イオンモール千葉ニュータウン",
-    "collected_at": "2026-09-11T12:40:06.892996+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "ふるいはあたらしい！いんざい文化体験 for KIDS　浦部の神楽編（10月4日(日)）",
-    "link": "https://inzainet.com/event/culturehall-260907/",
-    "pub_str": "2026年9月11日",
-    "publisher": "いんざいネット.com",
-    "source": "inzainet-event",
-    "category": "イベント・文化",
-    "collected_at": "2026-09-11T12:40:06.892996+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "第12回草深の森　森の音楽会（10月24日(土)）",
-    "link": "https://inzainet.com/event/morinoongakukai260909/",
-    "pub_str": "2026年9月11日",
-    "publisher": "いんざいネット.com",
-    "source": "inzainet-event",
-    "category": "イベント・文化",
-    "collected_at": "2026-09-11T12:40:06.892996+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "オクトーバー・ラン&ウォーク2026に参加しよう！",
-    "link": "https://www.city.inzai.lg.jp/0000022461.html",
-    "desc": "",
-    "pub_iso": "2026-09-11T17:24:37+09:00",
-    "pub_str": "2026年9月11日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-11T23:58:37.303088+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "「令和8年社会生活基本調査」を実施します",
-    "link": "https://www.city.inzai.lg.jp/0000022538.html",
-    "desc": "",
-    "pub_iso": "2026-09-11T15:59:52+09:00",
-    "pub_str": "2026年9月11日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-11T23:58:37.303088+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "10月18日は「統計の日」です",
-    "link": "https://www.city.inzai.lg.jp/0000022531.html",
-    "desc": "",
-    "pub_iso": "2026-09-11T15:59:21+09:00",
-    "pub_str": "2026年9月11日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-11T23:58:37.303088+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "障害年金相談（事前予約制のご案内）",
-    "link": "https://www.city.inzai.lg.jp/0000022535.html",
-    "desc": "",
-    "pub_iso": "2026-09-11T13:19:52+09:00",
-    "pub_str": "2026年9月11日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-11T23:58:37.303088+09:00",
-    "retention_type": "regular"
   },
   {
     "title": "【印西市】9月22日に延期。第43回「印西ニュータウン秋祭り」が開催されます！ 印西市内野の多々羅田公園にて",
@@ -3102,7 +2985,7 @@
     "pub_iso": "2026-10-10T16:00:00+09:00",
     "pub_str": "2026年10月10日",
     "publisher": "ジモはる",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-event",
     "category": "話題・その他",
     "collected_at": "2026-10-11T02:13:11.874933+09:00",
     "retention_type": "regular"
@@ -7615,8 +7498,8 @@
     "title": "令和9年(2027年)3月2日から狂犬病予防注射のルールが変わります",
     "link": "https://www.city.inzai.lg.jp/0000022803.html",
     "desc": "",
-    "pub_iso": "2026-12-09T17:09:32+09:00",
-    "pub_str": "2026年12月9日",
+    "pub_iso": "2026-12-11T17:25:05+09:00",
+    "pub_str": "2026年12月11日",
     "publisher": "印西市",
     "source": "inzai-city-official",
     "category": "市政・行政",
@@ -7679,6 +7562,76 @@
     "source": "inzai-city-official",
     "category": "市政・行政",
     "collected_at": "2026-12-11T09:23:15.248059+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "【鎌ケ谷市】12月20日（日）「第12回 心春日和 クリスマス ミニマルシェ」がユアペティア鎌ヶ谷店で開催されます！ 大人も子どももわんちゃんも楽しめるマルシェ",
+    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/12/11/koharubiyorimarche2026dec/",
+    "pub_str": "2026年12月11日",
+    "publisher": "号外NET",
+    "source": "goguynet-kamagaya-shiroi-inzai",
+    "category": "鎌ヶ谷・白井",
+    "collected_at": "2026-12-12T13:46:24.046600+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "窓口待ち状況",
+    "link": "https://www.city.inzai.lg.jp/0000022993.html",
+    "desc": "",
+    "pub_iso": "2026-12-11T17:40:01+09:00",
+    "pub_str": "2026年12月11日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-12T13:46:24.046600+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "【注意】地域包括支援センターを名乗る詐欺にご注意ください",
+    "link": "https://www.city.inzai.lg.jp/0000023067.html",
+    "desc": "",
+    "pub_iso": "2026-12-11T17:00:00+09:00",
+    "pub_str": "2026年12月11日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-12T13:46:24.046600+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "社会保険労務士による年金相談所の開設",
+    "link": "https://www.city.inzai.lg.jp/0000022511.html",
+    "desc": "社会保険労務士による年金相談所（予約制）を市役所で開催します。",
+    "pub_iso": "2026-12-11T10:55:29+09:00",
+    "pub_str": "2026年12月11日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-12T13:46:24.046600+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "声の広報　令和8年12月号  NO.1048",
+    "link": "https://www.city.inzai.lg.jp/0000023056.html",
+    "desc": "",
+    "pub_iso": "2026-12-11T09:00:00+09:00",
+    "pub_str": "2026年12月11日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-12T13:46:24.046600+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "駅前住宅地に巨大DC 千葉・印西、行政「注視」 事務所扱いも、不満各地で：ニュース",
+    "link": "https://news.google.com/articles/CBMiX0FVX3lxTE5KWWRXZzhRZ2oyRGVXa1BKSE9VZ2o2RExjZ3M1UFNzU0F6ZFIwQU5VRUo4VDVXTU9vajJ6bk9WR1EzUWtPekVVU1hKMG1vYnU5NWtmWU5KR0RyaUg5YjUw?oc=5",
+    "desc": "駅前住宅地に巨大DC 千葉・印西、行政「注視」 事務所扱いも、不満各地で：ニュース  中日BIZナビ",
+    "pub_iso": "2026-12-11T20:38:00+09:00",
+    "pub_str": "2026年12月11日",
+    "publisher": "中日BIZナビ",
+    "source": "google-news-inzai-shi",
+    "category": "市政・行政",
+    "collected_at": "2026-12-12T13:46:24.046600+09:00",
     "retention_type": "regular"
   }
 ]

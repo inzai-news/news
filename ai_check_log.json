@@ -10579,5 +10579,35 @@
     "link": "https://news.google.com/articles/CBMiVkFVX3lxTFBzQUQybW5QaFhJd2JoeXpfcTNqTU1lQUNudUhhUm5XTE1IaTRQYmd4dFY0WmR6SEhkb2pkTzFLVUdKNVBoOGJhbHJNX0NsZURjSWFCalV3?oc=5",
     "similar_to": "千葉・印西の「巨大データセンター」はなぜ「特殊建築物」ではないのか…？千葉県建築指導課の「驚きの回答」",
     "ai_reason": "ユーザー指示: 同一記事の配信違いのため除外"
+  },
+  {
+    "run_ts": "20261212-1346",
+    "date": "2026-12-12",
+    "ai_decision": "auto_exclude",
+    "similarity": 0.82,
+    "title": "駅前住宅地に巨大データセンター 千葉・印西、行政「注視」 事務所扱いも、不満各地で",
+    "link": "https://news.google.com/articles/CBMia0FVX3lxTE5DQVMwTTUzd2NXYnNtQ2xBNVRtVXp6ZmJCWkstR0Jfa3E0eVVsZDItek1BemY5YVVGVE80SVpHcHBMd0pvb1AzU0tjUEY4NWxJLUkzd054My1PMXhOcGR0TmZSTTVENlR1Mm1v?oc=5",
+    "similar_to": "駅前住宅地に巨大DC 千葉・印西、行政「注視」 事務所扱いも、不満各地で：ニュース",
+    "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
+  },
+  {
+    "run_ts": "20261212-1346",
+    "date": "2026-12-12",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "【2026年】印西市の眼科 おすすめしたい4医院",
+    "link": "https://news.google.com/articles/CBMijgFBVV95cUxQc1BBWTd1YWJDWTVtVDE5YmxsRFB4ZWh2THYwaXRzVjFOVkt5ZUk1RlZoZmtMNGdaTGRrWWZwVzYyazduWHlDQkhzbkI4NTN5bEVHeUE0b0dNNjQyMldvTmN2SUtlRzRsVEx0MEF6Uk1Oay0tdUxWQVBhYWNCYUJROG1ZQWNqVXhlUlFVSmt3?oc=5",
+    "similar_to": "",
+    "ai_reason": "ルールベース: 掲載期限(3か月/6か月)を超えた記事のため対象外"
+  },
+  {
+    "run_ts": "20261212-1346",
+    "date": "2026-12-12",
+    "ai_decision": "auto_exclude",
+    "similarity": 0.85,
+    "title": "千葉・印西署から紛失した拳銃と実弾が自宅から見つかる 巡査部長を窃盗容疑で逮捕（テレビ朝日系（ANN））",
+    "link": "https://news.google.com/articles/CBMif0FVX3lxTE82UnZWbEkzM0RfaDZPY2pPSlFYT2lEMy11RVlKRGIwRkpFU1dJYUFjRnlyQkcwWVJ3VWlNcUpMb2NxWGJJcGtERUJSVmNhSmJLSGNIamZEazdSalRVdkRzYU0tZnR3d1hZeXdKN3hPanZqS1hxaFhsM2VfTVFMUmc?oc=5",
+    "similar_to": "千葉・印西署から紛失した拳銃と実弾が自宅から見つかる 巡査部長を窃盗容疑で逮捕",
+    "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
   }
 ]
