@@ -10619,5 +10619,15 @@
     "link": "https://news.google.com/articles/CBMiWEFVX3lxTFA3a3phTEMyanVyVkVxV1pZWGhHcll4d1N5bmJrQ0RNVi1xRXg4UGpZdkZmams0aXM1OUJ1bmN0TDBySEZrV2ZfUW95cndzaTZqbHdFWjFDdG8?oc=5",
     "similar_to": "駅前住宅地に巨大DC 千葉・印西、行政「注視」 事務所扱いも、不満各地で：ニュース",
     "ai_reason": "中日BIZナビ掲載の同一共同通信配信記事の重複"
+  },
+  {
+    "run_ts": "20261212-1926",
+    "date": "2026-12-12",
+    "ai_decision": "auto_exclude",
+    "similarity": null,
+    "title": "【第2回】印西市の駅前データセンター問題 ～市議会の全会一致決議とその意義～",
+    "link": "https://news.google.com/articles/CBMiX0FVX3lxTE9Uc1JEYlVwa1B4ZW1DX3FSV2UzSUVoaTBoT1IxMHZsTDBiMWNEelBZSm9RSUlZUUpLaElCQzlXeGN2SzVxU1RSVm94cEFTSk1IakVtVlMzdEh2S2x0Vk9B?oc=5",
+    "similar_to": "",
+    "ai_reason": "ルールベース: publisher(選挙ドットコム)が収集除外対象のため"
   }
 ]
