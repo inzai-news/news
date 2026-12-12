@@ -10629,5 +10629,15 @@
     "link": "https://news.google.com/articles/CBMiX0FVX3lxTE9Uc1JEYlVwa1B4ZW1DX3FSV2UzSUVoaTBoT1IxMHZsTDBiMWNEelBZSm9RSUlZUUpLaElCQzlXeGN2SzVxU1RSVm94cEFTSk1IakVtVlMzdEh2S2x0Vk9B?oc=5",
     "similar_to": "",
     "ai_reason": "ルールベース: publisher(選挙ドットコム)が収集除外対象のため"
+  },
+  {
+    "run_ts": "20261212-2335",
+    "date": "2026-12-12",
+    "ai_decision": "keep",
+    "similarity": 0.72,
+    "title": "【白井市】12月19日（土）「THE DOG FES-犬と冬祭り-」が白井総合公園で開催！ ドッグウェアやグッズ、おやつのマルシェのほかキッチンカーもやってくる！",
+    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/12/12/inutofuyumatsuri2026dec/",
+    "similar_to": "【白井市】「THE DOG FES-犬と秋祭り-」は2026年11月23日（月・祝）白井総合公園で開催！ ドッグマルシェのほかキッチンカーも多数やってくる！",
+    "ai_reason": "11/23の秋祭りとは別開催（12/19の冬祭り）"
   }
 ]
