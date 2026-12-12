@@ -1234,7 +1234,7 @@ def fetch_rss(cfg, blocked_publishers):
         res = requests.get(url, headers=HEADERS, timeout=TIMEOUT)
         if res.status_code == 429:
             # Google Newsのアクセス過多拒否。数秒待って1回だけ再試行する
-            print(f"  (429エラーのため{RSS_RETRY_WAIT_SECONDS}秒後に再試行: {cfg['name']})")
+            print(f"  (429エラーのため{RSS_RETRY_WAIT_SECONDS}秒後に再試行: {cfg.get('label', cfg['id'])})")
             time.sleep(RSS_RETRY_WAIT_SECONDS)
             res = requests.get(url, headers=HEADERS, timeout=TIMEOUT)
         res.raise_for_status()

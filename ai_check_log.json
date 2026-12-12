@@ -10609,5 +10609,15 @@
     "link": "https://news.google.com/articles/CBMif0FVX3lxTE82UnZWbEkzM0RfaDZPY2pPSlFYT2lEMy11RVlKRGIwRkpFU1dJYUFjRnlyQkcwWVJ3VWlNcUpMb2NxWGJJcGtERUJSVmNhSmJLSGNIamZEazdSalRVdkRzYU0tZnR3d1hZeXdKN3hPanZqS1hxaFhsM2VfTVFMUmc?oc=5",
     "similar_to": "千葉・印西署から紛失した拳銃と実弾が自宅から見つかる 巡査部長を窃盗容疑で逮捕",
     "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
+  },
+  {
+    "run_ts": "20261212-1638",
+    "date": "2026-12-12",
+    "ai_decision": "exclude",
+    "similarity": 0.78,
+    "title": "駅前住宅地に巨大データセンター 千葉・印西、行政「注視」 事務所扱いも、不満各地で｜全国のニュース｜Web東奥",
+    "link": "https://news.google.com/articles/CBMiWEFVX3lxTFA3a3phTEMyanVyVkVxV1pZWGhHcll4d1N5bmJrQ0RNVi1xRXg4UGpZdkZmams0aXM1OUJ1bmN0TDBySEZrV2ZfUW95cndzaTZqbHdFWjFDdG8?oc=5",
+    "similar_to": "駅前住宅地に巨大DC 千葉・印西、行政「注視」 事務所扱いも、不満各地で：ニュース",
+    "ai_reason": "中日BIZナビ掲載の同一共同通信配信記事の重複"
   }
 ]

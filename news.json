@@ -2293,7 +2293,7 @@
     "pub_iso": "2026-10-06T16:00:00+09:00",
     "pub_str": "2026年10月6日",
     "publisher": "クラウド Watch",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "開発・暮らし",
     "collected_at": "2026-10-06T06:13:53.807534+09:00",
     "retention_type": "regular"
@@ -3612,7 +3612,7 @@
     "pub_iso": "2026-10-19T16:00:00+09:00",
     "pub_str": "2026年10月19日",
     "publisher": "物流ニュースのLNEWS",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "開発・暮らし",
     "collected_at": "2026-10-19T17:39:26.999549+09:00",
     "retention_type": "regular"
@@ -4022,7 +4022,7 @@
     "pub_iso": "2026-10-23T16:00:00+09:00",
     "pub_str": "2026年10月23日",
     "publisher": "郵便局",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "市政・行政",
     "collected_at": "2026-10-23T23:09:40.862328+09:00",
     "retention_type": "regular"
@@ -4335,7 +4335,7 @@
     "pub_iso": "2026-10-27T16:00:00+09:00",
     "pub_str": "2026年10月27日",
     "publisher": "日本経済新聞",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "開発・暮らし",
     "collected_at": "2026-10-27T18:27:01.916456+09:00",
     "retention_type": "regular"
@@ -5221,7 +5221,7 @@
     "pub_iso": "2026-11-06T17:00:00+09:00",
     "pub_str": "2026年11月6日",
     "publisher": "Yahoo!ニュース",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "イベント・文化",
     "collected_at": "2026-11-07T21:48:26.731465+09:00",
     "retention_type": "regular"
@@ -6176,7 +6176,7 @@
     "pub_iso": "2026-11-19T17:00:00+09:00",
     "pub_str": "2026年11月19日",
     "publisher": "日本経済新聞",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "開発・暮らし",
     "collected_at": "2026-11-21T12:04:56.651337+09:00",
     "retention_type": "regular"
@@ -6778,7 +6778,7 @@
     "pub_iso": "2026-11-28T17:00:00+09:00",
     "pub_str": "2026年11月28日",
     "publisher": "千葉テレビ放送株式会社",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "開発・暮らし",
     "collected_at": "2026-11-28T16:56:39.852386+09:00",
     "retention_type": "regular"
@@ -7625,13 +7625,47 @@
   {
     "title": "駅前住宅地に巨大DC 千葉・印西、行政「注視」 事務所扱いも、不満各地で：ニュース",
     "link": "https://news.google.com/articles/CBMiX0FVX3lxTE5KWWRXZzhRZ2oyRGVXa1BKSE9VZ2o2RExjZ3M1UFNzU0F6ZFIwQU5VRUo4VDVXTU9vajJ6bk9WR1EzUWtPekVVU1hKMG1vYnU5NWtmWU5KR0RyaUg5YjUw?oc=5",
-    "desc": "駅前住宅地に巨大DC 千葉・印西、行政「注視」 事務所扱いも、不満各地で：ニュース  中日BIZナビ",
+    "desc": "駅前住宅地に巨大DC 千葉・印西、行政「注視」 事務所扱いも、不満各地で：ニュース  中日BIZナビ駅前住宅地に巨大データセンター 千葉・印西、行政「注視」 事務所扱いも、不満各地で  信濃毎日新聞デジタル千葉・印西の「巨大データセンター」はなぜ「特殊建築物」ではないのか…？千葉県建築指導課の「驚きの回答」  現代ビジネス駅前住宅地に巨大データセンター 千葉・印西、行政「注視」 事務所扱いも、不満",
     "pub_iso": "2026-12-11T20:38:00+09:00",
     "pub_str": "2026年12月11日",
     "publisher": "中日BIZナビ",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "市政・行政",
     "collected_at": "2026-12-12T13:46:24.046600+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "エアブラシ実演販売（2027年01月03日(日)）",
+    "link": "https://event.joyfulhonda.com/single-exp.php?id=47654&store=chibant",
+    "pub_str": "2026年12月12日",
+    "event_end_date": "2027-01-03",
+    "publisher": "ジョイフル本田",
+    "source": "joyfulhonda-chibant",
+    "category": "ジョイフル本田千葉ニュータウン店",
+    "collected_at": "2026-12-12T16:38:07.956593+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "レザーキーホルダー＆コインケース作り体験（2027年01月11日(月)）",
+    "link": "https://event.joyfulhonda.com/single-exp.php?id=47653&store=chibant",
+    "pub_str": "2026年12月12日",
+    "event_end_date": "2027-01-11",
+    "publisher": "ジョイフル本田",
+    "source": "joyfulhonda-chibant",
+    "category": "ジョイフル本田千葉ニュータウン店",
+    "collected_at": "2026-12-12T16:38:07.956593+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "駅前住宅地に巨大データセンター 建築確認「その他」で申請 住民が千葉・印西市の対応批判",
+    "link": "https://news.google.com/articles/CBMiWkFVX3lxTE01VGJhX1JzR28yaUpNVExkN3g0R215ZnFzNnozSHZPb1B3Q1NnSzJyTzNIRy1pYXBkdldYSlBhb2s5YWJIY0oyaXpTTDZpb01VT2VXa0dmS1h2Zw?oc=5",
+    "desc": "駅前住宅地に巨大データセンター 建築確認「その他」で申請 住民が千葉・印西市の対応批判  中国新聞デジタル",
+    "pub_iso": "2026-12-12T08:14:00+09:00",
+    "pub_str": "2026年12月12日",
+    "publisher": "中国新聞デジタル",
+    "source": "google-news-inzai-chiba",
+    "category": "開発・暮らし",
+    "collected_at": "2026-12-12T16:38:07.956593+09:00",
     "retention_type": "regular"
   }
 ]
