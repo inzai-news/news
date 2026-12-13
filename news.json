@@ -7668,5 +7668,16 @@
     "category": "鎌ヶ谷・白井",
     "collected_at": "2026-12-12T23:35:29.625039+09:00",
     "retention_type": "regular"
+  },
+  {
+    "title": "【2026年12月19日 開店】炭火串焼びんすけ 西白井店",
+    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/12/13/binsukenishishiroiopen/",
+    "pub_str": "2026年12月19日",
+    "announce_str": "2026年12月13日",
+    "publisher": "号外NET",
+    "source": "goguynet-kamagaya-shiroi-inzai",
+    "category": "開店・閉店",
+    "collected_at": "2026-12-13T18:37:24.040918+09:00",
+    "retention_type": "store_event"
   }
 ]
