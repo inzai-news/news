@@ -10649,5 +10649,15 @@
     "link": "https://news.google.com/articles/CBMiVkFVX3lxTE0tR2w1RUctR3lDcEVLSEhHQmZUMFZWSnRqZ29Hdjh2VjNzTE9xUmFqaG9yNE95cmtYemY1a0tvcVVYZXd0SVg1c2xsUzltcHR2alhpTENB?oc=5",
     "similar_to": "駅前住宅地に巨大DC 千葉・印西、行政「注視」 事務所扱いも、不満各地で：ニュース",
     "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
+  },
+  {
+    "run_ts": "2026-12-13T12:29:42.596382+09:00",
+    "date": "2026-12-13",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "マンションのベランダから見た巨大データセンターの建設現場＝11月、千葉県印西市 - 駅前住宅地に巨大データセンター 千葉・印西、行政「注視」 事務所扱いも、不満各地で - 写真・画像(5/6)",
+    "link": "https://news.google.com/articles/CBMiV0FVX3lxTE5TaUVDckkwcmZ3MjhjWWphRllNenA2R0hjbFl2YklpaDJpVDlRTWNBNWNUZWZPSDRySHk4dUJFWmlXTzlRbndOcnpBVVdZNDI2MVR3eEdpNA?oc=5",
+    "similar_to": "駅前住宅地に巨大DC 千葉・印西、行政「注視」 事務所扱いも、不満各地で：ニュース",
+    "ai_reason": "同一共同配信記事の写真ページ（手動除去）"
   }
 ]
