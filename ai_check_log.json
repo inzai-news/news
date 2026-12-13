@@ -10639,5 +10639,15 @@
     "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/12/12/inutofuyumatsuri2026dec/",
     "similar_to": "【白井市】「THE DOG FES-犬と秋祭り-」は2026年11月23日（月・祝）白井総合公園で開催！ ドッグマルシェのほかキッチンカーも多数やってくる！",
     "ai_reason": "11/23の秋祭りとは別開催（12/19の冬祭り）"
+  },
+  {
+    "run_ts": "20261213-1229",
+    "date": "2026-12-13",
+    "ai_decision": "auto_exclude",
+    "similarity": 0.81,
+    "title": "駅前住宅地に巨大データセンター 千葉・印西、行政「注視」 事務所扱いも、不満各地で | | プライムニュース",
+    "link": "https://news.google.com/articles/CBMiVkFVX3lxTE0tR2w1RUctR3lDcEVLSEhHQmZUMFZWSnRqZ29Hdjh2VjNzTE9xUmFqaG9yNE95cmtYemY1a0tvcVVYZXd0SVg1c2xsUzltcHR2alhpTENB?oc=5",
+    "similar_to": "駅前住宅地に巨大DC 千葉・印西、行政「注視」 事務所扱いも、不満各地で：ニュース",
+    "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
   }
 ]

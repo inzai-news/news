@@ -679,16 +679,6 @@
     "announce_str": "2026年9月11日"
   },
   {
-    "title": "【印西市】9月22日に延期。第43回「印西ニュータウン秋祭り」が開催されます！ 印西市内野の多々羅田公園にて",
-    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/09/12/inzaintakimatsuri43th/",
-    "pub_str": "2026年9月12日",
-    "publisher": "号外NET",
-    "source": "goguynet-kamagaya-shiroi-inzai",
-    "category": "イベント・文化",
-    "collected_at": "2026-09-12T10:43:53.643295+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "【2026年10月5日 リニューアル】トヨタカローラ千葉",
     "link": "https://chibanewtown.aeonmall.jp/news/renewal/12f570a6-bc8a-4d13-a38a-1aaa7d2b5caf",
     "pub_str": "2026年10月5日",
@@ -969,16 +959,6 @@
     "source": "inzai-city-official",
     "category": "市政・行政",
     "collected_at": "2026-09-18T09:32:34.570035+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "ベネッセ×イオンモール　合計10,000組に抽選でプレゼント！ 家族でいっしょに楽しもう！キャンペーン2026",
-    "link": "https://chibanewtown.aeonmall.jp/event/a2115131-01c7-4a7c-83ca-63aa9655e024",
-    "pub_str": "2026年9月12日",
-    "publisher": "イオンモール千葉ニュータウン",
-    "source": "aeonmall-chibanewtown-event",
-    "category": "イオンモール千葉ニュータウン",
-    "collected_at": "2026-09-18T12:24:45.019951+09:00",
     "retention_type": "regular"
   },
   {
@@ -4669,8 +4649,8 @@
     "title": "イオンモール千葉ニュータウンのトイザらスは8/31閉店｜この夏の新店3店はサービス業、開店・閉店(10/29時点)",
     "link": "https://news.google.com/articles/CBMiaEFVX3lxTE9icEh0QUozMERoUGY5RUtCeGVxdHhtM3BTZ3NZZFc1Wi1FZHdzdHVhYlYyYy1OY3BfTEZFTlBCMUU5WEx4TDk2LXQtQU5vYkhZUVB2MjR2d0JTSGpYT2FkOWx4VjQtU0Y3?oc=5",
     "desc": "イオンモール千葉ニュータウンのトイザらスは8/31閉店｜この夏の新店3店はサービス業、開店・閉店(10/29時点)  ジモはる",
-    "pub_iso": "2026-11-25T17:00:00+09:00",
-    "pub_str": "2026年11月25日",
+    "pub_iso": "2026-10-31T16:00:00+09:00",
+    "pub_str": "2026年10月31日",
     "publisher": "ジモはる",
     "source": "google-news-inzai-newshop",
     "category": "イオンモール千葉ニュータウン",
@@ -7687,6 +7667,18 @@
     "source": "goguynet-kamagaya-shiroi-inzai",
     "category": "鎌ヶ谷・白井",
     "collected_at": "2026-12-12T23:35:29.625039+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "マンションのベランダから見た巨大データセンターの建設現場＝11月、千葉県印西市 - 駅前住宅地に巨大データセンター 千葉・印西、行政「注視」 事務所扱いも、不満各地で - 写真・画像(5/6)",
+    "link": "https://news.google.com/articles/CBMiV0FVX3lxTE5TaUVDckkwcmZ3MjhjWWphRllNenA2R0hjbFl2YklpaDJpVDlRTWNBNWNUZWZPSDRySHk4dUJFWmlXTzlRbndOcnpBVVdZNDI2MVR3eEdpNA?oc=5",
+    "desc": "マンションのベランダから見た巨大データセンターの建設現場＝11月、千葉県印西市 - 駅前住宅地に巨大データセンター 千葉・印西、行政「注視」 事務所扱いも、不満各地で - 写真・画像(5/6)  西日本新聞me",
+    "pub_iso": "2026-12-12T12:11:45+09:00",
+    "pub_str": "2026年12月12日",
+    "publisher": "西日本新聞me",
+    "source": "google-news-inzai-shi",
+    "category": "市政・行政",
+    "collected_at": "2026-12-13T12:29:02.654999+09:00",
     "retention_type": "regular"
   }
 ]
