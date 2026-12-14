@@ -10659,5 +10659,15 @@
     "link": "https://news.google.com/articles/CBMiV0FVX3lxTE5TaUVDckkwcmZ3MjhjWWphRllNenA2R0hjbFl2YklpaDJpVDlRTWNBNWNUZWZPSDRySHk4dUJFWmlXTzlRbndOcnpBVVdZNDI2MVR3eEdpNA?oc=5",
     "similar_to": "駅前住宅地に巨大DC 千葉・印西、行政「注視」 事務所扱いも、不満各地で：ニュース",
     "ai_reason": "同一共同配信記事の写真ページ（手動除去）"
+  },
+  {
+    "run_ts": "20261214-0923",
+    "date": "2026-12-14",
+    "ai_decision": "keep",
+    "similarity": 0.79,
+    "title": "令和9年度 イングリッシュアカデミージャンプ(印西市中学生海外派遣研修) 参加者募集",
+    "link": "https://www.city.inzai.lg.jp/0000023008.html",
+    "similar_to": "令和8年度イングリッシュアカデミージャンプ(印西市中学生海外派遣研修) 及び報告会　報告動画公開",
+    "ai_reason": "令和8年度の報告動画公開とは別の、令和9年度参加者募集"
   }
 ]

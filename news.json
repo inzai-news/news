@@ -689,16 +689,6 @@
     "retention_type": "store_event"
   },
   {
-    "title": "【印西市】「せんば食堂 千葉ニュータウン店」で千葉県の三大ラーメンのひとつ竹岡式ラーメンの提供が始まりました！",
-    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/09/13/sembashkudotakeokashikiramen2026/",
-    "pub_str": "2026年9月13日",
-    "publisher": "号外NET",
-    "source": "goguynet-kamagaya-shiroi-inzai",
-    "category": "話題・その他",
-    "collected_at": "2026-09-13T16:17:31.100237+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "令和8年度第1回印西市総合計画審議会（令和8年7月28日開催）会議開催結果",
     "link": "https://www.city.inzai.lg.jp/0000022470.html",
     "desc": "",
@@ -5777,8 +5767,8 @@
     "title": "イオンモール千葉ニュータウンの営業時間・フロア｜専門店は10〜21時・レストランとイオンは22時・年中無休",
     "link": "https://news.google.com/articles/CBMiZ0FVX3lxTE1vaF9hSWRqYWdkVEJFVWdGZnJIWWoxZmk4UVF1d3Y4WlVZVFY1dlhYSkh2RU9uVzVsR2E2QkRRSTZQVk51RkZGOUZVa3k4TEZLUDZrVkxOWlBVWHRRZFp6bXZDTkx2SmM?oc=5",
     "desc": "イオンモール千葉ニュータウンの営業時間・フロア｜専門店は10〜21時・レストランとイオンは22時・年中無休  ジモはる",
-    "pub_iso": "2026-11-15T17:00:00+09:00",
-    "pub_str": "2026年11月15日",
+    "pub_iso": "2026-11-27T17:00:00+09:00",
+    "pub_str": "2026年11月27日",
     "publisher": "ジモはる",
     "source": "google-news-inzai-gourmet",
     "category": "イオンモール千葉ニュータウン",
@@ -7427,7 +7417,7 @@
     "pub_iso": "2026-12-09T06:10:28+09:00",
     "pub_str": "2026年12月9日",
     "publisher": "現代ビジネス",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "開発・暮らし",
     "collected_at": "2026-12-09T09:21:38.318256+09:00",
     "retention_type": "regular"
@@ -7679,5 +7669,59 @@
     "category": "開店・閉店",
     "collected_at": "2026-12-13T18:37:24.040918+09:00",
     "retention_type": "store_event"
+  },
+  {
+    "title": "受験生応援企画！平日限定 イオンホール自習室開放",
+    "link": "https://chibanewtown.aeonmall.jp/event/b656a856-9f5b-4256-aba9-80bb751ad729",
+    "pub_str": "2026年12月14日",
+    "publisher": "イオンモール千葉ニュータウン",
+    "source": "aeonmall-chibanewtown-event",
+    "category": "イオンモール千葉ニュータウン",
+    "collected_at": "2026-12-14T09:23:05.937699+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "【印西市】「第8回 わんダーランド いんざいDog Marche」が12月19日（土）木下駅前にぎわい広場で開催！ 犬を飼っていなくても家族で楽しめるイベント！",
+    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/12/14/wanderlandinzaidogmarche2026dec/",
+    "pub_str": "2026年12月14日",
+    "publisher": "号外NET",
+    "source": "goguynet-kamagaya-shiroi-inzai",
+    "category": "イベント・文化",
+    "collected_at": "2026-12-14T09:23:05.937699+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "津軽三味線×ボイスパーカッション　共鳴ーTOMONARIー（3月20日(土)）",
+    "link": "https://inzainet.com/event/culturehall-261211/",
+    "pub_str": "2026年12月14日",
+    "publisher": "いんざいネット.com",
+    "source": "inzainet-event",
+    "category": "イベント・文化",
+    "collected_at": "2026-12-14T09:23:05.937699+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "「印西市一日赤十字・避難所体験」を開催します",
+    "link": "https://www.city.inzai.lg.jp/0000022989.html",
+    "desc": "",
+    "pub_iso": "2026-12-14T09:00:00+09:00",
+    "pub_str": "2026年12月14日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-14T09:23:05.937699+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "令和9年度 イングリッシュアカデミージャンプ(印西市中学生海外派遣研修) 参加者募集",
+    "link": "https://www.city.inzai.lg.jp/0000023008.html",
+    "desc": "",
+    "pub_iso": "2026-12-14T00:00:00+09:00",
+    "pub_str": "2026年12月14日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-14T09:23:05.937699+09:00",
+    "retention_type": "regular"
   }
 ]
