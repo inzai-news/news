@@ -7723,5 +7723,39 @@
     "category": "市政・行政",
     "collected_at": "2026-12-14T09:23:05.937699+09:00",
     "retention_type": "regular"
+  },
+  {
+    "title": "イオンモールでスタンプ巡りをしよう！",
+    "link": "https://chibanewtown.aeonmall.jp/event/69a73b61-00ab-4039-9dc7-4dbccf7ef206",
+    "pub_str": "2026年12月12日",
+    "publisher": "イオンモール千葉ニュータウン",
+    "source": "aeonmall-chibanewtown-event",
+    "category": "イオンモール千葉ニュータウン",
+    "collected_at": "2026-12-14T12:37:22.229715+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "【保育幼稚園課】令和9年度会計年度任用職員（保育ソーシャルワーカー）の募集について",
+    "link": "https://www.city.inzai.lg.jp/0000021677.html",
+    "desc": "",
+    "pub_iso": "2026-12-14T09:34:31+09:00",
+    "pub_str": "2026年12月14日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-14T12:37:22.229715+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "印西市立保育園・幼稚園におけるこども性暴力防止の取組について（保護者のみなさまへ）",
+    "link": "https://www.city.inzai.lg.jp/0000023012.html",
+    "desc": "",
+    "pub_iso": "2026-12-14T09:34:19+09:00",
+    "pub_str": "2026年12月14日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-14T12:37:22.229715+09:00",
+    "retention_type": "regular"
   }
 ]
