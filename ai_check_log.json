@@ -10709,5 +10709,15 @@
     "link": "https://news.google.com/articles/CBMiWEFVX3lxTE5kaWpnYlhjRzF3VXpSbWJJX1VpNjN6cC0tbTRoNnJ4U29fY3c0dGg1TGRLRGxxNDkweG45NllRVzF6eDB5U0FlVFUzanB4T1Z4TFJOWkllLXg?oc=5",
     "similar_to": "千葉・印西署から紛失した拳銃と実弾が自宅から見つかる 巡査部長を窃盗容疑で逮捕",
     "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
+  },
+  {
+    "run_ts": "20261215-0937",
+    "date": "2026-12-15",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "ふなっしー、印西市の新モール開店イベントに登場（11/7） #ふなっしー(全文表示)",
+    "link": "https://news.google.com/articles/CBMiWkFVX3lxTE9kS2thaU9Hci12NThPeXlzQkpGSllHRzNmSzljZ1M4X0FPTm5LaGgtU1NwczFFa0RiTFlpVGtkTGpOM0hxTlFzSzhmR1gxOGdDcVdHM3pETWc0UQ?oc=5",
+    "similar_to": "",
+    "ai_reason": "ルールベース: 掲載期限(3か月/6か月)を超えた記事のため対象外"
   }
 ]
