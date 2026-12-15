@@ -117,8 +117,8 @@
     "title": "印西市指定給水装置工事事業者一覧表",
     "link": "https://www.city.inzai.lg.jp/0000003022.html",
     "desc": "",
-    "pub_iso": "2026-11-12T16:39:10+09:00",
-    "pub_str": "2026年11月12日",
+    "pub_iso": "2026-12-15T14:35:57+09:00",
+    "pub_str": "2026年12月15日",
     "publisher": "印西市",
     "source": "inzai-city-official",
     "category": "市政・行政",
@@ -379,11 +379,11 @@
     "retention_type": "regular"
   },
   {
-    "title": "次回11月22日印西市協賛献血情報（年間予定・献血基準）",
+    "title": "次回1月25日印西市協賛献血情報",
     "link": "https://www.city.inzai.lg.jp/0000021592.html",
     "desc": "",
-    "pub_iso": "2026-11-20T15:37:24+09:00",
-    "pub_str": "2026年11月20日",
+    "pub_iso": "2026-12-15T15:30:28+09:00",
+    "pub_str": "2026年12月15日",
     "publisher": "印西市",
     "source": "inzai-city-official",
     "category": "市政・行政",
@@ -3498,11 +3498,11 @@
     "retention_type": "regular"
   },
   {
-    "title": "【追加販売】市制施行30周年記念「いんザイ君」ぬいぐるみを販売します",
+    "title": "【再販売】市制施行30周年記念「いんザイ君」ぬいぐるみを販売します",
     "link": "https://www.city.inzai.lg.jp/0000021504.html",
     "desc": "",
-    "pub_iso": "2026-10-20T00:00:00+09:00",
-    "pub_str": "2026年10月20日",
+    "pub_iso": "2026-12-15T18:00:02+09:00",
+    "pub_str": "2026年12月15日",
     "publisher": "印西市",
     "source": "inzai-city-official",
     "category": "市政・行政",
@@ -6613,7 +6613,7 @@
     "pub_iso": "2026-11-28T17:00:00+09:00",
     "pub_str": "2026年11月28日",
     "publisher": "千葉テレビ放送株式会社",
-    "source": "google-news-inzai-chiba",
+    "source": "google-news-inzai-shi",
     "category": "開発・暮らし",
     "collected_at": "2026-11-28T16:56:39.852386+09:00",
     "retention_type": "regular"
@@ -7282,7 +7282,7 @@
     "pub_iso": "2026-12-09T06:10:28+09:00",
     "pub_str": "2026年12月9日",
     "publisher": "現代ビジネス",
-    "source": "google-news-inzai-chiba",
+    "source": "google-news-inzai-shi",
     "category": "開発・暮らし",
     "collected_at": "2026-12-09T09:21:38.318256+09:00",
     "retention_type": "regular"
@@ -7679,6 +7679,38 @@
     "source": "inzai-city-official",
     "category": "市政・行政",
     "collected_at": "2026-12-15T12:13:24.674973+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "【ダイソー】クリスマスキャンペーン！だいぞうトートバッグをプレゼント",
+    "link": "https://www.makinohara-more.com/event-topics/daiso2612/",
+    "pub_str": "2026年12月8日",
+    "publisher": "牧の原モア",
+    "source": "makinohara-more",
+    "category": "牧の原モア",
+    "collected_at": "2026-12-15T22:30:46.016201+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "ほかほかモール2026-2027",
+    "link": "https://chibanewtown.aeonmall.jp/event/d3583400-bfff-47b2-ab8a-7fae74cf884b",
+    "pub_str": "2026年12月15日",
+    "publisher": "イオンモール千葉ニュータウン",
+    "source": "aeonmall-chibanewtown-event",
+    "category": "イオンモール千葉ニュータウン",
+    "collected_at": "2026-12-15T22:30:46.016201+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "印西▷ついにオープン！結縁寺近く、高台にあるカフェ【Café en. カフェエン】",
+    "link": "https://chiba-lunch.com/inzai-cafe-en/?utm_source=rss&utm_medium=rss&utm_campaign=inzai-cafe-en",
+    "desc": "2026.12 再訪しました。（記事は2026.4のものがベースです） 印西市にある結縁時近くの高台にあるカフェ「Café en.」さん。コーヒーとシュークリームの日に伺ったところ、午前中に完売していたため玉子焼きサンド […]\nThe post 印西▷ついにオープン！結縁寺近く、高台にあるカフェ【Café en. カフェエン】 first appeared on ちばもぐ.",
+    "pub_iso": "2026-12-14T19:48:01+09:00",
+    "pub_str": "2026年12月14日",
+    "publisher": "ちばもぐ",
+    "source": "chibamogu-inzai",
+    "category": "話題・その他",
+    "collected_at": "2026-12-15T22:30:46.016201+09:00",
     "retention_type": "regular"
   }
 ]
