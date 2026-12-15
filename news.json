@@ -7282,7 +7282,7 @@
     "pub_iso": "2026-12-09T06:10:28+09:00",
     "pub_str": "2026年12月9日",
     "publisher": "現代ビジネス",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "開発・暮らし",
     "collected_at": "2026-12-09T09:21:38.318256+09:00",
     "retention_type": "regular"
@@ -7667,6 +7667,18 @@
     "source": "google-news-inzai-gourmet",
     "category": "イベント・文化",
     "collected_at": "2026-12-15T00:37:24.084147+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "こども家庭センター（子ども家庭課）予約システムの不具合について",
+    "link": "https://www.city.inzai.lg.jp/0000023077.html",
+    "desc": "",
+    "pub_iso": "2026-12-15T11:04:20+09:00",
+    "pub_str": "2026年12月15日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-15T12:13:24.674973+09:00",
     "retention_type": "regular"
   }
 ]
