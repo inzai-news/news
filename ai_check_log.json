@@ -10739,5 +10739,25 @@
     "link": "https://www.city.inzai.lg.jp/0000021816.html",
     "similar_to": "制限付き一般競争入札（事後審査型）の公告（令和8年11月20日公告）",
     "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
+  },
+  {
+    "run_ts": "20261216-1207",
+    "date": "2026-12-16",
+    "ai_decision": "keep",
+    "similarity": 0.77,
+    "title": "【1/11（月・祝）】モアマルシェ開催！",
+    "link": "https://www.makinohara-more.com/event-topics/0111moremarche/",
+    "similar_to": "【12/20(日)】モアマルシェ開催！",
+    "ai_reason": "12/20とは別開催（1/11）の告知"
+  },
+  {
+    "run_ts": "20261216-1207",
+    "date": "2026-12-16",
+    "ai_decision": "exclude",
+    "similarity": 0.72,
+    "title": "【2026年12月17日 開店】銀座惣菜店 2026年12月17日（木）NEW OPEN！",
+    "link": "https://chibanewtown.aeonmall.jp/news/renewal/d5185c70-92d2-4087-ae40-3681fcae21e2",
+    "similar_to": "【2026年11月20日 開店】coca 2026年11月20日（金）NEW OPEN！",
+    "ai_reason": "掲載済みの開店記事（ジモはる・銀座の惣菜店 12/17開店）と同じ店の同じ開店"
   }
 ]

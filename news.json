@@ -584,8 +584,8 @@
     "title": "【売買】1710億円で印西のデータセンター2棟を取得、ケッペルと傘下REIT",
     "link": "https://news.google.com/articles/CBMiYkFVX3lxTE1FaXVJQnNMM2M4a1doZnlCeVd5QWJhSUViWGYxMnB4bERhY2VLWVlvYldZSjdYcVlYb2FuUmo0TjJvVFpZMmhSSWpRT2NSdnRuWm9XUzlfUWZxWFNhcURSZVpn?oc=5",
     "desc": "【売買】1710億円で印西のデータセンター2棟を取得、ケッペルと傘下REIT  日経不動産マーケット情報",
-    "pub_iso": "2026-11-17T05:58:02+09:00",
-    "pub_str": "2026年11月17日",
+    "pub_iso": "2026-12-15T08:25:48+09:00",
+    "pub_str": "2026年12月15日",
     "publisher": "日経不動産マーケット情報",
     "source": "google-news-inzai-shi",
     "category": "開発・暮らし",
@@ -4094,7 +4094,7 @@
     "pub_iso": "2026-10-27T16:00:00+09:00",
     "pub_str": "2026年10月27日",
     "publisher": "日本経済新聞",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "開発・暮らし",
     "collected_at": "2026-10-27T18:27:01.916456+09:00",
     "retention_type": "regular"
@@ -5180,8 +5180,8 @@
     "title": "滝野小学校アフタースクール保護者説明会を開催しました。",
     "link": "https://www.city.inzai.lg.jp/0000022753.html",
     "desc": "",
-    "pub_iso": "2026-12-07T16:35:32+09:00",
-    "pub_str": "2026年12月7日",
+    "pub_iso": "2026-12-16T09:11:59+09:00",
+    "pub_str": "2026年12月16日",
     "publisher": "印西市",
     "source": "inzai-city-official",
     "category": "市政・行政",
@@ -6493,7 +6493,7 @@
     "pub_iso": "2026-11-28T17:00:00+09:00",
     "pub_str": "2026年11月28日",
     "publisher": "千葉テレビ放送株式会社",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "開発・暮らし",
     "collected_at": "2026-11-28T16:56:39.852386+09:00",
     "retention_type": "regular"
@@ -7623,6 +7623,40 @@
     "source": "inzai-city-official",
     "category": "市政・行政",
     "collected_at": "2026-12-16T09:30:21.222942+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "【1/11（月・祝）】モアマルシェ開催！",
+    "link": "https://www.makinohara-more.com/event-topics/0111moremarche/",
+    "pub_str": "2026年12月16日",
+    "publisher": "牧の原モア",
+    "source": "makinohara-more",
+    "category": "牧の原モア",
+    "collected_at": "2026-12-16T12:06:53.897311+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "菊陽町の農地取引中央値は約1,760万円、印西市は約23万円",
+    "link": "https://news.google.com/articles/CBMiR0FVX3lxTFBtZjFfN0haZEx3SF9FVkVhVHNPc0UzQzAxUHJFcXBwUWs1MDNHSWFuV0V2d1ZUMzVNVEN3a3FrUUtiemZTY3Rz?oc=5",
+    "desc": "菊陽町の農地取引中央値は約1,760万円、印西市は約23万円  Dellows News",
+    "pub_iso": "2026-12-16T09:50:01+09:00",
+    "pub_str": "2026年12月16日",
+    "publisher": "Dellows News",
+    "source": "google-news-inzai-shi",
+    "category": "開発・暮らし",
+    "collected_at": "2026-12-16T12:06:53.897311+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "印旛沼の被災農家をカレーで応援 [千葉県]",
+    "link": "https://news.google.com/articles/CBMiZ0FVX3lxTE5peFdzNHZZZGNlMkNVMkw1ZkxpbGtuX05CNUl5QTduUm5RcklQT0tMdi1yLTdpV0NRMGY1ZDYyV19SZ1JGcVZsbU1wU01PcGp1VHpJMXZrTmNhQzBINzM2WVdYTTJmdDQ?oc=5",
+    "desc": "印旛沼の被災農家をカレーで応援 [千葉県]  朝日新聞",
+    "pub_iso": "2026-12-06T17:00:00+09:00",
+    "pub_str": "2026年12月6日",
+    "publisher": "朝日新聞",
+    "source": "google-news-inzai-shi",
+    "category": "話題・その他",
+    "collected_at": "2026-12-16T12:06:53.897311+09:00",
     "retention_type": "regular"
   }
 ]
