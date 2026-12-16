@@ -10719,5 +10719,25 @@
     "link": "https://news.google.com/articles/CBMiWkFVX3lxTE9kS2thaU9Hci12NThPeXlzQkpGSllHRzNmSzljZ1M4X0FPTm5LaGgtU1NwczFFa0RiTFlpVGtkTGpOM0hxTlFzSzhmR1gxOGdDcVdHM3pETWc0UQ?oc=5",
     "similar_to": "",
     "ai_reason": "ルールベース: 掲載期限(3か月/6か月)を超えた記事のため対象外"
+  },
+  {
+    "run_ts": "20261216-0930",
+    "date": "2026-12-16",
+    "ai_decision": "auto_exclude",
+    "similarity": 0.8,
+    "title": "GU新年祭",
+    "link": "https://chibanewtown.aeonmall.jp/event/18481432-4e6d-4039-9f9e-4a3cc75197b1",
+    "similar_to": "GU年末祭",
+    "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
+  },
+  {
+    "run_ts": "20261216-0930",
+    "date": "2026-12-16",
+    "ai_decision": "auto_exclude",
+    "similarity": 0.93,
+    "title": "制限付き一般競争入札（事後審査型）の公告（令和8年5月29日公告）",
+    "link": "https://www.city.inzai.lg.jp/0000021816.html",
+    "similar_to": "制限付き一般競争入札（事後審査型）の公告（令和8年11月20日公告）",
+    "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
   }
 ]
