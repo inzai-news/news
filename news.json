@@ -29,17 +29,6 @@
     "retention_type": "regular"
   },
   {
-    "title": "指定ごみ袋の臨時措置は9月30日で終了",
-    "link": "https://www.city.inzai.lg.jp/0000021876.html",
-    "desc": "",
-    "pub_iso": "2026-09-16T09:00:00+09:00",
-    "pub_str": "2026年9月16日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "retention_type": "regular"
-  },
-  {
     "title": "【開催中止】市制施行30周年記念　令和8年度印西市総合防災訓練のお知らせ",
     "link": "https://www.city.inzai.lg.jp/bousaiportal/0000022090.html",
     "desc": "",
@@ -522,18 +511,6 @@
     "retention_type": "store_event"
   },
   {
-    "title": "【概要版】令和9年4月保育園入園申込み",
-    "link": "https://www.city.inzai.lg.jp/kosodatenavi/0000022449.html",
-    "desc": "",
-    "pub_iso": "2026-09-16T09:52:06+09:00",
-    "pub_str": "2026年9月16日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-04T18:10:45.272279+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "印西シティリレーマラソン参加者募集",
     "link": "https://www.city.inzai.lg.jp/0000020493.html",
     "desc": "",
@@ -655,28 +632,6 @@
     "source": "inzai-city-official",
     "category": "市政・行政",
     "collected_at": "2026-09-14T12:37:41.316457+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "【印西市】「あ～い、とぅいまてぇ～ん!」でおなじみのですよ。さんも登場！ イオンモール千葉ニュータウンで9月20日（日）お笑いライブ開催！",
-    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/09/16/aeonchibantowarailive2026sep/",
-    "pub_str": "2026年9月16日",
-    "publisher": "号外NET",
-    "source": "goguynet-kamagaya-shiroi-inzai",
-    "category": "イオンモール千葉ニュータウン",
-    "collected_at": "2026-09-16T12:20:57.967708+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "平和学習報告会を開催します（10月4日11時30分　コスモスパレット）",
-    "link": "https://www.city.inzai.lg.jp/0000022467.html",
-    "desc": "",
-    "pub_iso": "2026-09-16T17:51:15+09:00",
-    "pub_str": "2026年9月16日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-16T18:15:01.240359+09:00",
     "retention_type": "regular"
   },
   {
@@ -4094,7 +4049,7 @@
     "pub_iso": "2026-10-27T16:00:00+09:00",
     "pub_str": "2026年10月27日",
     "publisher": "日本経済新聞",
-    "source": "google-news-inzai-chiba",
+    "source": "google-news-inzai-shi",
     "category": "開発・暮らし",
     "collected_at": "2026-10-27T18:27:01.916456+09:00",
     "retention_type": "regular"
@@ -4733,17 +4688,6 @@
     "source": "google-news-inzai-shi",
     "category": "イベント・文化",
     "collected_at": "2026-11-04T20:17:25.648126+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "桐下駄市（2026年12月05日(土)～2026年12月13日(日)）",
-    "link": "https://event.joyfulhonda.com/single-exp.php?id=34394&store=chibant",
-    "pub_str": "2026年11月5日",
-    "event_end_date": "2026-12-13",
-    "publisher": "ジョイフル本田",
-    "source": "joyfulhonda-chibant",
-    "category": "ジョイフル本田千葉ニュータウン店",
-    "collected_at": "2026-11-05T00:37:24.955764+09:00",
     "retention_type": "regular"
   },
   {
@@ -5474,17 +5418,6 @@
     "collected_at": "2026-11-13T22:25:24.560883+09:00",
     "retention_type": "store_event",
     "announce_str": "2026年11月13日"
-  },
-  {
-    "title": "ケルヒャー製品体験会（2026年12月12日(土)～2026年12月13日(日)）",
-    "link": "https://event.joyfulhonda.com/single-exp.php?id=46752&store=chibant",
-    "pub_str": "2026年11月13日",
-    "event_end_date": "2026-12-13",
-    "publisher": "ジョイフル本田",
-    "source": "joyfulhonda-chibant",
-    "category": "ジョイフル本田千葉ニュータウン店",
-    "collected_at": "2026-11-13T22:25:24.560883+09:00",
-    "retention_type": "regular"
   },
   {
     "title": "成田・印西・白井のイルミネーション2026-27｜イルミライ★INZAIは11/14〜1/3、日航成田12/4〜2/28",
@@ -7553,8 +7486,8 @@
     "title": "こども家庭センター（子ども家庭課）予約システムの不具合について",
     "link": "https://www.city.inzai.lg.jp/0000023077.html",
     "desc": "",
-    "pub_iso": "2026-12-15T11:04:20+09:00",
-    "pub_str": "2026年12月15日",
+    "pub_iso": "2026-12-16T15:26:24+09:00",
+    "pub_str": "2026年12月16日",
     "publisher": "印西市",
     "source": "inzai-city-official",
     "category": "市政・行政",
@@ -7680,6 +7613,108 @@
     "source": "inzai-city-official",
     "category": "市政・行政",
     "collected_at": "2026-12-16T14:36:28.325108+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "【12/12（土）】プログラミング体験会を開催しました！",
+    "link": "https://www.makinohara-more.com/event-topics/%e3%80%9012-12%ef%bc%88%e5%9c%9f%ef%bc%89%e3%80%91%e3%83%97%e3%83%ad%e3%82%b0%e3%83%a9%e3%83%9f%e3%83%b3%e3%82%b0%e4%bd%93%e9%a8%93%e4%bc%9a%e3%82%92%e9%96%8b%e5%82%ac%e3%81%97%e3%81%be%e3%81%97/",
+    "pub_str": "2026年12月16日",
+    "publisher": "牧の原モア",
+    "source": "makinohara-more",
+    "category": "牧の原モア",
+    "collected_at": "2026-12-17T01:38:00.811430+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "宗 佳奈子先生によるポーセラーツワークショップ【マグカップ・8角タンブラー】（2027年01月09日(土)）",
+    "link": "https://event.joyfulhonda.com/single-exp.php?id=47695&store=chibant",
+    "pub_str": "2026年12月17日",
+    "event_end_date": "2027-01-09",
+    "publisher": "ジョイフル本田",
+    "source": "joyfulhonda-chibant",
+    "category": "ジョイフル本田千葉ニュータウン店",
+    "collected_at": "2026-12-17T01:38:00.811430+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "リボン刺繍で作るピルケース（2027年01月09日(土)）",
+    "link": "https://event.joyfulhonda.com/single-exp.php?id=47692&store=chibant",
+    "pub_str": "2026年12月17日",
+    "event_end_date": "2027-01-09",
+    "publisher": "ジョイフル本田",
+    "source": "joyfulhonda-chibant",
+    "category": "ジョイフル本田千葉ニュータウン店",
+    "collected_at": "2026-12-17T01:38:00.811430+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "クロスステッチを楽しもう！（2027年01月16日(土)）",
+    "link": "https://event.joyfulhonda.com/single-exp.php?id=47699&store=chibant",
+    "pub_str": "2026年12月17日",
+    "event_end_date": "2027-01-16",
+    "publisher": "ジョイフル本田",
+    "source": "joyfulhonda-chibant",
+    "category": "ジョイフル本田千葉ニュータウン店",
+    "collected_at": "2026-12-17T01:38:00.811430+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "モルタルアート作り実験会　　　　　　　　　（デモンストレーションです。）（2027年01月16日(土)）",
+    "link": "https://event.joyfulhonda.com/single-exp.php?id=47656&store=chibant",
+    "pub_str": "2026年12月17日",
+    "event_end_date": "2027-01-16",
+    "publisher": "ジョイフル本田",
+    "source": "joyfulhonda-chibant",
+    "category": "ジョイフル本田千葉ニュータウン店",
+    "collected_at": "2026-12-17T01:38:00.811430+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "「第6回印西まちなか音楽祭」出店者募集",
+    "link": "https://www.city.inzai.lg.jp/0000022996.html",
+    "desc": "",
+    "pub_iso": "2026-12-17T00:00:00+09:00",
+    "pub_str": "2026年12月17日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-17T01:38:00.811430+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "令和8年度第1回印西市防災会議",
+    "link": "https://www.city.inzai.lg.jp/0000023057.html",
+    "desc": "",
+    "pub_iso": "2026-12-16T16:03:40+09:00",
+    "pub_str": "2026年12月16日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-17T01:38:00.811430+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "「マイナンバーカード取扱窓口の移転に関するお知らせ」の送付対象者について（お詫び）",
+    "link": "https://www.city.inzai.lg.jp/0000023094.html",
+    "desc": "",
+    "pub_iso": "2026-12-16T14:50:04+09:00",
+    "pub_str": "2026年12月16日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-17T01:38:00.811430+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "千葉県税の納付窓口の終了",
+    "link": "https://www.city.inzai.lg.jp/0000023095.html",
+    "desc": "千葉県税の納付窓口に関するご案内ページです。",
+    "pub_iso": "2026-12-16T14:30:34+09:00",
+    "pub_str": "2026年12月16日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-17T01:38:00.811430+09:00",
     "retention_type": "regular"
   }
 ]

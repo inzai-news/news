@@ -10759,5 +10759,25 @@
     "link": "https://chibanewtown.aeonmall.jp/news/renewal/d5185c70-92d2-4087-ae40-3681fcae21e2",
     "similar_to": "【2026年11月20日 開店】coca 2026年11月20日（金）NEW OPEN！",
     "ai_reason": "掲載済みの開店記事（ジモはる・銀座の惣菜店 12/17開店）と同じ店の同じ開店"
+  },
+  {
+    "run_ts": "20261217-0138",
+    "date": "2026-12-17",
+    "ai_decision": "auto_exclude",
+    "similarity": null,
+    "title": "今年は、印旛郡印西町から印西市となって30周年の節目の年です。",
+    "link": "https://news.google.com/articles/CBMiX0FVX3lxTE96UXNISTRpTHFQQ0tjMVlBY1g4TGdhZDNMYXg0Slc0bV91dElUWVAzN0RrdnN2WENaUTNYNkJidzd1NnBpQ1N5Rm9uMkhhRlpNMEpmWkJQaC1JRWQ4ZWRF?oc=5",
+    "similar_to": "",
+    "ai_reason": "ルールベース: publisher(選挙ドットコム)が収集除外対象のため"
+  },
+  {
+    "run_ts": "2026-12-17T01:38:11.488947+09:00",
+    "date": "2026-12-17",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "イオンモール千葉ニュータウンに、炭火焼き鳥の銀座惣菜店がオープン！｜メニュー",
+    "link": "https://chiba-lunch.com/aeon-mall-chibanewtown-ginzasozaiten-yakitori/?utm_source=rss&utm_medium=rss&utm_campaign=aeon-mall-chibanewtown-ginzasozaiten-yakitori",
+    "similar_to": "【2026年12月17日 開店】銀座の惣菜店（炭火焼き鳥の持ち帰り専門店）イオンモール千葉ニュータウン",
+    "ai_reason": "掲載済みstore_eventと同じ店の同じ開店（手動除去）"
   }
 ]
