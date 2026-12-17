@@ -316,8 +316,8 @@
     "title": "定例会等日程のお知らせ",
     "link": "https://www.city.inzai.lg.jp/0000000049.html",
     "desc": "",
-    "pub_iso": "2026-11-20T14:00:00+09:00",
-    "pub_str": "2026年11月20日",
+    "pub_iso": "2026-12-17T18:00:00+09:00",
+    "pub_str": "2026年12月17日",
     "publisher": "印西市",
     "source": "inzai-city-official",
     "category": "市政・行政",
@@ -472,18 +472,6 @@
     "source": "inzai-city-official",
     "category": "市政・行政",
     "collected_at": "2026-09-01T09:37:22.590663+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "イマドキ孫育て講座「今の子育て事情を知り孫と一緒に楽しく過ごそう！」を開催いたします",
-    "link": "https://www.city.inzai.lg.jp/0000016827.html",
-    "desc": "",
-    "pub_iso": "2026-09-17T10:05:54+09:00",
-    "pub_str": "2026年9月17日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-01T12:37:26.056502+09:00",
     "retention_type": "regular"
   },
   {
@@ -646,42 +634,6 @@
     "retention_type": "store_event"
   },
   {
-    "title": "公用車の車検切れ運行について",
-    "link": "https://www.city.inzai.lg.jp/0000022566.html",
-    "desc": "",
-    "pub_iso": "2026-09-17T11:57:07+09:00",
-    "pub_str": "2026年9月17日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-17T12:37:30.672964+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "学童クラブ冬休みの短期入所について",
-    "link": "https://www.city.inzai.lg.jp/kosodatenavi/0000022239.html",
-    "desc": "",
-    "pub_iso": "2026-09-17T18:25:08+09:00",
-    "pub_str": "2026年9月17日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-18T08:43:46.872583+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "令和9年度学童クラブの入所受付について",
-    "link": "https://www.city.inzai.lg.jp/0000022240.html",
-    "desc": "",
-    "pub_iso": "2026-09-17T18:24:44+09:00",
-    "pub_str": "2026年9月17日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-18T08:43:46.872583+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "令和9年度学童クラブのご案内",
     "link": "https://www.city.inzai.lg.jp/kosodatenavi/0000022289.html",
     "desc": "令和9年度学童クラブの入所、利用等の案内です。",
@@ -739,18 +691,6 @@
     "source": "inzai-city-official",
     "category": "市政・行政",
     "collected_at": "2026-09-18T20:37:30.046246+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "印西▷並んでも食べたい！蕎麦の選べる、人気の蕎麦屋｜メニュー【ふくね】",
-    "link": "https://chiba-lunch.com/inzai-fukune-soba/?utm_source=rss&utm_medium=rss&utm_campaign=inzai-fukune-soba",
-    "desc": "平日でも並ぶと噂の、地元で人気のお蕎麦屋「ふくね」さんに伺いました。結論：すべてのクオリティが高くて、また行きたくなるお店でした。 ふくね ・太い「田舎」と、「細打ち」の２種類から蕎麦が選べる。・鴨せいろや、天ぷら蕎麦な […]\nThe post 印西▷並んでも食べたい！蕎麦の選べる、人気の蕎麦屋｜メニュー【ふくね】 first appeared on ちばもぐ.",
-    "pub_iso": "2026-09-17T14:21:52+09:00",
-    "pub_str": "2026年9月17日",
-    "publisher": "ちばもぐ",
-    "source": "chibamogu-inzai",
-    "category": "話題・その他",
-    "collected_at": "2026-09-18T22:37:31.499036+09:00",
     "retention_type": "regular"
   },
   {
@@ -3560,7 +3500,7 @@
     "pub_iso": "2026-10-21T16:00:00+09:00",
     "pub_str": "2026年10月21日",
     "publisher": "PR TIMES",
-    "source": "google-news-inzai-chiba",
+    "source": "google-news-inzai-shi",
     "category": "市政・行政",
     "collected_at": "2026-10-21T15:49:07.175021+09:00",
     "retention_type": "regular"
@@ -7092,7 +7032,7 @@
     "title": "千葉・印西の「巨大データセンター」はなぜ「特殊建築物」ではないのか…？千葉県建築指導課の「驚きの回答」",
     "link": "https://news.google.com/articles/CBMiT0FVX3lxTE9kUFZ1Z2dvRVpiZGVoM3EtV1g0d3RsTnR0a2cwQWtBbEZ3ZXZaYXVHSkMxWDI5OF8zNjVUXzVMM2RjSjJpU1AzcW1BaHhUUlk?oc=5",
     "desc": "千葉・印西の「巨大データセンター」はなぜ「特殊建築物」ではないのか…？千葉県建築指導課の「驚きの回答」  現代ビジネス",
-    "pub_iso": "2026-12-09T06:10:28+09:00",
+    "pub_iso": "2026-12-09T17:00:00+09:00",
     "pub_str": "2026年12月9日",
     "publisher": "現代ビジネス",
     "source": "google-news-inzai-chiba",
@@ -7697,7 +7637,7 @@
     "title": "「マイナンバーカード取扱窓口の移転に関するお知らせ」の送付対象者について（お詫び）",
     "link": "https://www.city.inzai.lg.jp/0000023094.html",
     "desc": "",
-    "pub_iso": "2026-12-16T14:50:04+09:00",
+    "pub_iso": "2026-12-16T00:00:01+09:00",
     "pub_str": "2026年12月16日",
     "publisher": "印西市",
     "source": "inzai-city-official",
@@ -7715,6 +7655,41 @@
     "source": "inzai-city-official",
     "category": "市政・行政",
     "collected_at": "2026-12-17T01:38:00.811430+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "トートバック絵付け体験（2027年01月04日(月)）",
+    "link": "https://event.joyfulhonda.com/single-exp.php?id=47706&store=chibant",
+    "pub_str": "2026年12月18日",
+    "event_end_date": "2027-01-04",
+    "publisher": "ジョイフル本田",
+    "source": "joyfulhonda-chibant",
+    "category": "ジョイフル本田千葉ニュータウン店",
+    "collected_at": "2026-12-18T08:47:25.251196+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "トップアスリートを間近で見学！順天堂大学で「練習見学会」を開催",
+    "link": "https://www.city.inzai.lg.jp/0000018824.html",
+    "desc": "",
+    "pub_iso": "2026-12-18T00:00:00+09:00",
+    "pub_str": "2026年12月18日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-18T08:47:25.251196+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "印西市公共下水道事水の官民連携等導入検討に係るマーケットサウンディング調査の実施について",
+    "link": "https://www.city.inzai.lg.jp/0000022883.html",
+    "desc": "",
+    "pub_iso": "2026-12-17T17:09:49+09:00",
+    "pub_str": "2026年12月17日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-18T08:47:25.251196+09:00",
     "retention_type": "regular"
   }
 ]

@@ -10789,5 +10789,15 @@
     "link": "https://news.google.com/articles/CBMiZkFVX3lxTE91aUkzUnZ5OGpmUkp0STN2MG8wZmFqeWZ5NlpFVlRsUzM3V1pwR01jVHU1UFVnOS1XN29fU2lXbk9JZElwd3R3U2ZLaFpiXzFtSTdleWR2T01aVkFTNjhBS0pJSXMtQQ?oc=5",
     "similar_to": "駅前住宅地に巨大DC 千葉・印西、行政「注視」 事務所扱いも、不満各地で：ニュース",
     "ai_reason": "掲載済みの中日BIZナビ記事と同じ配信記事の写真ページ"
+  },
+  {
+    "run_ts": "2026-12-18T08:47:35.799647+09:00",
+    "date": "2026-12-18",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "【印西市】12月20日（日）モアマルシェ開催！ 受け継がれるべく技と古きよき物が集まる「もずいち」やクリスマスパーティーも開催！",
+    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/12/17/moremarche2026dec/",
+    "similar_to": "牧の原モアのモアマルシェは12/20(日)10〜15時｜物集市に44店、中高生の吹奏楽とサンタDJ",
+    "ai_reason": "掲載済みのジモはる記事と同じ催し（手動除去）"
   }
 ]
