@@ -10779,5 +10779,15 @@
     "link": "https://chiba-lunch.com/aeon-mall-chibanewtown-ginzasozaiten-yakitori/?utm_source=rss&utm_medium=rss&utm_campaign=aeon-mall-chibanewtown-ginzasozaiten-yakitori",
     "similar_to": "【2026年12月17日 開店】銀座の惣菜店（炭火焼き鳥の持ち帰り専門店）イオンモール千葉ニュータウン",
     "ai_reason": "掲載済みstore_eventと同じ店の同じ開店（手動除去）"
+  },
+  {
+    "run_ts": "20261217-1105",
+    "date": "2026-12-17",
+    "ai_decision": "exclude",
+    "similarity": 0.79,
+    "title": "写真：駅前住宅地に巨大データセンター 千葉・印西、行政「注視」 事務所扱いも、不満各地で",
+    "link": "https://news.google.com/articles/CBMiZkFVX3lxTE91aUkzUnZ5OGpmUkp0STN2MG8wZmFqeWZ5NlpFVlRsUzM3V1pwR01jVHU1UFVnOS1XN29fU2lXbk9JZElwd3R3U2ZLaFpiXzFtSTdleWR2T01aVkFTNjhBS0pJSXMtQQ?oc=5",
+    "similar_to": "駅前住宅地に巨大DC 千葉・印西、行政「注視」 事務所扱いも、不満各地で：ニュース",
+    "ai_reason": "掲載済みの中日BIZナビ記事と同じ配信記事の写真ページ"
   }
 ]
