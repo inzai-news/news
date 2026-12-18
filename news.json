@@ -646,66 +646,6 @@
     "retention_type": "regular"
   },
   {
-    "title": "令和9年度　日本生命財団「児童・少年の健全育成助成」候補団体を募集します",
-    "link": "https://www.city.inzai.lg.jp/0000020579.html",
-    "desc": "",
-    "pub_iso": "2026-09-18T09:17:24+09:00",
-    "pub_str": "2026年9月18日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-18T09:32:34.570035+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "令和8年度第3回印西市総合教育会議開催のお知らせ",
-    "link": "https://www.city.inzai.lg.jp/0000022544.html",
-    "desc": "",
-    "pub_iso": "2026-09-18T13:38:09+09:00",
-    "pub_str": "2026年9月18日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-18T14:37:40.222072+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "【11月7日、14日、21日 土曜日開催】クライミング教室の開催について",
-    "link": "https://www.city.inzai.lg.jp/0000022498.html",
-    "desc": "",
-    "pub_iso": "2026-09-18T15:00:00+09:00",
-    "pub_str": "2026年9月18日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-18T18:37:57.278295+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "【ヒガンバナの開花情報】結縁寺",
-    "link": "https://www.city.inzai.lg.jp/0000007103.html",
-    "desc": "",
-    "pub_iso": "2026-09-18T19:14:26+09:00",
-    "pub_str": "2026年9月18日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-18T20:37:30.046246+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "令和8年度第2回印西市立図書館協議会会議開催のお知らせ（令和8年9月30日開催）",
-    "link": "https://www.city.inzai.lg.jp/0000022545.html",
-    "desc": "",
-    "pub_iso": "2026-09-18T20:50:50+09:00",
-    "pub_str": "2026年9月18日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-18T22:37:31.499036+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "親子で楽しむ木工教室　参加者募集中！",
     "link": "https://www.city.inzai.lg.jp/0000022424.html",
     "desc": "",
@@ -7748,6 +7688,16 @@
     "source": "google-news-inzai-oshirase",
     "category": "話題・その他",
     "collected_at": "2026-12-18T23:47:24.819726+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "【鎌ケ谷市】12月20日（日）「第25回 クリスマス in かまがや ～音と光とこどもたち～」が鎌ケ谷駅東口で開催されます！",
+    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/12/18/christmasinkamagaya2026/",
+    "pub_str": "2026年12月18日",
+    "publisher": "号外NET",
+    "source": "goguynet-kamagaya-shiroi-inzai",
+    "category": "鎌ヶ谷・白井",
+    "collected_at": "2026-12-19T00:38:03.172787+09:00",
     "retention_type": "regular"
   }
 ]
