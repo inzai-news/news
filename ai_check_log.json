@@ -10799,5 +10799,55 @@
     "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/12/17/moremarche2026dec/",
     "similar_to": "牧の原モアのモアマルシェは12/20(日)10〜15時｜物集市に44店、中高生の吹奏楽とサンタDJ",
     "ai_reason": "掲載済みのジモはる記事と同じ催し（手動除去）"
+  },
+  {
+    "run_ts": "20261218-2347",
+    "date": "2026-12-18",
+    "ai_decision": "auto_exclude",
+    "similarity": 0.95,
+    "title": "INBA9（成田市・佐倉市・四街道市・八街市・印西市・白井市・富里市・酒々井町・栄町）によるイベント",
+    "link": "https://news.google.com/articles/CBMihAFBVV95cUxOV0xEVFotaUM3eVRIa0VGZ3hhWGVmdnF5eDFnT3VobTNrdjd1SHdxcDBJTzdmZ1B5WUFsblh1OExPaFRub2V4MTZxUXlneGxreGU2VEJIajlzOHd0c010WFlWM2xRUm9CTnY4MU5tZHBFS1Etc1JLeDBHbEs0YlQ1WjJ1Yzg?oc=5",
+    "similar_to": "INBA9（成田市・佐倉市・四街道市・八街市・印西市・白井市・富里市・酒々井町・栄町）関連イベント",
+    "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
+  },
+  {
+    "run_ts": "20261218-2347",
+    "date": "2026-12-18",
+    "ai_decision": "auto_exclude",
+    "similarity": 0.92,
+    "title": "拳銃と銃弾盗んだ千葉・印西署の巡査部長を再逮捕 銃弾ケースには偽物の弾（チバテレ）",
+    "link": "https://news.google.com/articles/CBMif0FVX3lxTE5pZ3lKS0J0N1VhcDZoTDlEdmwtdUtQOWVXT1BVSUNnalotcHI5UVZzODl1NUVUbGZ0VGRyVXY1Wm04a3phSnN2UmRCVEhocDVkV2V0YnNza0JiWHgxd3VRRDdKbWVjbU1sVjdOR1dIM0hwZjB6dTRvRUxHdFFRNUU?oc=5",
+    "similar_to": "拳銃と銃弾盗んだ千葉・印西署の巡査部長を再逮捕　銃弾ケースには偽物の弾",
+    "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
+  },
+  {
+    "run_ts": "20261218-2347",
+    "date": "2026-12-18",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "印西▷並んでも食べたい！蕎麦の選べる、人気の蕎麦屋｜メニュー【ふくね】",
+    "link": "https://chiba-lunch.com/inzai-fukune-soba/?utm_source=rss&utm_medium=rss&utm_campaign=inzai-fukune-soba",
+    "similar_to": "",
+    "ai_reason": "ルールベース: 掲載期限(3か月/6か月)を超えた記事のため対象外"
+  },
+  {
+    "run_ts": "20261218-2347",
+    "date": "2026-12-18",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "【千葉県 印西市】市と市民が守り続けた水辺が世界の保全地区へ！「別所谷津公園と別所緑地」が環境省の自然共生サイトに認定",
+    "link": "https://news.google.com/articles/CBMia0FVX3lxTE84Si1xQ0dFRG5jdHlmYzNkOXBYWmRwVGRoTWZndm92eEVSRThZTURkSzlKbHhRYmg2aGtNLVE1ZkhqcVlTaGNiODRCcmwxTHpyUThFVkxNSEZvY1JDME0zeFpXU3RQWnFpTTZ3?oc=5",
+    "similar_to": null,
+    "ai_reason": "印西市役所が11/12に発表し掲載済みの自然共生サイト認定と同じ内容"
+  },
+  {
+    "run_ts": "20261218-2347",
+    "date": "2026-12-18",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "拳銃と銃弾盗んだ千葉・印西署の巡査部長を再逮捕　銃弾ケースには偽物の弾",
+    "link": "https://news.google.com/articles/CBMiggFBVV95cUxNclZqN0FTODBYWTdKQ2s1UENRTXB2MlV2X2RnQjM5azYtWHFrblZ6VzNrZHpKS2VpOWozbTB0REhzX1F6NFZJQ29UTHM3Z2RiTm82Z25YdzBGd0RfWXpKYkNTQUtoN0lDanZuT3NYLWdSZ3ZjZHFab0ZZRzdzX2J4akdB0gGHAUFVX3lxTE54ZHlNTmxBbVdBSU9rWVNvTDNHcHRVNkZzTU1BVm9BRnd0SXF2SnFQaU9sbmFBUjRSdWFfWUlkQ2ttbzkzM3BWaUpuV1Fhem4yYWFmVVhLRFRHQUg0UjRDYkFxM3ZBclJhUjVXRjBQcmVZZWdEeThtYmRoVnJqZTNtbmNVLUYyOA?oc=5",
+    "similar_to": null,
+    "ai_reason": "印西署拳銃事件の続報（再逮捕）。続報は採用しない前例どおり"
   }
 ]

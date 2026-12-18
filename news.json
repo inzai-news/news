@@ -3688,7 +3688,7 @@
     "pub_iso": "2026-10-23T16:00:00+09:00",
     "pub_str": "2026年10月23日",
     "publisher": "環境新聞オンライン",
-    "source": "google-news-inzai-chiba",
+    "source": "google-news-inzai-shi",
     "category": "市政・行政",
     "collected_at": "2026-10-23T23:09:40.862328+09:00",
     "retention_type": "regular"
@@ -7690,6 +7690,64 @@
     "source": "inzai-city-official",
     "category": "市政・行政",
     "collected_at": "2026-12-18T08:47:25.251196+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "2026年度イオンモール千葉ニュータウン　ふゆやすみのたのしみ絵画展",
+    "link": "https://chibanewtown.aeonmall.jp/event/80294d6d-85bd-4d3e-b4c7-3bf4e186aba8",
+    "pub_str": "2026年12月18日",
+    "publisher": "イオンモール千葉ニュータウン",
+    "source": "aeonmall-chibanewtown-event",
+    "category": "イオンモール千葉ニュータウン",
+    "collected_at": "2026-12-18T23:47:24.819726+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "市発注の下水道工事現場付近における交通死亡事故の発生について",
+    "link": "https://www.city.inzai.lg.jp/0000023106.html",
+    "desc": "",
+    "pub_iso": "2026-12-18T19:55:13+09:00",
+    "pub_str": "2026年12月18日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-18T23:47:24.819726+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "印西市議会議員一般選挙立候補予定者説明会を開催",
+    "link": "https://www.city.inzai.lg.jp/0000023096.html",
+    "desc": "",
+    "pub_iso": "2026-12-18T15:00:00+09:00",
+    "pub_str": "2026年12月18日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-18T23:47:24.819726+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "台風25号で堤防決壊の千葉・印旛沼 視察の農水副大臣が支援を約束 [千葉県]",
+    "link": "https://news.google.com/articles/CBMiZ0FVX3lxTE9xUm9OdlJPT3hzcnduWXd0X1pENExKTnVJQlhKbjFDOVJLamFrYS1IVjg3d0ZnZkVGYXE5aENkaDBYYnRqLVFKYUZnUjBhbW5HUVVGM3RETk1leFlNS3NXM0wwNTYtdnM?oc=5",
+    "desc": "台風25号で堤防決壊の千葉・印旛沼 視察の農水副大臣が支援を約束 [千葉県]  朝日新聞",
+    "pub_iso": "2026-10-16T16:00:00+09:00",
+    "pub_str": "2026年10月16日",
+    "publisher": "朝日新聞",
+    "source": "google-news-inzai-chiba",
+    "category": "開発・暮らし",
+    "collected_at": "2026-12-18T23:47:24.819726+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "ガリバー初売り2027！今年は12月26日から！ガリバー千葉ニュータウン店からのお知らせ G014041797579830398",
+    "link": "https://news.google.com/articles/CBMif0FVX3lxTFBmUWZ2S1VsUUQ5dGJQcW0zMnVyenlXZkV4ZDB2RGhEa3BmTWcydm1XT1NWZG5VVnRmTUFNcGtRSWtOZnZPS1NzaDBCVWd4MlFtd3Nmdl9tZHZzUXV0UzVaRzRReUR5cGVEc0ZfQllTNmwyN2NBaGFnSHNkcmxsYjQ?oc=5",
+    "desc": "ガリバー初売り2027！今年は12月26日から！ガリバー千葉ニュータウン店からのお知らせ G014041797579830398  中古車のガリバー",
+    "pub_iso": "2026-12-18T21:48:17+09:00",
+    "pub_str": "2026年12月18日",
+    "publisher": "中古車のガリバー",
+    "source": "google-news-inzai-oshirase",
+    "category": "話題・その他",
+    "collected_at": "2026-12-18T23:47:24.819726+09:00",
     "retention_type": "regular"
   }
 ]
