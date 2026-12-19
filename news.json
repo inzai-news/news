@@ -9,15 +9,6 @@
     "retention_type": "store_event"
   },
   {
-    "title": "【2026年6月19日 開店】クリエーヌ",
-    "link": "https://chibanewtown.aeonmall.jp/news/renewal/a5ce4320-fc90-4154-b369-1c22ac85127d",
-    "pub_str": "2026年6月19日",
-    "publisher": "イオンモール千葉ニュータウン",
-    "source": "aeonmall-chibanewtown-renewal",
-    "category": "イオンモール千葉ニュータウン",
-    "retention_type": "store_event"
-  },
-  {
     "title": "地域包括支援センター通信",
     "link": "https://www.city.inzai.lg.jp/0000020313.html",
     "desc": "市内の地域包括支援センターそれぞれで通信を発行しています。ぜひ、ご覧ください。",
@@ -643,50 +634,6 @@
     "source": "inzai-city-official",
     "category": "市政・行政",
     "collected_at": "2026-09-18T08:43:46.872583+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "親子で楽しむ木工教室　参加者募集中！",
-    "link": "https://www.city.inzai.lg.jp/0000022424.html",
-    "desc": "",
-    "pub_iso": "2026-09-19T00:00:00+09:00",
-    "pub_str": "2026年9月19日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-19T09:35:14.520366+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "【クーポン】印西▷9.26グランドオープンのアミューズメント施設【TAROKO バッティングセンター】",
-    "link": "https://chiba-lunch.com/inzai-taroko-batting-center/?utm_source=rss&utm_medium=rss&utm_campaign=inzai-taroko-batting-center",
-    "desc": "このページには、広告が含まれます 印西にプレオープン中の、TAROKO バッティングセンターさんにご招待いただき家族で遊んでみました。 TAROKO バッティングセンター ・1play(15球)150円のバッティングマシ […]\nThe post 【クーポン】印西▷9.26グランドオープンのアミューズメント施設【TAROKO バッティングセンター】 first appeared on ちばもぐ.",
-    "pub_iso": "2026-09-19T14:01:35+09:00",
-    "pub_str": "2026年9月19日",
-    "publisher": "ちばもぐ",
-    "source": "chibamogu-inzai",
-    "category": "話題・その他",
-    "collected_at": "2026-09-19T14:37:29.516380+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "【印西市】「牧の原モア 夏の終わりの盆踊り大会2026」は台風接近に伴い9月20日（日）は中止、19日（土）は16時からの前倒し開催に変更となりました",
-    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/09/19/makinoharamorebonodori2026henko/",
-    "pub_str": "2026年9月19日",
-    "publisher": "号外NET",
-    "source": "goguynet-kamagaya-shiroi-inzai",
-    "category": "イベント・文化",
-    "collected_at": "2026-09-19T14:37:29.516380+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "【印西市】9月26日（土）「第3回 東の原公園祭り2026」が開催されます！ パフォーマンスあり、縁日・キッチンカーは各20店舗大集合！",
-    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/09/19/higashinoharakoenmatsuri2026/",
-    "pub_str": "2026年9月19日",
-    "publisher": "号外NET",
-    "source": "goguynet-kamagaya-shiroi-inzai",
-    "category": "イベント・文化",
-    "collected_at": "2026-09-19T16:37:30.784102+09:00",
     "retention_type": "regular"
   },
   {
@@ -7708,6 +7655,18 @@
     "source": "goguynet-kamagaya-shiroi-inzai",
     "category": "イベント・文化",
     "collected_at": "2026-12-19T09:37:35.351856+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "印西市公民館運営審議会委員の公募について",
+    "link": "https://www.city.inzai.lg.jp/0000019147.html",
+    "desc": "印西市公民館運営審議会委員（任期：令和9年4月1日から令和11年3月31日まで）の公募内容",
+    "pub_iso": "2026-12-20T00:00:00+09:00",
+    "pub_str": "2026年12月20日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-20T00:37:27.139508+09:00",
     "retention_type": "regular"
   }
 ]
