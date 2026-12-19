@@ -10849,5 +10849,15 @@
     "link": "https://news.google.com/articles/CBMiggFBVV95cUxNclZqN0FTODBYWTdKQ2s1UENRTXB2MlV2X2RnQjM5azYtWHFrblZ6VzNrZHpKS2VpOWozbTB0REhzX1F6NFZJQ29UTHM3Z2RiTm82Z25YdzBGd0RfWXpKYkNTQUtoN0lDanZuT3NYLWdSZ3ZjZHFab0ZZRzdzX2J4akdB0gGHAUFVX3lxTE54ZHlNTmxBbVdBSU9rWVNvTDNHcHRVNkZzTU1BVm9BRnd0SXF2SnFQaU9sbmFBUjRSdWFfWUlkQ2ttbzkzM3BWaUpuV1Fhem4yYWFmVVhLRFRHQUg0UjRDYkFxM3ZBclJhUjVXRjBQcmVZZWdEeThtYmRoVnJqZTNtbmNVLUYyOA?oc=5",
     "similar_to": null,
     "ai_reason": "印西署拳銃事件の続報（再逮捕）。続報は採用しない前例どおり"
+  },
+  {
+    "run_ts": "20261219-1635",
+    "date": "2026-12-19",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "千葉：区画整理 印旛中央「需要見込める」 企業調査 印西市事業化に再挑戦へ：地域ニュース",
+    "link": "https://news.google.com/articles/CBMicEFVX3lxTE9RRWZCaW5ON0lMaHVKeHZ4bGVBMWd1U2pTcDdJUDNhV3ZYUzJBZDlWMXYtazlDRTRDc3VmMDBqTngyX0hac1J2RnJ6YnBaZWFWaVdvTXc2M2Mwc1ZESWhVTzlCbkphaGcybzJ4TFBHSUM?oc=5",
+    "similar_to": "",
+    "ai_reason": "ルールベース: 掲載期限(3か月/6か月)を超えた記事のため対象外"
   }
 ]
