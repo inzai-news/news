@@ -10859,5 +10859,15 @@
     "link": "https://news.google.com/articles/CBMicEFVX3lxTE9RRWZCaW5ON0lMaHVKeHZ4bGVBMWd1U2pTcDdJUDNhV3ZYUzJBZDlWMXYtazlDRTRDc3VmMDBqTngyX0hac1J2RnJ6YnBaZWFWaVdvTXc2M2Mwc1ZESWhVTzlCbkphaGcybzJ4TFBHSUM?oc=5",
     "similar_to": "",
     "ai_reason": "ルールベース: 掲載期限(3か月/6か月)を超えた記事のため対象外"
+  },
+  {
+    "run_ts": "2026-12-19T20:29:33.466871+09:00",
+    "date": "2026-12-19",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "交通誘導員の男性、バックしてきたトラックにはねられ死亡 印西の交差点（千葉日報オンライン）",
+    "link": "https://news.google.com/articles/CBMif0FVX3lxTE9DYWRILW9uVWs5elFwc3hjbmxMUDdXTDhkeDJkUnFyUTBuTTlxdjgyZ05uZnZ5c3RRVE01VThMaFNZcy1xWTRrdE4zdXhuYldPeGIxWmhjR2R0YjEydFF2VmVHYmJvMlA3QUdpTGhVVFVqaS1odUJZTWM2a3BVTTg?oc=5",
+    "similar_to": "市発注の下水道工事現場付近における交通死亡事故の発生について",
+    "ai_reason": "掲載済みの印西市発表と同じ事故（手動除去）"
   }
 ]
