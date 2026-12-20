@@ -10869,5 +10869,25 @@
     "link": "https://news.google.com/articles/CBMif0FVX3lxTE9DYWRILW9uVWs5elFwc3hjbmxMUDdXTDhkeDJkUnFyUTBuTTlxdjgyZ05uZnZ5c3RRVE01VThMaFNZcy1xWTRrdE4zdXhuYldPeGIxWmhjR2R0YjEydFF2VmVHYmJvMlA3QUdpTGhVVFVqaS1odUJZTWM2a3BVTTg?oc=5",
     "similar_to": "市発注の下水道工事現場付近における交通死亡事故の発生について",
     "ai_reason": "掲載済みの印西市発表と同じ事故（手動除去）"
+  },
+  {
+    "run_ts": "20261220-1237",
+    "date": "2026-12-20",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "印西市：北総花の丘公園Aゾーン「BBQ DAYS」 ★ 7月はBBQ場で「暑気払い」を！ 涼なキャンペーンを開催！《７月末まで》",
+    "link": "https://news.google.com/articles/CBMia0FVX3lxTE9Ja3VFS18wbVhuaXNOWHZmNWN0WlNiYl9xYU1lbmVzZnpKTnJnX0dOY2RqaWlaS3owTlhvLXZNU2Q5NjhvV2RhdnFQS0xKZm1EY0ltZVc2QXpiM3h0S2ljX3pMZmlJTm5QMGs4?oc=5",
+    "similar_to": "",
+    "ai_reason": "ルールベース: 掲載期限(3か月/6か月)を超えた記事のため対象外"
+  },
+  {
+    "run_ts": "20261220-1237",
+    "date": "2026-12-20",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "【クーポン】印西▷9.26グランドオープンのアミューズメント施設【TAROKO バッティングセンター】",
+    "link": "https://chiba-lunch.com/inzai-taroko-batting-center/?utm_source=rss&utm_medium=rss&utm_campaign=inzai-taroko-batting-center",
+    "similar_to": "",
+    "ai_reason": "ルールベース: 掲載期限(3か月/6か月)を超えた記事のため対象外"
   }
 ]
