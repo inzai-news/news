@@ -7656,5 +7656,16 @@
     "category": "イベント・文化",
     "collected_at": "2026-12-21T00:37:24.633954+09:00",
     "retention_type": "regular"
+  },
+  {
+    "title": "【2027年1月9日 開店】鮪ときどき米",
+    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/12/21/magurotokidokikomeopen/",
+    "pub_str": "2027年1月9日",
+    "publisher": "号外NET",
+    "source": "goguynet-kamagaya-shiroi-inzai",
+    "category": "開店・閉店",
+    "collected_at": "2026-12-21T08:32:54.357437+09:00",
+    "retention_type": "store_event",
+    "announce_str": "2026年12月21日"
   }
 ]
