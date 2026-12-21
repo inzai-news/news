@@ -12,8 +12,8 @@
     "title": "地域包括支援センター通信",
     "link": "https://www.city.inzai.lg.jp/0000020313.html",
     "desc": "市内の地域包括支援センターそれぞれで通信を発行しています。ぜひ、ご覧ください。",
-    "pub_iso": "2026-11-13T11:27:57+09:00",
-    "pub_str": "2026年11月13日",
+    "pub_iso": "2026-12-21T09:02:54+09:00",
+    "pub_str": "2026年12月21日",
     "publisher": "印西市",
     "source": "inzai-city-official",
     "category": "市政・行政",
@@ -1874,11 +1874,11 @@
     "retention_type": "regular"
   },
   {
-    "title": "印西市高齢者等地域見守りネットワーク事業",
+    "title": "印西市高齢者等地域見守りネットワーク事業の協定事業者が増えました",
     "link": "https://www.city.inzai.lg.jp/0000005972.html",
     "desc": "",
-    "pub_iso": "2026-11-16T13:31:39+09:00",
-    "pub_str": "2026年11月16日",
+    "pub_iso": "2026-12-21T09:04:11+09:00",
+    "pub_str": "2026年12月21日",
     "publisher": "印西市",
     "source": "inzai-city-official",
     "category": "市政・行政",
@@ -6886,7 +6886,7 @@
     "pub_iso": "2026-12-09T17:00:00+09:00",
     "pub_str": "2026年12月9日",
     "publisher": "現代ビジネス",
-    "source": "google-news-inzai-chiba",
+    "source": "google-news-inzai-shi",
     "category": "開発・暮らし",
     "collected_at": "2026-12-09T09:21:38.318256+09:00",
     "retention_type": "regular"
@@ -7667,5 +7667,39 @@
     "collected_at": "2026-12-21T08:32:54.357437+09:00",
     "retention_type": "store_event",
     "announce_str": "2026年12月21日"
+  },
+  {
+    "title": "2027新春 大抽選会",
+    "link": "https://chibanewtown.aeonmall.jp/event/2c9b40a9-737c-4efe-974e-97cb20cfc1b6",
+    "pub_str": "2026年12月19日",
+    "publisher": "イオンモール千葉ニュータウン",
+    "source": "aeonmall-chibanewtown-event",
+    "category": "イオンモール千葉ニュータウン",
+    "collected_at": "2026-12-21T12:15:37.804242+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "令和9年度学校体育施設開放の団体登録受付を開始します。",
+    "link": "https://www.city.inzai.lg.jp/0000023037.html",
+    "desc": "",
+    "pub_iso": "2026-12-21T09:59:45+09:00",
+    "pub_str": "2026年12月21日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-21T12:15:37.804242+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "男性料理教室",
+    "link": "https://www.city.inzai.lg.jp/0000022924.html",
+    "desc": "",
+    "pub_iso": "2026-12-20T00:00:01+09:00",
+    "pub_str": "2026年12月20日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-21T12:15:37.804242+09:00",
+    "retention_type": "regular"
   }
 ]
