@@ -10899,5 +10899,15 @@
     "link": "https://news.google.com/articles/CBMia0FVX3lxTE1LN0RZdzRvMWZHT2RYalhoTWMwbWtDQVpqTlo3WUxQd0E5UjlXUFNaellXaGI1UzNWZk9seWdrZzB3ZkUzV01ydEtuVEJuRmhYb1R2cllEc1VJcXZyajRvcnF0S3RFdEY3bHo4?oc=5",
     "similar_to": null,
     "ai_reason": "ジモはるの店舗記事として掲載済み"
+  },
+  {
+    "run_ts": "2026-12-21T17:24:33",
+    "date": "2026-12-21",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "【印西市】11月23日（月・祝）開催のモアマルシェは「パンとコーヒーマルシェ」。千葉県で人気のパン屋さん13店舗とこだわりのコーヒー店が大集合！",
+    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/11/22/moremarche2026nov/",
+    "similar_to": "牧の原モアのモアマルシェは11/23(月・祝)10時から",
+    "ai_reason": "同一イベントの重複(12/20回と同じ扱い)"
   }
 ]
