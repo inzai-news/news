@@ -150,18 +150,6 @@
     "announce_str": "2026年8月10日"
   },
   {
-    "title": "災害情報の提供をお願いします",
-    "link": "https://www.city.inzai.lg.jp/bousaiportal/0000014937.html",
-    "desc": "",
-    "pub_iso": "2026-09-21T00:00:01+09:00",
-    "pub_str": "2026年9月21日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-08-11T22:26:01.039371+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "Inzai Newsletter【やさしい日本語版】～外国人市民のための広報紙～",
     "link": "https://www.city.inzai.lg.jp/0000015769.html",
     "desc": "",
@@ -513,18 +501,6 @@
     "announce_str": "2026年9月6日"
   },
   {
-    "title": "大雨に係る避難所情報",
-    "link": "https://www.city.inzai.lg.jp/0000022503.html",
-    "desc": "",
-    "pub_iso": "2026-09-21T09:00:00+09:00",
-    "pub_str": "2026年9月21日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-06T18:08:00.445262+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "【2026年9月10日 開店】KEISEI×BIZcomfort新鎌ケ谷（コワーキングスペース）",
     "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/09/08/bizcomfortshinkamagaya/",
     "pub_str": "2026年9月10日",
@@ -646,64 +622,6 @@
     "source": "inzai-city-official",
     "category": "市政・行政",
     "collected_at": "2026-09-20T20:30:11.085746+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "【印西市】「BIGHOPコンサート」が9月22日（火・祝）に開催！ 印西市内の中学校の吹奏楽部によるこの日だけの特別コンサート！",
-    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/09/21/bighopconcert2026sep/",
-    "pub_str": "2026年9月21日",
-    "publisher": "号外NET",
-    "source": "goguynet-kamagaya-shiroi-inzai",
-    "category": "イベント・文化",
-    "collected_at": "2026-09-21T00:37:33.391365+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "千葉・印西市で車両水没 20代男女を消防が救助 けが人なし",
-    "link": "https://news.google.com/articles/CBMiV0FVX3lxTE9zTk5vQzJqZmo1NmVsUG51NlhSYnpYQmdXd3Q4TldNNEd5VUNvSll5c2tfdjhvOEZHSUs5UmU4azZ4Rzk1WkRJRGNJaGhkZGU1elhUdVlsSQ?oc=5",
-    "desc": "千葉・印西市で車両水没 20代男女を消防が救助 けが人なし  TBS NEWS DIG",
-    "pub_iso": "2026-09-21T16:00:00+09:00",
-    "pub_str": "2026年9月21日",
-    "publisher": "TBS NEWS DIG",
-    "source": "google-news-inzai-chiba",
-    "category": "開発・暮らし",
-    "collected_at": "2026-09-21T09:08:38.442872+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "中平橋付近　道路冠水による通行止めについて（令和8年9月21日更新）",
-    "link": "https://www.city.inzai.lg.jp/0000022352.html",
-    "desc": "",
-    "pub_iso": "2026-09-21T14:37:36+09:00",
-    "pub_str": "2026年9月21日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-21T15:56:46.649731+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "台風25号に係る9月21日(月曜日)の臨時休館施設について",
-    "link": "https://www.city.inzai.lg.jp/0000022574.html",
-    "desc": "",
-    "pub_iso": "2026-09-21T11:12:12+09:00",
-    "pub_str": "2026年9月21日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-21T15:56:46.649731+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "フレンドリープラザ休館に伴う小倉台図書館臨時窓口休所のお知らせ【9月21日（月曜日）】",
-    "link": "https://www.city.inzai.lg.jp/0000022575.html",
-    "desc": "",
-    "pub_iso": "2026-09-21T10:58:58+09:00",
-    "pub_str": "2026年9月21日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-21T15:56:46.649731+09:00",
     "retention_type": "regular"
   },
   {
@@ -7691,6 +7609,18 @@
     "source": "inzai-city-official",
     "category": "市政・行政",
     "collected_at": "2026-12-21T12:15:37.804242+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "会計年度任用職員（古文書整理員）の募集",
+    "link": "https://www.city.inzai.lg.jp/0000023068.html",
+    "desc": "",
+    "pub_iso": "2026-12-22T00:00:01+09:00",
+    "pub_str": "2026年12月22日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-22T00:37:31.694966+09:00",
     "retention_type": "regular"
   }
 ]
