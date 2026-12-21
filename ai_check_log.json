@@ -10909,5 +10909,15 @@
     "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/11/22/moremarche2026nov/",
     "similar_to": "牧の原モアのモアマルシェは11/23(月・祝)10時から",
     "ai_reason": "同一イベントの重複(12/20回と同じ扱い)"
+  },
+  {
+    "run_ts": "20261221-2237",
+    "date": "2026-12-21",
+    "ai_decision": "auto_exclude",
+    "similarity": null,
+    "title": "初めて印西牧の原駅の南口でご挨拶",
+    "link": "https://news.google.com/articles/CBMioAJBVV95cUxNV24xcDI1YXF5UkxyX2VoSUdEMVBnNkpHc1FsWFNvMzRsLUpNMkRUMG1kV1BZOEYtdGZqckFSLWZBaFlENUg1eFN6cS1OVjV3ZlF5WTJ6MTNqZmo1WW0tcHVydGdrV3ZXTGJabTVYaUo4R2UyQmtmSFNnUG1YbTNxaF9wdEVoZXowMDFFTG8tZ0R1U0RHMThuQWo0VWhDR1ptX2YyZ01yY3JPbk1SbzNaaXU1X25Jc3VGd1ROcHBLVjBVeUtJbS11elJiSFhoNXlTZk9GazF0YmV1UHhvQ2thaTNqWEVMUVV4UXk2RmUzSDhCVHYyTFBBQXpOZFcwN3JyZjA0TTFXaVpGYTRnaEs4djNCdkhoT2tiYThsbG5OT0Y?oc=5",
+    "similar_to": "",
+    "ai_reason": "ルールベース: publisher(公明党)が政党アカウントのため"
   }
 ]
