@@ -10919,5 +10919,15 @@
     "link": "https://news.google.com/articles/CBMioAJBVV95cUxNV24xcDI1YXF5UkxyX2VoSUdEMVBnNkpHc1FsWFNvMzRsLUpNMkRUMG1kV1BZOEYtdGZqckFSLWZBaFlENUg1eFN6cS1OVjV3ZlF5WTJ6MTNqZmo1WW0tcHVydGdrV3ZXTGJabTVYaUo4R2UyQmtmSFNnUG1YbTNxaF9wdEVoZXowMDFFTG8tZ0R1U0RHMThuQWo0VWhDR1ptX2YyZ01yY3JPbk1SbzNaaXU1X25Jc3VGd1ROcHBLVjBVeUtJbS11elJiSFhoNXlTZk9GazF0YmV1UHhvQ2thaTNqWEVMUVV4UXk2RmUzSDhCVHYyTFBBQXpOZFcwN3JyZjA0TTFXaVpGYTRnaEs4djNCdkhoT2tiYThsbG5OT0Y?oc=5",
     "similar_to": "",
     "ai_reason": "ルールベース: publisher(公明党)が政党アカウントのため"
+  },
+  {
+    "run_ts": "20261222-0907",
+    "date": "2026-12-22",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "【千葉県 印西市】ソーラン節からホームステイまで！ありのままの日常を共有し、..（印西市 プレスリリース）",
+    "link": "https://news.google.com/articles/CBMiVEFVX3lxTE9JUnFNUkdkWjV5RzVtLTNuTHhvZ0hEM09rQk9lemhwM2hKUzdmdjlPM0ktR0s5SmI1dVZsVHVNTk9KUU4tVUxBRkNZMXV5Ykp2amJXWQ?oc=5",
+    "similar_to": null,
+    "ai_reason": "PR TIMES版(11/30)を掲載済みの同一プレスリリース"
   }
 ]
