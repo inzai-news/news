@@ -10949,5 +10949,25 @@
     "link": "https://news.google.com/articles/CBMiR0FVX3lxTE5wWVEzN2JIaE9KYVJRQWxtT181Ym05N2FJTkFlY3o4YkhuWklUOFFEd0pibmwyd3BIWnBmVVR0bEdxTEJPbEJF?oc=5",
     "similar_to": "【千葉県 印西市】公園に「あめにわのすけ」誕生！",
     "ai_reason": "PR TIMES版と同一ニュース"
+  },
+  {
+    "run_ts": "20261222-1424",
+    "date": "2026-12-22",
+    "ai_decision": "auto_exclude",
+    "similarity": 1.0,
+    "title": "【千葉県 印西市】公園に「あめにわのすけ」誕生！こどもたちが石を運び、植物を植えてつくった雨を受け止める雨庭で学ぶ、これからのまちづくり",
+    "link": "https://news.google.com/articles/CBMickFVX3lxTE9qYnFjSXktR2Nadmgxem5kMDVVRTl6enQ2TE8yTHRmMWxsbnYtWTVxckJnYXVMNW5IOFlreWJxSkpjMlpVTmxiNXM4aFExU1VKemVnbFljRnU5d1VXMDl6M2lKWGVOQ21ZMm1uQ1FJMklYdw?oc=5",
+    "similar_to": "【千葉県 印西市】公園に「あめにわのすけ」誕生！こどもたちが石を運び、植物を植えてつくった雨を受け止める雨庭で学ぶ、これからのまちづくり",
+    "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
+  },
+  {
+    "run_ts": "20261222-1424",
+    "date": "2026-12-22",
+    "ai_decision": "exclude",
+    "similarity": 0.46,
+    "title": "印西に、まぐろ丼の専門店がオープン！｜メニュー【鮪ときどき米】",
+    "link": "https://chiba-lunch.com/inzai-maguro-tokidokikome/?utm_source=rss&utm_medium=rss&utm_campaign=inzai-maguro-tokidokikome",
+    "similar_to": "【2027年1月9日 開店】鮪ときどき米",
+    "ai_reason": "同じ店の開店記事を掲載済み"
   }
 ]
