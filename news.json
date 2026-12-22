@@ -1750,7 +1750,7 @@
     "pub_iso": "2026-10-06T16:00:00+09:00",
     "pub_str": "2026年10月6日",
     "publisher": "産経ニュース",
-    "source": "google-news-inzai-chiba",
+    "source": "google-news-inzai-shi",
     "category": "開発・暮らし",
     "collected_at": "2026-10-06T09:37:25.247771+09:00",
     "retention_type": "regular"
@@ -3075,11 +3075,11 @@
     "retention_type": "regular"
   },
   {
-    "title": "【再販売】市制施行30周年記念「いんザイ君」ぬいぐるみを販売します",
+    "title": "【申込受付終了】市制施行30周年記念「いんザイ君」ぬいぐるみを販売します",
     "link": "https://www.city.inzai.lg.jp/0000021504.html",
     "desc": "",
-    "pub_iso": "2026-12-15T18:00:02+09:00",
-    "pub_str": "2026年12月15日",
+    "pub_iso": "2026-12-22T12:03:40+09:00",
+    "pub_str": "2026年12月22日",
     "publisher": "印西市",
     "source": "inzai-city-official",
     "category": "市政・行政",
@@ -3254,8 +3254,8 @@
     "title": "印西市のいま｜駅前イルミ4か所の点灯時間・保育園の2次申込み・年末年始・台風25号の支援",
     "link": "https://news.google.com/articles/CBMiS0FVX3lxTE1oTXVmZTVMYWRCZFFWVjVCbnNfcnFsa0pnUGFpMC01T3lHVUVGUlIydGctRFRuZUtINHpmdkVOemNpbEJIQjlyb2czOA?oc=5",
     "desc": "印西市のいま｜駅前イルミ4か所の点灯時間・保育園の2次申込み・年末年始・台風25号の支援  ジモはる",
-    "pub_iso": "2026-10-21T16:00:00+09:00",
-    "pub_str": "2026年10月21日",
+    "pub_iso": "2026-12-19T17:00:00+09:00",
+    "pub_str": "2026年12月19日",
     "publisher": "ジモはる",
     "source": "google-news-inzai-oshirase",
     "category": "開発・暮らし",
@@ -3758,7 +3758,7 @@
     "pub_iso": "2026-10-27T16:00:00+09:00",
     "pub_str": "2026年10月27日",
     "publisher": "日本経済新聞",
-    "source": "google-news-inzai-chiba",
+    "source": "google-news-inzai-shi",
     "category": "開発・暮らし",
     "collected_at": "2026-10-27T18:27:01.916456+09:00",
     "retention_type": "regular"
@@ -4382,7 +4382,7 @@
     "pub_iso": "2026-11-04T17:00:00+09:00",
     "pub_str": "2026年11月4日",
     "publisher": "PR TIMES",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "市政・行政",
     "collected_at": "2026-11-04T12:33:35.389263+09:00",
     "retention_type": "regular"
@@ -6125,7 +6125,7 @@
     "pub_iso": "2026-11-28T17:00:00+09:00",
     "pub_str": "2026年11月28日",
     "publisher": "千葉テレビ放送株式会社",
-    "source": "google-news-inzai-chiba",
+    "source": "google-news-inzai-shi",
     "category": "開発・暮らし",
     "collected_at": "2026-11-28T16:56:39.852386+09:00",
     "retention_type": "regular"
@@ -6759,7 +6759,7 @@
     "title": "部活動地域展開DXアプリ「b+（ビープラス）」にEC機能「bSTORE」を搭載。先行して千葉県印西市の地域クラブ「印西NEXUS」がオリジナルTシャツの販売を開始",
     "link": "https://news.google.com/articles/CBMiakFVX3lxTFBCQkdUUEpEc1ZRakljT3UwNG40SHlTU1lYQ3FpMGswR2llTWt3c3hJNXlDOGxabEpvT2lNM2huQWo1UmJxNlVRUlZQOGs1akl5dGRYUHFYcmpSLVo2SGZwNUtPblZIRFM3N2c?oc=5",
     "desc": "部活動地域展開DXアプリ「b+（ビープラス）」にEC機能「bSTORE」を搭載。先行して千葉県印西市の地域クラブ「印西NEXUS」がオリジナルTシャツの販売を開始  PR TIMES",
-    "pub_iso": "2026-12-07T12:00:02+09:00",
+    "pub_iso": "2026-12-07T17:00:00+09:00",
     "pub_str": "2026年12月7日",
     "publisher": "PR TIMES",
     "source": "google-news-inzai-shi",
@@ -7621,6 +7621,42 @@
     "source": "inzai-city-official",
     "category": "市政・行政",
     "collected_at": "2026-12-22T00:37:31.694966+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "急病・急なケガと救急車の適切な利用について",
+    "link": "https://www.city.inzai.lg.jp/0000001776.html",
+    "desc": "",
+    "pub_iso": "2026-12-22T11:10:46+09:00",
+    "pub_str": "2026年12月22日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-22T12:37:31.052736+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "【本埜支所市民サービス課・一般事務】会計年度任用職員の募集について",
+    "link": "https://www.city.inzai.lg.jp/0000022863.html",
+    "desc": "",
+    "pub_iso": "2026-12-22T00:00:01+09:00",
+    "pub_str": "2026年12月22日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-22T12:37:31.052736+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "【千葉県 印西市】公園に「あめにわのすけ」誕生！こどもたちが石を運び、植物を植えてつくった雨を受け止める雨庭で学ぶ、これからのまちづくり",
+    "link": "https://prtimes.jp/main/html/rd/p/000000061.000180020.html",
+    "desc": "[印西市]\n千葉県印西市は、北総ランドスケープ・マネジメント・センター（LMC北総）との共催により、令和8年11月22日、西の原公園にて雨庭づくりワークショップを開催しました。近年、短時間にまとまって降る大雨への対応...",
+    "pub_iso": "2026-12-22T00:00:00+09:00",
+    "pub_str": "2026年12月22日",
+    "publisher": "PR TIMES",
+    "source": "prtimes-inzai-city",
+    "category": "市政・行政",
+    "collected_at": "2026-12-22T12:37:31.052736+09:00",
     "retention_type": "regular"
   }
 ]

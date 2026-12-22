@@ -10929,5 +10929,25 @@
     "link": "https://news.google.com/articles/CBMiVEFVX3lxTE9JUnFNUkdkWjV5RzVtLTNuTHhvZ0hEM09rQk9lemhwM2hKUzdmdjlPM0ktR0s5SmI1dVZsVHVNTk9KUU4tVUxBRkNZMXV5Ykp2amJXWQ?oc=5",
     "similar_to": null,
     "ai_reason": "PR TIMES版(11/30)を掲載済みの同一プレスリリース"
+  },
+  {
+    "run_ts": "20261222-1237",
+    "date": "2026-12-22",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "いいブーブーの日開催します！！ガリバー千葉ニュータウン店からのお知らせ G014041731304422822",
+    "link": "https://news.google.com/articles/CBMif0FVX3lxTE05bTU1MnBqRkVxdHg2VFB4RmFSQUtYcXlLZDdKVklFZkN4d01oNGVRaEpTTW5zcVIxUlFGb05BUS03VXltZlB2SnZycVN2OUk1TENDNU11RklaQkp4WUF0VnU4UmdwdEdDWHk2T3JlSUZqWDU2bklKa1hjbmNQd3c?oc=5",
+    "similar_to": "",
+    "ai_reason": "ルールベース: 掲載期限(3か月/6か月)を超えた記事のため対象外"
+  },
+  {
+    "run_ts": "2026-12-22T12:37:41",
+    "date": "2026-12-22",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "印西市で雨庭づくりワークショップ、完成した雨庭は「あめにわのすけ」",
+    "link": "https://news.google.com/articles/CBMiR0FVX3lxTE5wWVEzN2JIaE9KYVJRQWxtT181Ym05N2FJTkFlY3o4YkhuWklUOFFEd0pibmwyd3BIWnBmVVR0bEdxTEJPbEJF?oc=5",
+    "similar_to": "【千葉県 印西市】公園に「あめにわのすけ」誕生！",
+    "ai_reason": "PR TIMES版と同一ニュース"
   }
 ]
