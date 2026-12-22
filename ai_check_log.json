@@ -10969,5 +10969,15 @@
     "link": "https://chiba-lunch.com/inzai-maguro-tokidokikome/?utm_source=rss&utm_medium=rss&utm_campaign=inzai-maguro-tokidokikome",
     "similar_to": "【2027年1月9日 開店】鮪ときどき米",
     "ai_reason": "同じ店の開店記事を掲載済み"
+  },
+  {
+    "run_ts": "20261223-0046",
+    "date": "2026-12-23",
+    "ai_decision": "exclude",
+    "similarity": 0.39,
+    "title": "白井▷西白井駅前に、炭火焼き鳥屋さんがオープンしてた【炭火串焼 びんすけ 西白井店】",
+    "link": "https://chiba-lunch.com/nishi-shiroi-binsuke-yakitori/?utm_source=rss&utm_medium=rss&utm_campaign=nishi-shiroi-binsuke-yakitori",
+    "similar_to": "【2026年12月19日 開店】炭火串焼びんすけ 西白井店",
+    "ai_reason": "同じ店の開店記事を掲載済み"
   }
 ]

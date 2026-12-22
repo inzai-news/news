@@ -637,16 +637,6 @@
     "retention_type": "regular"
   },
   {
-    "title": "【白井市】白井の和太鼓チーム「太鼓衆 一和鼓」が9月27日（日）ふなばし市民まつりに出演！ その迫力と躍動感を間近で体感してみませんか？",
-    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/09/22/ichiwatsudumi2026/",
-    "pub_str": "2026年9月22日",
-    "publisher": "号外NET",
-    "source": "goguynet-kamagaya-shiroi-inzai",
-    "category": "鎌ヶ谷・白井",
-    "collected_at": "2026-09-22T14:05:30.269493+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "令和8年台風25号に対する支援・手続き",
     "link": "https://www.city.inzai.lg.jp/bousaiportal/0000022580.html",
     "desc": "",
@@ -7293,17 +7283,6 @@
     "retention_type": "regular"
   },
   {
-    "title": "立体パズル組み立て体験会（2026年12月19日(土)）",
-    "link": "https://event.joyfulhonda.com/single-exp.php?id=47690&store=chibant",
-    "pub_str": "2026年12月16日",
-    "event_end_date": "2026-12-19",
-    "publisher": "ジョイフル本田",
-    "source": "joyfulhonda-chibant",
-    "category": "ジョイフル本田千葉ニュータウン店",
-    "collected_at": "2026-12-16T14:36:28.325108+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "令和8年度スマート農業講習～栽培・作業管理支援システムのススメ～",
     "link": "https://www.city.inzai.lg.jp/0000023051.html",
     "desc": "",
@@ -7657,6 +7636,64 @@
     "source": "prtimes-inzai-city",
     "category": "市政・行政",
     "collected_at": "2026-12-22T12:37:31.052736+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "【1/17（日）開催】新春開運市 in 印西市のお知らせ",
+    "link": "https://www.makinohara-more.com/event-topics/0117event/",
+    "pub_str": "2026年12月22日",
+    "publisher": "牧の原モア",
+    "source": "makinohara-more",
+    "category": "牧の原モア",
+    "collected_at": "2026-12-23T00:45:52.808619+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "印西市障がい者プラン（素案）の市民意見公募手続（パブリックコメント）実施について",
+    "link": "https://www.city.inzai.lg.jp/0000022990.html",
+    "desc": "",
+    "pub_iso": "2026-12-23T00:00:00+09:00",
+    "pub_str": "2026年12月23日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-23T00:45:52.808619+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "【農業委員会事務局】会計年度任用職員を募集します",
+    "link": "https://www.city.inzai.lg.jp/0000023093.html",
+    "desc": "",
+    "pub_iso": "2026-12-22T15:42:07+09:00",
+    "pub_str": "2026年12月22日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-23T00:45:52.808619+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "空・水・空芸術祭　 旧宗像小イベント開催期間中のイベント出店者募集",
+    "link": "https://www.city.inzai.lg.jp/0000022999.html",
+    "desc": "",
+    "pub_iso": "2026-12-22T00:00:00+09:00",
+    "pub_str": "2026年12月22日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-23T00:45:52.808619+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "「こんな太いうどん初めて！」佐藤佳奈アナが千葉・印西で白鳥と冬の絶景を満喫",
+    "link": "https://news.google.com/articles/CBMibkFVX3lxTE53SHFjczFOMnJlamdRME42R1RTM0VicFZzYkVUS3FTOGlDM0I0aTFUb0l4QlJDa2xsNll4N3U3LVJOODVHOTlwc3hCN2w4ZEVkWllEX2pPbC1BS3p0WFBNRUdoN1NJU1M3U2lTbjB3?oc=5",
+    "desc": "「こんな太いうどん初めて！」佐藤佳奈アナが千葉・印西で白鳥と冬の絶景を満喫  au Webポータル",
+    "pub_iso": "2026-12-22T15:15:00+09:00",
+    "pub_str": "2026年12月22日",
+    "publisher": "au Webポータル",
+    "source": "google-news-inzai-shi",
+    "category": "話題・その他",
+    "collected_at": "2026-12-23T00:45:52.808619+09:00",
     "retention_type": "regular"
   }
 ]
