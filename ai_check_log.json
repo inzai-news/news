@@ -10979,5 +10979,25 @@
     "link": "https://chiba-lunch.com/nishi-shiroi-binsuke-yakitori/?utm_source=rss&utm_medium=rss&utm_campaign=nishi-shiroi-binsuke-yakitori",
     "similar_to": "【2026年12月19日 開店】炭火串焼びんすけ 西白井店",
     "ai_reason": "同じ店の開店記事を掲載済み"
+  },
+  {
+    "run_ts": "20261223-0941",
+    "date": "2026-12-23",
+    "ai_decision": "keep",
+    "similarity": 0.79,
+    "title": "【納税課・一般事務】会計年度任用職員の募集について",
+    "link": "https://www.city.inzai.lg.jp/0000022778.html",
+    "similar_to": "【本埜支所市民サービス課・一般事務】会計年度任用職員の募集について",
+    "ai_reason": "別の課の募集で別ニュース"
+  },
+  {
+    "run_ts": "20261223-0941",
+    "date": "2026-12-23",
+    "ai_decision": "exclude",
+    "similarity": 0.33,
+    "title": "【1月9日グランドオープン】印西市岩戸にまぐろ丼専門店「鮪ときどき米」｜本鮪丼1,800円、とろろ食べ放題",
+    "link": "https://news.google.com/articles/CBMiZEFVX3lxTE42Z3FpN2E3OU9VTGQyWGFRT1hqT0JYRkw4QUxOMVdMd0M0TXpTRjhBQk9GSnlib3FxQ0NPck5BYmVkcjl4anBlTVhPcnVQZzBzODUtTTBrSHJWZzZqcFRFckVwakk?oc=5",
+    "similar_to": "【2027年1月9日 開店】鮪ときどき米",
+    "ai_reason": "同じ店の開店記事を掲載済み"
   }
 ]
