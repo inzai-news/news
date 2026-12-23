@@ -2791,11 +2791,11 @@
     "retention_type": "regular"
   },
   {
-    "title": "【復旧しました】マイナンバーカード等に関するシステム障害について",
+    "title": "マイナポータルに関するシステム障害について",
     "link": "https://www.city.inzai.lg.jp/0000022741.html",
     "desc": "",
-    "pub_iso": "2026-10-19T08:58:52+09:00",
-    "pub_str": "2026年10月19日",
+    "pub_iso": "2026-12-23T09:32:23+09:00",
+    "pub_str": "2026年12月23日",
     "publisher": "印西市",
     "source": "inzai-city-official",
     "category": "市政・行政",
@@ -3244,8 +3244,8 @@
     "title": "印西市のいま｜駅前イルミ4か所の点灯時間・保育園の2次申込み・年末年始・台風25号の支援",
     "link": "https://news.google.com/articles/CBMiS0FVX3lxTE1oTXVmZTVMYWRCZFFWVjVCbnNfcnFsa0pnUGFpMC01T3lHVUVGUlIydGctRFRuZUtINHpmdkVOemNpbEJIQjlyb2czOA?oc=5",
     "desc": "印西市のいま｜駅前イルミ4か所の点灯時間・保育園の2次申込み・年末年始・台風25号の支援  ジモはる",
-    "pub_iso": "2026-10-21T16:00:00+09:00",
-    "pub_str": "2026年10月21日",
+    "pub_iso": "2026-12-19T17:00:00+09:00",
+    "pub_str": "2026年12月19日",
     "publisher": "ジモはる",
     "source": "google-news-inzai-oshirase",
     "category": "開発・暮らし",
@@ -3748,7 +3748,7 @@
     "pub_iso": "2026-10-27T16:00:00+09:00",
     "pub_str": "2026年10月27日",
     "publisher": "日本経済新聞",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "開発・暮らし",
     "collected_at": "2026-10-27T18:27:01.916456+09:00",
     "retention_type": "regular"
@@ -5182,18 +5182,6 @@
     "source": "goguynet-kamagaya-shiroi-inzai",
     "category": "鎌ヶ谷・白井",
     "collected_at": "2026-11-15T09:53:22.604696+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "イオンモール千葉ニュータウンの営業時間・フロア｜専門店は10〜21時・レストランとイオンは22時・年中無休",
-    "link": "https://news.google.com/articles/CBMiZ0FVX3lxTE1vaF9hSWRqYWdkVEJFVWdGZnJIWWoxZmk4UVF1d3Y4WlVZVFY1dlhYSkh2RU9uVzVsR2E2QkRRSTZQVk51RkZGOUZVa3k4TEZLUDZrVkxOWlBVWHRRZFp6bXZDTkx2SmM?oc=5",
-    "desc": "イオンモール千葉ニュータウンの営業時間・フロア｜専門店は10〜21時・レストランとイオンは22時・年中無休  ジモはる",
-    "pub_iso": "2026-11-27T17:00:00+09:00",
-    "pub_str": "2026年11月27日",
-    "publisher": "ジモはる",
-    "source": "google-news-inzai-gourmet",
-    "category": "イオンモール千葉ニュータウン",
-    "collected_at": "2026-11-16T08:43:23.084939+09:00",
     "retention_type": "regular"
   },
   {
@@ -7729,6 +7717,30 @@
     "source": "inzai-city-official",
     "category": "市政・行政",
     "collected_at": "2026-12-23T09:40:48.757582+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "京成電鉄押上線内の脱線事故について",
+    "link": "https://www.city.inzai.lg.jp/0000023122.html",
+    "desc": "",
+    "pub_iso": "2026-12-23T00:00:00+09:00",
+    "pub_str": "2026年12月23日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-23T12:32:05.381590+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "“データセンター銀座”千葉・印西市 自宅前に突然「巨大な壁」…富士山の眺望失う住民も AI普及で建設ラッシュ地域との摩擦課題に【報道の日】（TBS NEWS DIG Powered by JNN）",
+    "link": "https://news.google.com/articles/CBMif0FVX3lxTE14NV9pbDI4WUFXcHZQTlU4SFRnZkRUUWd2b1NTaDlWWlNVcEQ5T25LaEVvQWJNZXpaa3RPZmJtZ2dyMGdiT0wwWjEtZndHNzBuSnp6cFpLZG5VNmZWOUZrMVNsV0tSZGNtX1FUNVlGa1hERWpBSWJXRnMxaW8zSzA?oc=5",
+    "desc": "“データセンター銀座”千葉・印西市 自宅前に突然「巨大な壁」…富士山の眺望失う住民も AI普及で建設ラッシュ地域との摩擦課題に【報道の日】（TBS NEWS DIG Powered by JNN）  Yahoo!ニュース",
+    "pub_iso": "2026-12-23T12:20:46+09:00",
+    "pub_str": "2026年12月23日",
+    "publisher": "Yahoo!ニュース",
+    "source": "google-news-inzai-shi",
+    "category": "開発・暮らし",
+    "collected_at": "2026-12-23T12:32:05.381590+09:00",
     "retention_type": "regular"
   }
 ]
