@@ -10999,5 +10999,25 @@
     "link": "https://news.google.com/articles/CBMiZEFVX3lxTE42Z3FpN2E3OU9VTGQyWGFRT1hqT0JYRkw4QUxOMVdMd0M0TXpTRjhBQk9GSnlib3FxQ0NPck5BYmVkcjl4anBlTVhPcnVQZzBzODUtTTBrSHJWZzZqcFRFckVwakk?oc=5",
     "similar_to": "【2027年1月9日 開店】鮪ときどき米",
     "ai_reason": "同じ店の開店記事を掲載済み"
+  },
+  {
+    "run_ts": "20261224-0037",
+    "date": "2026-12-24",
+    "ai_decision": "auto_exclude",
+    "similarity": null,
+    "title": "全国の自治体が注目する印西市 データセンター集積地としての評価とこれからの課題",
+    "link": "https://news.google.com/articles/CBMiX0FVX3lxTE1MSWxQbEo2QzgwcXUwTE42RkwxRklDamM2blY0anVub1JydkY3YUgyZnNILVBxSXM1cVl5bjVXeFRoLUM1d0kzaHVGdDA5TFFqTzRPRnRfT3RlTXJNMU44?oc=5",
+    "similar_to": "",
+    "ai_reason": "ルールベース: publisher(選挙ドットコム)が収集除外対象のため"
+  },
+  {
+    "run_ts": "20261224-0037",
+    "date": "2026-12-24",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "【印西市】12月17日にオープンした「銀座惣菜店 イオンモール千葉ニュータウン店」で焼き鳥を買ってきました！ 炭火焼きにこだわった本格焼き鳥店",
+    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/12/24/ginzasouzaitenchibantopen/",
+    "similar_to": null,
+    "ai_reason": "銀座惣菜店の開店は掲載済み"
   }
 ]
