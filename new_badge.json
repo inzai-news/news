@@ -1,10 +1,13 @@
 {
   "links": {
     "https://chibanewtown.aeonmall.jp/event/d76f5a3f-e309-4c6f-ab56-312f62822f49": "2026-12-24T12:37:27.393945+09:00",
-    "https://www.city.inzai.lg.jp/0000023117.html": "2026-12-24T12:37:27.393945+09:00"
+    "https://www.city.inzai.lg.jp/0000023117.html": "2026-12-24T12:37:27.393945+09:00",
+    "https://chibanewtown.aeonmall.jp/event/53078dfd-e7f6-4425-a510-5e01a4d442dc": "2026-12-24T14:37:33.318761+09:00",
+    "https://chibanewtown.aeonmall.jp/event/098e83ec-14af-4d80-bb1d-c582997a7653": "2026-12-24T14:37:33.318761+09:00",
+    "https://event.joyfulhonda.com/single-exp.php?id=47840&store=chibant": "2026-12-24T14:37:33.318761+09:00"
   },
   "last_eligible": {
-    "link": "https://chibanewtown.aeonmall.jp/event/d76f5a3f-e309-4c6f-ab56-312f62822f49",
-    "ts": "2026-12-24T12:37:27.393945+09:00"
+    "link": "https://event.joyfulhonda.com/single-exp.php?id=47840&store=chibant",
+    "ts": "2026-12-24T14:37:33.318761+09:00"
   }
 }
