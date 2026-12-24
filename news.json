@@ -2746,8 +2746,8 @@
     "title": "市民団体によるイルミネーション",
     "link": "https://www.city.inzai.lg.jp/0000013527.html",
     "desc": "",
-    "pub_iso": "2026-12-23T19:44:24+09:00",
-    "pub_str": "2026年12月23日",
+    "pub_iso": "2026-12-24T14:54:50+09:00",
+    "pub_str": "2026年12月24日",
     "publisher": "印西市",
     "source": "inzai-city-official",
     "category": "市政・行政",
@@ -7721,6 +7721,18 @@
     "source": "joyfulhonda-chibant",
     "category": "ジョイフル本田千葉ニュータウン店",
     "collected_at": "2026-12-24T14:37:33.269857+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "印西市消費生活弁護士講演会",
+    "link": "https://www.city.inzai.lg.jp/0000023137.html",
+    "desc": "",
+    "pub_iso": "2026-12-24T16:19:04+09:00",
+    "pub_str": "2026年12月24日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-24T16:37:26.454870+09:00",
     "retention_type": "regular"
   }
 ]
