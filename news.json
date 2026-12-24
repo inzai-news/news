@@ -6459,8 +6459,8 @@
     "title": "【木下南口商店街】空き店舗で開業しませんか？",
     "link": "https://www.city.inzai.lg.jp/0000023007.html",
     "desc": "",
-    "pub_iso": "2026-12-03T17:53:50+09:00",
-    "pub_str": "2026年12月3日",
+    "pub_iso": "2026-12-24T10:01:05+09:00",
+    "pub_str": "2026年12月24日",
     "publisher": "印西市",
     "source": "inzai-city-official",
     "category": "市政・行政",
@@ -7665,9 +7665,31 @@
     "pub_iso": "2026-12-23T22:12:37+09:00",
     "pub_str": "2026年12月23日",
     "publisher": "Traders Union",
-    "source": "google-news-inzai-chiba",
+    "source": "google-news-inzai-shi",
     "category": "開発・暮らし",
     "collected_at": "2026-12-24T09:27:34.469352+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "新春書道パフォーマンスショー＆ ちびっこ書初め教室",
+    "link": "https://chibanewtown.aeonmall.jp/event/d76f5a3f-e309-4c6f-ab56-312f62822f49",
+    "pub_str": "2026年12月24日",
+    "publisher": "イオンモール千葉ニュータウン",
+    "source": "aeonmall-chibanewtown-event",
+    "category": "イオンモール千葉ニュータウン",
+    "collected_at": "2026-12-24T12:37:27.347340+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "令和9年4月1日より松山下公園野球場のスコアボードは使用料がかかります。",
+    "link": "https://www.city.inzai.lg.jp/0000023117.html",
+    "desc": "",
+    "pub_iso": "2026-12-24T10:28:28+09:00",
+    "pub_str": "2026年12月24日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-24T12:37:27.347340+09:00",
     "retention_type": "regular"
   }
 ]
