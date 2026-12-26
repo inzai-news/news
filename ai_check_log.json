@@ -11069,5 +11069,15 @@
     "link": "https://news.google.com/articles/CBMie0FVX3lxTE9YdjRQWVVBU2xDOWx0ZDBtdFUzal83WDhQcUNURGQzZWlJZUFPei1KMFZIaE0zZnJWUG9IZldJYnRfdEVoZUZmWnJ3V2x0cHNDRGpheEtxWWxwT0ZxZDR6UXNRYml4S2d3bGxKN0h6SFlYRWN0dVY3YzZsYw?oc=5",
     "similar_to": null,
     "ai_reason": "イルミライは既に6件掲載済み"
+  },
+  {
+    "run_ts": "20261227-0803",
+    "date": "2026-12-27",
+    "ai_decision": "auto_exclude",
+    "similarity": null,
+    "title": "鈴木ひろみが目指すビジョン ★印西市のために目指す3つのビジョン★",
+    "link": "https://news.google.com/articles/CBMi5gJBVV95cUxQOElpWUJZNFEzTU9PRGVCRDJZUEJ0alRlcFU2NjZSVzZ0Y2EzTEYtWHROWWl0YVlMNDlKbi0weVg2eExNSFhSRjFleWVoWnk3dlBxNS1vb1hkdW9GMi1SdmNUZ1ZCMDNhZ1F0OFhXZWZwMkVNTmROUkdxcWNOYzdTcl9BVlg4NDFwM1lRZWppbF8tUHFoOHF6ZU1fM0xXdHlnZ2FkTHphTV9FV1VKQXNsS1RQaEF2RUdDeTFYMGNNbzliTEJuSVZfMWVNUnU4T0NyTi04Q1VDN3ZVTWlSd2ZaZ0ZTdzFQQi1WR3RpQ1hiaUhQSHlSSnNxbmdYaUgtalkwQjJXTzBBUDA1YVJ6bXFwYThxOTJSajY1TVEzODVYcFRacE4takNIN0tJYmUtLXJtSUExRVNWREllZ1p5OWtlWUcyM05UUGhETmZsM0NFNWNleUlSUGhEUHUtaUYzN0JGUkZ5VWln?oc=5",
+    "similar_to": "",
+    "ai_reason": "ルールベース: publisher(公明党)が政党アカウントのため"
   }
 ]
