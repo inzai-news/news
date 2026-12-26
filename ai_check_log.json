@@ -11039,5 +11039,35 @@
     "link": "https://news.google.com/articles/CBMiV0FVX3lxTE9FZ191VENNU2FKZnpGQnFtR1hZWDg5TjNEQURtUXh0SnQ1UFg0ZE9zWlJoeUZMa3NsWTNyekU2X0ZOTGNDczB1YXQyYi1OQVJwSHRFQ2stUQ?oc=5",
     "similar_to": "“データセンター銀座”千葉・印西市 自宅前に突然「巨大な壁」…富士山の眺望失う住民も AI普及で建設ラッシュ地域との摩擦課題に【報道の日】（TBS NEWS DIG Powered by JNN）",
     "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
+  },
+  {
+    "run_ts": "20261226-1029",
+    "date": "2026-12-26",
+    "ai_decision": "auto_exclude",
+    "similarity": null,
+    "title": "印西市で増える外国人住民。「ルールを共有し、みんなが安心して暮らせるまち」へ",
+    "link": "https://news.google.com/articles/CBMiX0FVX3lxTE40MS0zNHZIamNLYVpyUUFDblNuWjkyV3RURmg1aFU1b0N5QXRtdG43RV9GZGxnT1M1dmdaZmJJNzhEbmJMbk05RVZLNGlDbWdZa2VjSnBZVkJqcHkyMzk0?oc=5",
+    "similar_to": "",
+    "ai_reason": "ルールベース: publisher(選挙ドットコム)が収集除外対象のため"
+  },
+  {
+    "run_ts": "20261226-1029",
+    "date": "2026-12-26",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "【白井市・印西市】2027年4月にイオンモール千葉ニュータウンにオープン予定の「全天候型こどもの遊び場」愛称募集が始まりました！",
+    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/12/26/kodomonoasobibaaishoboshu/",
+    "similar_to": null,
+    "ai_reason": "印西市の愛称募集記事を掲載済み"
+  },
+  {
+    "run_ts": "20261226-1029",
+    "date": "2026-12-26",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "【千葉県 印西市】「イルミライ★INZAI」は1月3日まで！市内各地のイルミネーションも点灯中",
+    "link": "https://news.google.com/articles/CBMie0FVX3lxTE9YdjRQWVVBU2xDOWx0ZDBtdFUzal83WDhQcUNURGQzZWlJZUFPei1KMFZIaE0zZnJWUG9IZldJYnRfdEVoZUZmWnJ3V2x0cHNDRGpheEtxWWxwT0ZxZDR6UXNRYml4S2d3bGxKN0h6SFlYRWN0dVY3YzZsYw?oc=5",
+    "similar_to": null,
+    "ai_reason": "イルミライは既に6件掲載済み"
   }
 ]
