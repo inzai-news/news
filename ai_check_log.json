@@ -11089,5 +11089,15 @@
     "link": "https://event.joyfulhonda.com/single-exp.php?id=47873&store=chibant",
     "similar_to": "模型・ジオラマ作り実演会（2026年12月26日(土)～2026年12月27日(日)）",
     "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
+  },
+  {
+    "run_ts": "20261228-0037",
+    "date": "2026-12-28",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "印西市のイルミライ★INZAI、2027年1月3日まで開催",
+    "link": "https://news.google.com/articles/CBMiR0FVX3lxTFBDTjhUUHZNZmttWnlaTzNRdDZYNFRwbV9femVqTV9NdWlGWTZBamZuZFpRNmRtdWp2ZnJFZWR1TzY1elFzdlpF?oc=5",
+    "similar_to": null,
+    "ai_reason": "イルミライは既に6件掲載済み"
   }
 ]

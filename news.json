@@ -577,18 +577,6 @@
     "retention_type": "regular"
   },
   {
-    "title": "（令和8年10月2日17：00現在）主要幹線道路等の通行止めの状況",
-    "link": "https://www.city.inzai.lg.jp/0000022584.html",
-    "desc": "台風25号の影響による大雨に伴う、市内主要幹線道路の通行止めの状況を発信するページです。",
-    "pub_iso": "2026-09-27T08:00:00+09:00",
-    "pub_str": "2026年9月27日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-23T20:09:20.881139+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "台風25号被害　ボランティアを派遣",
     "link": "https://www.city.inzai.lg.jp/0000022593.html",
     "desc": "",
@@ -598,18 +586,6 @@
     "source": "inzai-city-official",
     "category": "市政・行政",
     "collected_at": "2026-09-25T14:37:20.854706+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "土砂崩れにより被害を受けた方へ",
-    "link": "https://www.city.inzai.lg.jp/0000022614.html",
-    "desc": "",
-    "pub_iso": "2026-09-27T10:44:52+09:00",
-    "pub_str": "2026年9月27日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-26T01:38:38.350520+09:00",
     "retention_type": "regular"
   },
   {
@@ -3051,7 +3027,7 @@
     "pub_iso": "2026-10-23T16:00:00+09:00",
     "pub_str": "2026年10月23日",
     "publisher": "環境新聞オンライン",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "市政・行政",
     "collected_at": "2026-10-23T23:09:40.862328+09:00",
     "retention_type": "regular"
@@ -6316,13 +6292,13 @@
     "retention_type": "regular"
   },
   {
-    "title": "部活動地域展開DXアプリ「b+（ビープラス）」にEC機能「bSTORE」を搭載。先行して千葉県印西市の地域クラブ「印西NEXUS」がオリジナルTシャツの販売を開始",
+    "title": "部活動地域展開DXアプリ「b+（ビープラス）」にEC機能「bSTORE」を搭載。先行して千葉県印西市の地域クラブ「印西NEXUS」がオリジナルTシャツの販売を開始 | 株式会社アーシャルデザインのプレスリリース",
     "link": "https://news.google.com/articles/CBMiakFVX3lxTFBCQkdUUEpEc1ZRakljT3UwNG40SHlTU1lYQ3FpMGswR2llTWt3c3hJNXlDOGxabEpvT2lNM2huQWo1UmJxNlVRUlZQOGs1akl5dGRYUHFYcmpSLVo2SGZwNUtPblZIRFM3N2c?oc=5",
-    "desc": "部活動地域展開DXアプリ「b+（ビープラス）」にEC機能「bSTORE」を搭載。先行して千葉県印西市の地域クラブ「印西NEXUS」がオリジナルTシャツの販売を開始  PR TIMES",
+    "desc": "部活動地域展開DXアプリ「b+（ビープラス）」にEC機能「bSTORE」を搭載。先行して千葉県印西市の地域クラブ「印西NEXUS」がオリジナルTシャツの販売を開始 | 株式会社アーシャルデザインのプレスリリース  PR TIMES",
     "pub_iso": "2026-12-07T17:00:00+09:00",
     "pub_str": "2026年12月7日",
     "publisher": "PR TIMES",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "話題・その他",
     "collected_at": "2026-12-07T12:37:24.546182+09:00",
     "retention_type": "regular"
@@ -7365,7 +7341,7 @@
     "pub_iso": "2026-12-23T22:12:37+09:00",
     "pub_str": "2026年12月23日",
     "publisher": "Traders Union",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "開発・暮らし",
     "collected_at": "2026-12-24T09:27:34.469352+09:00",
     "retention_type": "regular"
@@ -7629,6 +7605,18 @@
     "source": "google-news-inzai-shi",
     "category": "話題・その他",
     "collected_at": "2026-12-27T18:37:26.932113+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "イルミネーションの撤去工事を実施します",
+    "link": "https://www.city.inzai.lg.jp/0000023011.html",
+    "desc": "",
+    "pub_iso": "2026-12-28T00:00:00+09:00",
+    "pub_str": "2026年12月28日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2026-12-28T00:37:29.300045+09:00",
     "retention_type": "regular"
   }
 ]
