@@ -11079,5 +11079,15 @@
     "link": "https://news.google.com/articles/CBMi5gJBVV95cUxQOElpWUJZNFEzTU9PRGVCRDJZUEJ0alRlcFU2NjZSVzZ0Y2EzTEYtWHROWWl0YVlMNDlKbi0weVg2eExNSFhSRjFleWVoWnk3dlBxNS1vb1hkdW9GMi1SdmNUZ1ZCMDNhZ1F0OFhXZWZwMkVNTmROUkdxcWNOYzdTcl9BVlg4NDFwM1lRZWppbF8tUHFoOHF6ZU1fM0xXdHlnZ2FkTHphTV9FV1VKQXNsS1RQaEF2RUdDeTFYMGNNbzliTEJuSVZfMWVNUnU4T0NyTi04Q1VDN3ZVTWlSd2ZaZ0ZTdzFQQi1WR3RpQ1hiaUhQSHlSSnNxbmdYaUgtalkwQjJXTzBBUDA1YVJ6bXFwYThxOTJSajY1TVEzODVYcFRacE4takNIN0tJYmUtLXJtSUExRVNWREllZ1p5OWtlWUcyM05UUGhETmZsM0NFNWNleUlSUGhEUHUtaUYzN0JGUkZ5VWln?oc=5",
     "similar_to": "",
     "ai_reason": "ルールベース: publisher(公明党)が政党アカウントのため"
+  },
+  {
+    "run_ts": "20261227-1837",
+    "date": "2026-12-27",
+    "ai_decision": "auto_exclude",
+    "similarity": 0.86,
+    "title": "模型・ジオラマ作り実演会（2027年01月16日(土)～2027年01月17日(日)）",
+    "link": "https://event.joyfulhonda.com/single-exp.php?id=47873&store=chibant",
+    "similar_to": "模型・ジオラマ作り実演会（2026年12月26日(土)～2026年12月27日(日)）",
+    "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
   }
 ]
