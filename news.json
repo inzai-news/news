@@ -7261,7 +7261,7 @@
     "pub_iso": "2026-12-22T15:15:00+09:00",
     "pub_str": "2026年12月22日",
     "publisher": "au Webポータル",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "話題・その他",
     "collected_at": "2026-12-23T00:45:52.808619+09:00",
     "retention_type": "regular"
@@ -7607,5 +7607,16 @@
     "category": "開発・暮らし",
     "collected_at": "2026-12-27T08:03:25.778196+09:00",
     "retention_type": "regular"
+  },
+  {
+    "title": "【2027年1月31日 閉店】Boulangerie Amusant（アミュゾン）新鎌ケ谷",
+    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/12/27/amusantheiten/",
+    "pub_str": "2027年1月31日",
+    "publisher": "号外NET",
+    "source": "goguynet-kamagaya-shiroi-inzai",
+    "category": "開店・閉店",
+    "collected_at": "2026-12-27T09:37:29.915002+09:00",
+    "retention_type": "store_event",
+    "announce_str": "2026年12月27日"
   }
 ]
