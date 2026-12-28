@@ -11099,5 +11099,15 @@
     "link": "https://news.google.com/articles/CBMiR0FVX3lxTFBDTjhUUHZNZmttWnlaTzNRdDZYNFRwbV9femVqTV9NdWlGWTZBamZuZFpRNmRtdWp2ZnJFZWR1TzY1elFzdlpF?oc=5",
     "similar_to": null,
     "ai_reason": "イルミライは既に6件掲載済み"
+  },
+  {
+    "run_ts": "20261228-2014",
+    "date": "2026-12-28",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "印西市 北総花の丘公園に「BBQ DAYS」がNEWオープン！",
+    "link": "https://news.google.com/articles/CBMia0FVX3lxTE1oaklwOGswREwybFNvR2VjZ01rODl1M19XWUs1LU5kY2RjZk5oc1RCOWxPcE5FWnlDaXA3aVVFNVZnNEhzaDZ4bFpod3BBRl9oTTk2X0Yta1JraDI4WWlqN01HV3FoNnV6UTVV?oc=5",
+    "similar_to": "",
+    "ai_reason": "ルールベース: 掲載期限(3か月/6か月)を超えた記事のため対象外"
   }
 ]
