@@ -11139,5 +11139,15 @@
     "link": "https://news.google.com/articles/CBMif0FVX3lxTE5GSWNGU0JaMGRsS1o0ckI4TFhxN3B3Z2p5MGQ2a0VLTjMwWE9yM3ZoNUN5aEhTSmI0bWhLaUNLVS0xUEQ4di04Q0I5d2FmLU05anZUa3FqeXlaSUtuOU1qeVZSUFB3WTJVRnRidHVtbDU4UmZPelcyT0xTQktlTHc?oc=5",
     "similar_to": null,
     "ai_reason": "12/27掲載のダイヤモンド不動産研究所ランキング記事のYahoo転載"
+  },
+  {
+    "run_ts": "20261230-0037",
+    "date": "2026-12-30",
+    "ai_decision": "auto_exclude",
+    "similarity": 1.0,
+    "title": "千葉県の住みやすさランキング2026！1位浦安市、2位印西市、3位流山市の魅力と穴場を解説",
+    "link": "https://news.google.com/articles/CBMiaEFVX3lxTFBHd1dVUlZGOWNZdjZfa0RNVndUUzYySEthOU5KVy15RUxtczhIV0I4M3F5S2xGYXp0c2kyUm5vamVwMHZtOVN4MjRXMUNoRHVXREliLW5qZW90eFVvVlFiNGFDaTE0Wl9M?oc=5",
+    "similar_to": "千葉県の住みやすさランキング2026！1位浦安市、2位印西市、3位流山市の魅力と穴場を解説",
+    "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
   }
 ]
