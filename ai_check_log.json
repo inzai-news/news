@@ -11109,5 +11109,15 @@
     "link": "https://news.google.com/articles/CBMia0FVX3lxTE1oaklwOGswREwybFNvR2VjZ01rODl1M19XWUs1LU5kY2RjZk5oc1RCOWxPcE5FWnlDaXA3aVVFNVZnNEhzaDZ4bFpod3BBRl9oTTk2X0Yta1JraDI4WWlqN01HV3FoNnV6UTVV?oc=5",
     "similar_to": "",
     "ai_reason": "ルールベース: 掲載期限(3か月/6か月)を超えた記事のため対象外"
+  },
+  {
+    "run_ts": "20261229-1746",
+    "date": "2026-12-29",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "ジョイフル本田千葉ニュータウン店の映画館有無！買い物と映画を両立する最強ルート",
+    "link": "https://news.google.com/articles/CBMifEFVX3lxTE8zakpibXd6Tks5MjJtdFhZZm03b2pNbjEyZEdDaFZsdFFvUWtjMl91bmYyNElBNTdXZ3pjLVctMFF3M3lja1F2NTIxQ1RGbVQ1VXB5REFZQ2tQdVV6VVFDZDFOM19WbmNqTjUzZUg1aXpDTHBrb1JwS004ZUM?oc=5",
+    "similar_to": null,
+    "ai_reason": "インドドメインの自動生成系SEOサイトで信頼性が低い"
   }
 ]
