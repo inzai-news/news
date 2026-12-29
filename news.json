@@ -3967,7 +3967,7 @@
     "pub_iso": "2026-11-06T17:00:00+09:00",
     "pub_str": "2026年11月6日",
     "publisher": "Yahoo!ニュース",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "イベント・文化",
     "collected_at": "2026-11-07T21:48:26.731465+09:00",
     "retention_type": "regular"
@@ -7436,6 +7436,16 @@
     "source": "goguynet-kamagaya-shiroi-inzai",
     "category": "鎌ヶ谷・白井",
     "collected_at": "2026-12-29T20:37:28.715494+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "【印西市】「瀧水寺」の2026年大晦日の除夜の鐘は悪天候予報のため中止が決まりました。千葉県指定有形文化財の梵鐘",
+    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/12/30/ryuusuijijoyanokane2026cancel/",
+    "pub_str": "2026年12月30日",
+    "publisher": "号外NET",
+    "source": "goguynet-kamagaya-shiroi-inzai",
+    "category": "イベント・文化",
+    "collected_at": "2026-12-30T08:50:11.496665+09:00",
     "retention_type": "regular"
   }
 ]
