@@ -11119,5 +11119,25 @@
     "link": "https://news.google.com/articles/CBMifEFVX3lxTE8zakpibXd6Tks5MjJtdFhZZm03b2pNbjEyZEdDaFZsdFFvUWtjMl91bmYyNElBNTdXZ3pjLVctMFF3M3lja1F2NTIxQ1RGbVQ1VXB5REFZQ2tQdVV6VVFDZDFOM19WbmNqTjUzZUg1aXpDTHBrb1JwS004ZUM?oc=5",
     "similar_to": null,
     "ai_reason": "インドドメインの自動生成系SEOサイトで信頼性が低い"
+  },
+  {
+    "run_ts": "20261229-2037",
+    "date": "2026-12-29",
+    "ai_decision": "auto_exclude",
+    "similarity": 1.0,
+    "title": "「こんな太いうどん初めて！」佐藤佳奈アナが千葉・印西で白鳥と冬の絶景を満喫",
+    "link": "https://news.google.com/articles/CBMickFVX3lxTE9GYWNXS1hWYklPdzM1cXd2dTJ4V3dudWcxeFB6M1lWT1BYeUw2aTlUWmg1ZUU2WTFnRXpxaUI0N25HUE8yZHVnQ2Vkei14NGt0eGVjMFhCejJrR3hRbk9XU09ITTFsZVJ5bnV5RkRUT3RBZw?oc=5",
+    "similar_to": "「こんな太いうどん初めて！」佐藤佳奈アナが千葉・印西で白鳥と冬の絶景を満喫",
+    "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
+  },
+  {
+    "run_ts": "20261229-2037",
+    "date": "2026-12-29",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "千葉で住みやすい街はどこか？ 浦安・印西・流山など上位の街を櫻井幸雄氏が解説（ダイヤモンド不動産研究所）",
+    "link": "https://news.google.com/articles/CBMif0FVX3lxTE5GSWNGU0JaMGRsS1o0ckI4TFhxN3B3Z2p5MGQ2a0VLTjMwWE9yM3ZoNUN5aEhTSmI0bWhLaUNLVS0xUEQ4di04Q0I5d2FmLU05anZUa3FqeXlaSUtuOU1qeVZSUFB3WTJVRnRidHVtbDU4UmZPelcyT0xTQktlTHc?oc=5",
+    "similar_to": null,
+    "ai_reason": "12/27掲載のダイヤモンド不動産研究所ランキング記事のYahoo転載"
   }
 ]
