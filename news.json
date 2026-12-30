@@ -5189,17 +5189,6 @@
     "retention_type": "regular"
   },
   {
-    "title": "模型・ジオラマ作り実演会（2026年12月26日(土)～2026年12月27日(日)）",
-    "link": "https://event.joyfulhonda.com/single-exp.php?id=45757&store=chibant",
-    "pub_str": "2026年11月27日",
-    "event_end_date": "2026-12-27",
-    "publisher": "ジョイフル本田",
-    "source": "joyfulhonda-chibant",
-    "category": "ジョイフル本田千葉ニュータウン店",
-    "collected_at": "2026-11-27T00:39:38.071601+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "【子ども家庭課・保健師/歯科衛生士】会計年度任用職員の募集について",
     "link": "https://www.city.inzai.lg.jp/0000022936.html",
     "desc": "令和9年度子ども家庭課会計年度任用職員（保健師、歯科衛生士）の募集",
@@ -5268,17 +5257,6 @@
     "publisher": "ジモはる",
     "source": "google-news-inzai-chiba",
     "category": "イオンモール千葉ニュータウン",
-    "collected_at": "2026-11-27T00:39:38.071601+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "はじめてのプラモデル作り体験（2026年12月26日(土)～2026年12月27日(日)）",
-    "link": "https://event.joyfulhonda.com/single-exp.php?id=46851&store=chibant",
-    "pub_str": "2026年11月27日",
-    "event_end_date": "2026-12-27",
-    "publisher": "ジョイフル本田",
-    "source": "joyfulhonda-chibant",
-    "category": "ジョイフル本田千葉ニュータウン店",
     "collected_at": "2026-11-27T00:39:38.071601+09:00",
     "retention_type": "regular"
   },
@@ -7413,13 +7391,37 @@
     "retention_type": "regular"
   },
   {
-    "title": "【白井市・印西市】2026年の大晦日に21:00以降も営業している白井市・印西市の飲食店7選！",
+    "title": "【白井市・印西市】2026年の大晦日に21:00以降も営業している白井市・印西市の飲食店8選！",
     "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/12/30/2026oomisokaeigyoshiroiinzai/",
     "pub_str": "2026年12月30日",
     "publisher": "号外NET",
     "source": "goguynet-kamagaya-shiroi-inzai",
     "category": "鎌ヶ谷・白井",
     "collected_at": "2026-12-30T09:37:26.256220+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "印西市のいま｜駅前イルミ4か所の点灯時間・保育園の2次申込み・年末年始・台風25号の支援",
+    "link": "https://news.google.com/articles/CBMiS0FVX3lxTE1oTXVmZTVMYWRCZFFWVjVCbnNfcnFsa0pnUGFpMC01T3lHVUVGUlIydGctRFRuZUtINHpmdkVOemNpbEJIQjlyb2czOA?oc=5",
+    "desc": "印西市のいま｜駅前イルミ4か所の点灯時間・保育園の2次申込み・年末年始・台風25号の支援  ジモはる",
+    "pub_iso": "2026-10-21T16:00:00+09:00",
+    "pub_str": "2026年10月21日",
+    "publisher": "ジモはる",
+    "source": "google-news-inzai-oshirase",
+    "category": "開発・暮らし",
+    "collected_at": "2026-12-31T00:37:26.415189+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "成田市役所の窓口は9時〜16時30分｜休日窓口は第2・第4日曜、印西・栄・酒々井・富里の受付時間も",
+    "link": "https://news.google.com/articles/CBMiZkFVX3lxTFA2VDIyRWlkdU5SaXRkMWNlakVfdU01TjAyb19DX2tTbWNwOXo0NHptWkdzQ1dnVTF1SklhN29IUWdibUY5OEh2YlloOEZwZkFvQXlTUnQ0R05ncWlzY0dmYTlyY3R1QQ?oc=5",
+    "desc": "成田市役所の窓口は9時〜16時30分｜休日窓口は第2・第4日曜、印西・栄・酒々井・富里の受付時間も  ジモはる",
+    "pub_iso": "2026-11-04T17:00:00+09:00",
+    "pub_str": "2026年11月4日",
+    "publisher": "ジモはる",
+    "source": "google-news-inzai-oshirase",
+    "category": "市政・行政",
+    "collected_at": "2026-12-31T00:37:26.415189+09:00",
     "retention_type": "regular"
   }
 ]

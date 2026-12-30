@@ -11159,5 +11159,15 @@
     "link": "https://inzaiparque.com/kanta/",
     "similar_to": "",
     "ai_reason": "ルールベース: 掲載期限(3か月/6か月)を超えた記事のため対象外"
+  },
+  {
+    "run_ts": "20261231-0037",
+    "date": "2026-12-31",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "成田・印西・白井の七五三｜成田山新勝寺は予約不要5,000円から、埴生神社は去年電話予約で6,000円",
+    "link": "https://news.google.com/articles/CBMiakFVX3lxTE5oV0g5U0hIMktOMldOeGIzYzJSTUI2MENYRW16X1cwclZiNHZFT1hObjhQVk9wVmR5WFVySXFVdHI5cjR3OUxBbHVoZUpnbEh0MDl5NnFQTll4dzVMcFZiZU9ORnVhTTFEbUE?oc=5",
+    "similar_to": null,
+    "ai_reason": "七五三シーズン終了済みで情報として古い"
   }
 ]
