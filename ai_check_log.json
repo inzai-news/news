@@ -11199,5 +11199,15 @@
     "link": "https://event.joyfulhonda.com/single-exp.php?id=47828&store=chibant",
     "similar_to": "新春！初走り！ミニ四駆フリー走行会！（2027年01月02日(土)～2027年01月03日(日)）",
     "ai_reason": "別イベント"
+  },
+  {
+    "run_ts": "20261231-1237",
+    "date": "2026-12-31",
+    "ai_decision": "auto_exclude",
+    "similarity": 1.0,
+    "title": "部活動地域展開DXアプリ「b+（ビープラス）」にEC機能「bSTORE」を搭載。先行して千葉県印西市の地域クラブ「印西NEXUS」がオリジナルTシャツの販売を開始 | 株式会社アーシャルデザインのプレスリリース",
+    "link": "https://news.google.com/articles/CBMia0FVX3lxTE5nU1FiakNSWkV6ZDFhbDMxeHZnaWlpMERKTU1nWUprV1VYSTNiNm1DZnNlUVU1dkZhWVNWTnQwajk3c0EtRlRLQnNOSWstbF9GNktlUHk3Vk54YzZmS29YbFJmOVVYaS1XT1BF?oc=5",
+    "similar_to": "部活動地域展開DXアプリ「b+（ビープラス）」にEC機能「bSTORE」を搭載。先行して千葉県印西市の地域クラブ「印西NEXUS」がオリジナルTシャツの販売を開始 | 株式会社アーシャルデザインのプレスリリース",
+    "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
   }
 ]
