@@ -11209,5 +11209,15 @@
     "link": "https://news.google.com/articles/CBMia0FVX3lxTE5nU1FiakNSWkV6ZDFhbDMxeHZnaWlpMERKTU1nWUprV1VYSTNiNm1DZnNlUVU1dkZhWVNWTnQwajk3c0EtRlRLQnNOSWstbF9GNktlUHk3Vk54YzZmS29YbFJmOVVYaS1XT1BF?oc=5",
     "similar_to": "部活動地域展開DXアプリ「b+（ビープラス）」にEC機能「bSTORE」を搭載。先行して千葉県印西市の地域クラブ「印西NEXUS」がオリジナルTシャツの販売を開始 | 株式会社アーシャルデザインのプレスリリース",
     "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
+  },
+  {
+    "run_ts": "20261231-1829",
+    "date": "2026-12-31",
+    "ai_decision": "auto_exclude",
+    "similarity": 0.95,
+    "title": "大笑(タイショウ)さんによる筆文字アート「己書(おのれしょ)講座」ワークショップ（2027年01月30日(土)）",
+    "link": "https://event.joyfulhonda.com/single-exp.php?id=47718&store=chibant",
+    "similar_to": "大笑(タイショウ)さんによる筆文字アート「己書(おのれしょ)講座」ワークショップ（2027年01月24日(日)）",
+    "ai_reason": "ルールベース: 類似度80%以上のため自動除外"
   }
 ]
