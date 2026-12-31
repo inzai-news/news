@@ -7423,5 +7423,36 @@
     "category": "市政・行政",
     "collected_at": "2026-12-31T00:37:26.415189+09:00",
     "retention_type": "regular"
+  },
+  {
+    "title": "1月のイベント",
+    "link": "https://chibanewtown.aeonmall.jp/event/484889a1-3248-4294-a2d1-a0616775fdfe",
+    "pub_str": "2026年12月31日",
+    "publisher": "イオンモール千葉ニュータウン",
+    "source": "aeonmall-chibanewtown-event",
+    "category": "イオンモール千葉ニュータウン",
+    "collected_at": "2026-12-31T10:56:11.816287+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "【鎌ケ谷市】2026年の大晦日に21:00以降も営業している鎌ケ谷市の飲食店7選！",
+    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/12/31/2026oomisokaeigyokamagaya/",
+    "pub_str": "2026年12月31日",
+    "publisher": "号外NET",
+    "source": "goguynet-kamagaya-shiroi-inzai",
+    "category": "鎌ヶ谷・白井",
+    "collected_at": "2026-12-31T10:56:11.816287+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "2027年新春運試し！コーンホールゲーム（2027年01月02日(土)～2027年01月03日(日)）",
+    "link": "https://event.joyfulhonda.com/single-exp.php?id=47828&store=chibant",
+    "pub_str": "2026年12月31日",
+    "event_end_date": "2027-01-03",
+    "publisher": "ジョイフル本田",
+    "source": "joyfulhonda-chibant",
+    "category": "ジョイフル本田千葉ニュータウン店",
+    "collected_at": "2026-12-31T10:56:11.816287+09:00",
+    "retention_type": "regular"
   }
 ]

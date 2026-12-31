@@ -11169,5 +11169,35 @@
     "link": "https://news.google.com/articles/CBMiakFVX3lxTE5oV0g5U0hIMktOMldOeGIzYzJSTUI2MENYRW16X1cwclZiNHZFT1hObjhQVk9wVmR5WFVySXFVdHI5cjR3OUxBbHVoZUpnbEh0MDl5NnFQTll4dzVMcFZiZU9ORnVhTTFEbUE?oc=5",
     "similar_to": null,
     "ai_reason": "七五三シーズン終了済みで情報として古い"
+  },
+  {
+    "run_ts": "20261231-1056",
+    "date": "2026-12-31",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "ワイン酒場「BAR DE PERO（バルデペロ）」2023年5月 千葉ニュータウン中央駅前にオープン！",
+    "link": "https://news.google.com/articles/CBMia0FVX3lxTFB3QTNNbVBmeEt6RDRIYzctUjhfeXN6WUZCcWp0SFV1QUZOcG5HR1dRQ1NTUVUzc0RDZDl2UFRWTU85TVlVLW9NRlplSl8tU0FDTFRVUGNCa2JQZFViNG9ZUG9FZm9LcG1XUG53?oc=5",
+    "similar_to": "",
+    "ai_reason": "ルールベース: 掲載期限(3か月/6か月)を超えた記事のため対象外"
+  },
+  {
+    "run_ts": "20261231-1056",
+    "date": "2026-12-31",
+    "ai_decision": "keep",
+    "similarity": 0.77,
+    "title": "【鎌ケ谷市】2026年の大晦日に21:00以降も営業している鎌ケ谷市の飲食店7選！",
+    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/12/31/2026oomisokaeigyokamagaya/",
+    "similar_to": "【白井市・印西市】2026年の大晦日に21:00以降も営業している白井市・印西市の飲食店8選！",
+    "ai_reason": "鎌ケ谷市版で対象地域が別"
+  },
+  {
+    "run_ts": "20261231-1056",
+    "date": "2026-12-31",
+    "ai_decision": "keep",
+    "similarity": 0.7,
+    "title": "2027年新春運試し！コーンホールゲーム（2027年01月02日(土)～2027年01月03日(日)）",
+    "link": "https://event.joyfulhonda.com/single-exp.php?id=47828&store=chibant",
+    "similar_to": "新春！初走り！ミニ四駆フリー走行会！（2027年01月02日(土)～2027年01月03日(日)）",
+    "ai_reason": "別イベント"
   }
 ]
