@@ -1,14 +1,5 @@
 [
   {
-    "title": "【2026年7月1日 開店】セントラルフィットネスクラブ24",
-    "link": "https://chibanewtown.aeonmall.jp/news/renewal/c09280d6-8417-4b99-b99a-324785256579",
-    "pub_str": "2026年7月1日",
-    "publisher": "イオンモール千葉ニュータウン",
-    "source": "aeonmall-chibanewtown-renewal",
-    "category": "イオンモール千葉ニュータウン",
-    "retention_type": "store_event"
-  },
-  {
     "title": "地域包括支援センター通信",
     "link": "https://www.city.inzai.lg.jp/0000020313.html",
     "desc": "市内の地域包括支援センターそれぞれで通信を発行しています。ぜひ、ご覧ください。",
@@ -448,18 +439,6 @@
     "retention_type": "store_event"
   },
   {
-    "title": "【令和8年度】高齢者インフルエンザ・高齢者新型コロナワクチン予防接種について",
-    "link": "https://www.city.inzai.lg.jp/0000021923.html",
-    "desc": "",
-    "pub_iso": "2026-10-01T10:59:34+09:00",
-    "pub_str": "2026年10月1日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-09-14T12:37:41.316457+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "【2026年9月4日 リニューアル】ジョイフーズ 新鎌ヶ谷店",
     "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/09/17/joyfoodsshinkamagayaopen/",
     "pub_str": "2026年9月4日",
@@ -576,86 +555,6 @@
     "retention_type": "store_event"
   },
   {
-    "title": "子育てのことは、子育てコンシェルジュに相談してみませんか？",
-    "link": "https://www.city.inzai.lg.jp/kosodatenavi/0000017533.html",
-    "desc": "",
-    "pub_iso": "2026-10-01T00:00:02+09:00",
-    "pub_str": "2026年10月1日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-10-01T00:33:45.863595+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "令和9年度　印西市立もとの幼稚園入園児募集について",
-    "link": "https://www.city.inzai.lg.jp/0000022484.html",
-    "desc": "",
-    "pub_iso": "2026-10-01T00:00:00+09:00",
-    "pub_str": "2026年10月1日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-10-01T00:33:45.863595+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "【10/18（日）】モアマルシェ＆DANCE CONTEST 2026開催！",
-    "link": "https://www.makinohara-more.com/event-topics/1018moremarche/",
-    "pub_str": "2026年10月1日",
-    "publisher": "牧の原モア",
-    "source": "makinohara-more",
-    "category": "牧の原モア",
-    "collected_at": "2026-10-01T12:37:03.162355+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "そうふけ老人福祉センター主催　健康講座　心も体も弱らせない！　参加者募集",
-    "link": "https://www.city.inzai.lg.jp/0000022539.html",
-    "desc": "",
-    "pub_iso": "2026-10-01T08:00:00+09:00",
-    "pub_str": "2026年10月1日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-10-01T12:37:03.162355+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "災害見舞金",
-    "link": "https://www.city.inzai.lg.jp/0000022640.html",
-    "desc": "",
-    "pub_iso": "2026-10-01T12:00:00+09:00",
-    "pub_str": "2026年10月1日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-10-01T14:28:37.102935+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "子育てコンシェルジュによる「子育てサロン」を開催します",
-    "link": "https://www.city.inzai.lg.jp/kosodatenavi/0000022540.html",
-    "desc": "",
-    "pub_iso": "2026-10-01T16:05:54+09:00",
-    "pub_str": "2026年10月1日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
-    "collected_at": "2026-10-01T16:35:20.920670+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "【10/13～11/12】マクドナルド 休業のお知らせ",
-    "link": "https://www.makinohara-more.com/event-topics/%e3%80%9010-13%ef%bd%9e11-12%e3%80%91%e3%83%9e%e3%82%af%e3%83%89%e3%83%8a%e3%83%ab%e3%83%89-%e4%bc%91%e6%a5%ad%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
-    "pub_str": "2026年10月1日",
-    "publisher": "牧の原モア",
-    "source": "makinohara-more",
-    "category": "牧の原モア",
-    "collected_at": "2026-10-01T18:12:17.516979+09:00",
-    "retention_type": "regular"
-  },
-  {
     "title": "10/4(日)の印西牧の原駅の終電｜上り23:52発矢切行き・下り0:42発、駅前駐車場はDパーキング204台",
     "link": "https://news.google.com/articles/CBMiZEFVX3lxTE5TYXhFN2dMS2dydzVJOXVxSlV5aTZ2V0tjT3RhNmxybWhNUzg4UzhiVGM1a2V0WWxhbmV1cXFvMkE5UVRKZEFVZzZoZzlOUzZvZG9IcU1ob3h4QnBmMzFobnotN0s?oc=5",
     "desc": "10/4(日)の印西牧の原駅の終電｜上り23:52発矢切行き・下り0:42発、駅前駐車場はDパーキング204台  ジモはる",
@@ -665,28 +564,6 @@
     "source": "google-news-inzai-shi",
     "category": "開発・暮らし",
     "collected_at": "2026-10-01T20:37:22.916607+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "千葉ニュータウン中央駅の終電｜上り23:56発矢切行き・下り0:38発、駐車場はNPC24H272台",
-    "link": "https://news.google.com/articles/CBMiX0FVX3lxTE9RUnNIOEFycFJHRTlSZzM4MlFYbVVSY0lvLTFIVmhzYVB6dVVZYlFwX3Eyc1Z0Unh2bk5JREtwSEtYQWVXS1o3VU9xNU5SVGRURGhDQU84RElpMGt3dUNR?oc=5",
-    "desc": "千葉ニュータウン中央駅の終電｜上り23:56発矢切行き・下り0:38発、駐車場はNPC24H272台  ジモはる",
-    "pub_iso": "2026-10-01T18:53:00+09:00",
-    "pub_str": "2026年10月1日",
-    "publisher": "ジモはる",
-    "source": "google-news-inzai-shi",
-    "category": "開発・暮らし",
-    "collected_at": "2026-10-01T20:37:22.916607+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "【印西市】2026年10月に開催が予定されていた印西市主催の各種イベントの中止や延期が決定しました",
-    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2026/10/01/inzaishievent2026octcancel/",
-    "pub_str": "2026年10月1日",
-    "publisher": "号外NET",
-    "source": "goguynet-kamagaya-shiroi-inzai",
-    "category": "イベント・文化",
-    "collected_at": "2026-10-02T07:54:07.199724+09:00",
     "retention_type": "regular"
   },
   {
@@ -924,18 +801,6 @@
     "publisher": "イオンモール千葉ニュータウン",
     "source": "aeonmall-chibanewtown-event",
     "category": "イオンモール千葉ニュータウン",
-    "collected_at": "2026-10-05T11:23:04.158819+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "『令和8年度精神障がい理解促進講座』を開催します",
-    "link": "https://www.city.inzai.lg.jp/0000022534.html",
-    "desc": "令和7年度精神障がい理解促進講座のご案内ページです。",
-    "pub_iso": "2026-10-01T00:00:00+09:00",
-    "pub_str": "2026年10月1日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
     "collected_at": "2026-10-05T11:23:04.158819+09:00",
     "retention_type": "regular"
   },
@@ -1346,18 +1211,6 @@
     "publisher": "イオンモール千葉ニュータウン",
     "source": "aeonmall-chibanewtown-event",
     "category": "イオンモール千葉ニュータウン",
-    "collected_at": "2026-10-09T18:12:55.499592+09:00",
-    "retention_type": "regular"
-  },
-  {
-    "title": "国際的な教育に関するアンケート",
-    "link": "https://www.city.inzai.lg.jp/0000022568.html",
-    "desc": "国際教育に対するニーズの把握や今後の施策への参考とするため、アンケートを行います。",
-    "pub_iso": "2026-10-01T09:00:00+09:00",
-    "pub_str": "2026年10月1日",
-    "publisher": "印西市",
-    "source": "inzai-city-official",
-    "category": "市政・行政",
     "collected_at": "2026-10-09T18:12:55.499592+09:00",
     "retention_type": "regular"
   },
