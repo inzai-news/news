@@ -3851,7 +3851,7 @@
     "pub_iso": "2026-11-06T17:00:00+09:00",
     "pub_str": "2026年11月6日",
     "publisher": "Yahoo!ニュース",
-    "source": "google-news-inzai-shi",
+    "source": "google-news-inzai-chiba",
     "category": "イベント・文化",
     "collected_at": "2026-11-07T21:48:26.731465+09:00",
     "retention_type": "regular"
@@ -7429,6 +7429,28 @@
     "source": "inzai-city-official",
     "category": "市政・行政",
     "collected_at": "2027-01-01T00:37:24.756768+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "【鎌ケ谷市・白井市・印西市】2026年の年間人気記事ランキング発表！",
+    "link": "https://kamagaya-shiroi-inzai.goguynet.jp/2027/01/01/2026ranking/",
+    "pub_str": "2027年1月1日",
+    "publisher": "号外NET",
+    "source": "goguynet-kamagaya-shiroi-inzai",
+    "category": "鎌ヶ谷・白井",
+    "collected_at": "2027-01-01T10:45:31.959021+09:00",
+    "retention_type": "regular"
+  },
+  {
+    "title": "牧の原出張所の業務について",
+    "link": "https://www.city.inzai.lg.jp/0000022818.html",
+    "desc": "",
+    "pub_iso": "2027-01-01T09:00:00+09:00",
+    "pub_str": "2027年1月1日",
+    "publisher": "印西市",
+    "source": "inzai-city-official",
+    "category": "市政・行政",
+    "collected_at": "2027-01-01T10:45:31.959021+09:00",
     "retention_type": "regular"
   }
 ]

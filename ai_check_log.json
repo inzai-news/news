@@ -11239,5 +11239,35 @@
     "link": "https://www.city.inzai.lg.jp/0000023002.html",
     "similar_to": "【農業委員会事務局】会計年度任用職員を募集します",
     "ai_reason": "募集部署が別"
+  },
+  {
+    "run_ts": "20270101-1045",
+    "date": "2027-01-01",
+    "ai_decision": "auto_exclude",
+    "similarity": null,
+    "title": "数万羽のトモエガモが越冬 千葉・印旛沼 [写真特集3/16]",
+    "link": "https://news.google.com/articles/CBMihwFBVV95cUxOeFU3Tmtra1ZEd2xpNms4akVRdWp2WE5hWmVPdnZyRTlMU01PVno0bW5GSjU0ZDNEYzh2aUtHMDZGck1lM1Y5N3dsS0pPeXh1T3d5dllXZDkza2EydGtLcmV4S0x1RFdvUzdxLUo4T2xrNXkxM1ZCTHNXeWJRN3F0MWdzb2VGNFU?oc=5",
+    "similar_to": "",
+    "ai_reason": "ルールベース: publisher(毎日新聞)が収集除外対象のため"
+  },
+  {
+    "run_ts": "20270101-1045",
+    "date": "2027-01-01",
+    "ai_decision": "auto_exclude",
+    "similarity": null,
+    "title": "数万羽のトモエガモが越冬 千葉・印旛沼 [写真特集1/16]",
+    "link": "https://news.google.com/articles/CBMihwFBVV95cUxNUlFZV3I2NEdHeUpNUkwyRURWR2JCTkQ4WmFXX19KQ3FpbXVWZlM2Y0I2Y3I2SDBpUTlJRGF1MUxBdGVERnZmb2tyS2RfY2FsZGxEQzFsUG95bFZxN09nVFRUNXp5T0o2S00xU1l1TjFGWEk4Y0NDYzh5TDhYWDJwX2xEdVM5eEU?oc=5",
+    "similar_to": "",
+    "ai_reason": "ルールベース: publisher(毎日新聞)が収集除外対象のため"
+  },
+  {
+    "run_ts": "20270101-1045",
+    "date": "2027-01-01",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "【10/11～31まで】31周年ガリバー大創業祭！！ガリバー千葉ニュータウン店からのお知らせ G014041759968293302",
+    "link": "https://news.google.com/articles/CBMif0FVX3lxTE1nbWhmb3l4Nm4zbEIwdlFmMGllZXVhWlhiRFpVZmRJbVduMG1QdzlhYWVXZmR3M1lYZDZhUDB2X1lad2k0N1lGaUotRjNlbmt2VHpSLW5raTFxNndHSk41ZDVCMDBvT0FuU19FQ3ZabEV4X3M2ZFB0VTloUDh6TDg?oc=5",
+    "similar_to": "",
+    "ai_reason": "ルールベース: 掲載期限(3か月/6か月)を超えた記事のため対象外"
   }
 ]
