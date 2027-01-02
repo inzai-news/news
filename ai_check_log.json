@@ -11269,5 +11269,15 @@
     "link": "https://news.google.com/articles/CBMif0FVX3lxTE1nbWhmb3l4Nm4zbEIwdlFmMGllZXVhWlhiRFpVZmRJbVduMG1QdzlhYWVXZmR3M1lYZDZhUDB2X1lad2k0N1lGaUotRjNlbmt2VHpSLW5raTFxNndHSk41ZDVCMDBvT0FuU19FQ3ZabEV4X3M2ZFB0VTloUDh6TDg?oc=5",
     "similar_to": "",
     "ai_reason": "ルールベース: 掲載期限(3か月/6か月)を超えた記事のため対象外"
+  },
+  {
+    "run_ts": "20270102-1020",
+    "date": "2027-01-02",
+    "ai_decision": "auto_exclude",
+    "similarity": null,
+    "title": "今日と明日は#箱根駅伝🏃‍➡️#印西市には、順天堂大学のさくらキャンパスがあります。",
+    "link": "https://news.google.com/articles/CBMiX0FVX3lxTFBwd1ZVTXJLSE9hNnNfSGNhdm5XalVFRU9Kajc3TTRzNlBTTm9kaEFnX2hJZEJmb3lpMTZQQ1Y3NU5SX2oxZk1KQmp2bEl4MkpLRnpOSE10NVduMXQxLWpj?oc=5",
+    "similar_to": "",
+    "ai_reason": "ルールベース: publisher(選挙ドットコム)が収集除外対象のため"
   }
 ]
