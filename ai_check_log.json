@@ -11289,5 +11289,15 @@
     "link": "https://news.google.com/articles/CBMiugFBVV95cUxQWDBvbUM1aVN2c0F5QndmUTdpbXlVQTAyZl80RGpYbzA0ZE1fOFlqOE4tM1VLeUJab0c4alAtMXNZMTJhck9qZ1k3YkdEbWVmZmRRTzRNWTQwZzBHVkFXbFV0TTdBMm5ySHJjV1RDcWZfazkwcGJyeFh2NDNMVXZnbDJ4amxjcmY1U2N0R0lCRFhIZ1VuUVFLMmFIUm42LWxPLXFQa1hWS1VXejN4TDEyNngxSHBIS3JmWXc?oc=5",
     "similar_to": null,
     "ai_reason": "同ランキングの解説記事(12/27)を掲載済み"
+  },
+  {
+    "run_ts": "20270103-0037",
+    "date": "2027-01-03",
+    "ai_decision": "auto_exclude",
+    "similarity": null,
+    "title": "２月１９日 印西市における新型コロナワクチン接種について",
+    "link": "https://news.google.com/articles/CBMi9AJBVV95cUxQbjJyT3pOaW1tOWYwQ19tSTJUdEZmWHlXcU1scTZpWHZ6azdOZXNmN0dWcVJEU0V6NW9VSkJrQnNVRnFJVVZxdTFpTWpVWXNjVmRfNkpLbmVuZXJOTXZqZGNtaHVzY29ubW1IcjBtQXQtdDQweTdBM0VXaFZ2ajZ1bnc4TzFYT2tYQVBJd3BYVm0yZndlNEROdHlER3UtS3I0NUw4MTZRWDJTVVRFRG56eFo0MlJDSFNHUC1xZ2JHbHJzaGwtZEFKN1dZSEwySEN6RTNuQkN5UlByUng5VkhTdmhCdU9OM1FQYk5kc2tqT2h6N1lzR3AwVHU0Z09zSnlVb3k3T05fTmtjdjZEMm93djEzaDVsY0FheU1ZY1hJWjY1bDcxLTNTUF9UMGFaYU9qeXRKUjRTcXkyRUY4RGVUNUpxYTZhaWJLT1BhdEN0cjN5OUZNSTFWb0tsOERHa2NVMUpVRVpHdHloQmg3dzhlNzlNdzM?oc=5",
+    "similar_to": "",
+    "ai_reason": "ルールベース: publisher(公明党)が政党アカウントのため"
   }
 ]
