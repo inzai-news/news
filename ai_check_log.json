@@ -11279,5 +11279,15 @@
     "link": "https://news.google.com/articles/CBMiX0FVX3lxTFBwd1ZVTXJLSE9hNnNfSGNhdm5XalVFRU9Kajc3TTRzNlBTTm9kaEFnX2hJZEJmb3lpMTZQQ1Y3NU5SX2oxZk1KQmp2bEl4MkpLRnpOSE10NVduMXQxLWpj?oc=5",
     "similar_to": "",
     "ai_reason": "ルールベース: publisher(選挙ドットコム)が収集除外対象のため"
+  },
+  {
+    "run_ts": "20270102-1950",
+    "date": "2027-01-02",
+    "ai_decision": "exclude",
+    "similarity": null,
+    "title": "印西市は千葉県において2位|住みやすさランキング2026年版|安全性、便利さ、豊かさ、将来性で街・駅を比較",
+    "link": "https://news.google.com/articles/CBMiugFBVV95cUxQWDBvbUM1aVN2c0F5QndmUTdpbXlVQTAyZl80RGpYbzA0ZE1fOFlqOE4tM1VLeUJab0c4alAtMXNZMTJhck9qZ1k3YkdEbWVmZmRRTzRNWTQwZzBHVkFXbFV0TTdBMm5ySHJjV1RDcWZfazkwcGJyeFh2NDNMVXZnbDJ4amxjcmY1U2N0R0lCRFhIZ1VuUVFLMmFIUm42LWxPLXFQa1hWS1VXejN4TDEyNngxSHBIS3JmWXc?oc=5",
+    "similar_to": null,
+    "ai_reason": "同ランキングの解説記事(12/27)を掲載済み"
   }
 ]
